@@ -1,0 +1,63 @@
+{
+  "run_id": "smoke_test",
+  "timestamp_utc": "2026-12-07T14:26:34.064725+00:00",
+  "pilot_mode": false,
+  "disable_correction": false,
+  "approved_only": false,
+  "git_commit_hash": "77ce105e3c0f433dda165194ea0a1d1255f905ce",
+  "git_branch": "research/nl2sql-evaluation",
+  "datasets": [
+    "northwind"
+  ],
+  "configurations": [
+    "A"
+  ],
+  "source_database_hashes_before": {
+    "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+  },
+  "source_database_hashes_after": {
+    "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+  },
+  "source_hashes_unchanged": true,
+  "working_database_hashes": {
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+  },
+  "question_set_hashes": {
+    "northwind": "6081e9e9a27033b1f54eb1163cf10fc28c4c63cc0f9de38e9c542c67472c4db8"
+  },
+  "model_name": "qwen3.5:4b",
+  "ollama_version": "ollama version is 0.24.0",
+  "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "faiss_index_type": "IndexFlatIP",
+  "top_k": 8,
+  "sqlglot_version": "30.17.0",
+  "max_retries": 2,
+  "generation_temperature": 0.0,
+  "numeric_tolerance": 0.0001,
+  "evaluation_script_version": "1.0.0",
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.10.0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "ram_total_gb": 15.7
+  },
+  "preparation_summaries": {
+    "northwind_A": {
+      "config_id": "A",
+      "metadata_generation_time_ms": 6.548,
+      "index_build_time_ms": 0.0,
+      "metadata_file_path": null,
+      "metadata_file_hash": null,
+      "cached": false
+    }
+  },
+  "run_status": "completed",
+  "completed_questions": 1,
+  "failed_questions": 0,
+  "raw_results_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\results\\raw\\smoke_test.jsonl"
+}

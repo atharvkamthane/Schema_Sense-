@@ -1,0 +1,527 @@
+[
+  {
+    "vector_id": 0,
+    "type": "table",
+    "table": "Album",
+    "column": null,
+    "text_preview": "Table: Album. Description: Album contains 347 records across 3 columns (keyed by AlbumId with foreign links via ArtistId).. Business Domain:"
+  },
+  {
+    "vector_id": 1,
+    "type": "column",
+    "table": "Album",
+    "column": "AlbumId",
+    "text_preview": "Column: Album.AlbumId. Type: INTEGER. Description: AlbumId stores INTEGER data representing the AlbumId (e.g. 1, 4, 2).. Role: primary_key. "
+  },
+  {
+    "vector_id": 2,
+    "type": "column",
+    "table": "Album",
+    "column": "Title",
+    "text_preview": "Column: Album.Title. Type: TEXT. Description: Title stores TEXT data representing the Title (e.g. For Those About To Rock We Salute You, Bal"
+  },
+  {
+    "vector_id": 3,
+    "type": "column",
+    "table": "Album",
+    "column": "ArtistId",
+    "text_preview": "Column: Album.ArtistId. Type: INTEGER. Description: ArtistId stores INTEGER data representing the ArtistId (e.g. 1, 1, 2).. Role: foreign_ke"
+  },
+  {
+    "vector_id": 4,
+    "type": "table",
+    "table": "Artist",
+    "column": null,
+    "text_preview": "Table: Artist. Description: Artist contains 275 records across 2 columns (keyed by ArtistId ).. Business Domain: general_analytics. Aliases:"
+  },
+  {
+    "vector_id": 5,
+    "type": "column",
+    "table": "Artist",
+    "column": "ArtistId",
+    "text_preview": "Column: Artist.ArtistId. Type: INTEGER. Description: ArtistId stores INTEGER data representing the ArtistId (e.g. 1, 2, 3).. Role: primary_k"
+  },
+  {
+    "vector_id": 6,
+    "type": "column",
+    "table": "Artist",
+    "column": "Name",
+    "text_preview": "Column: Artist.Name. Type: TEXT. Description: Name stores TEXT data representing the Name (e.g. AC/DC, Accept, Aerosmith).. Role: dimension."
+  },
+  {
+    "vector_id": 7,
+    "type": "table",
+    "table": "Customer",
+    "column": null,
+    "text_preview": "Table: Customer. Description: Customer contains 59 records across 13 columns (keyed by CustomerId with foreign links via SupportRepId).. Bus"
+  },
+  {
+    "vector_id": 8,
+    "type": "column",
+    "table": "Customer",
+    "column": "CustomerId",
+    "text_preview": "Column: Customer.CustomerId. Type: INTEGER. Description: CustomerId stores INTEGER data representing the CustomerId (e.g. 1, 3, 12).. Role: "
+  },
+  {
+    "vector_id": 9,
+    "type": "column",
+    "table": "Customer",
+    "column": "FirstName",
+    "text_preview": "Column: Customer.FirstName. Type: TEXT. Description: FirstName stores TEXT data representing the FirstName (e.g. Luís, Leonie, François).. R"
+  },
+  {
+    "vector_id": 10,
+    "type": "column",
+    "table": "Customer",
+    "column": "LastName",
+    "text_preview": "Column: Customer.LastName. Type: TEXT. Description: LastName stores TEXT data representing the LastName (e.g. Gonçalves, Köhler, Tremblay).."
+  },
+  {
+    "vector_id": 11,
+    "type": "column",
+    "table": "Customer",
+    "column": "Company",
+    "text_preview": "Column: Customer.Company. Type: TEXT. Description: Company stores TEXT data representing the Company (e.g. Embraer - Empresa Brasileira de A"
+  },
+  {
+    "vector_id": 12,
+    "type": "column",
+    "table": "Customer",
+    "column": "Address",
+    "text_preview": "Column: Customer.Address. Type: TEXT. Description: Address stores TEXT data representing the Address (e.g. Av. Brigadeiro Faria Lima, 2170, "
+  },
+  {
+    "vector_id": 13,
+    "type": "column",
+    "table": "Customer",
+    "column": "City",
+    "text_preview": "Column: Customer.City. Type: TEXT. Description: City stores TEXT data representing the City (e.g. São José dos Campos, Stuttgart, Montréal)."
+  },
+  {
+    "vector_id": 14,
+    "type": "column",
+    "table": "Customer",
+    "column": "State",
+    "text_preview": "Column: Customer.State. Type: TEXT. Description: State stores TEXT data representing the State (e.g. SP, QC, SP).. Role: status. Key Status:"
+  },
+  {
+    "vector_id": 15,
+    "type": "column",
+    "table": "Customer",
+    "column": "Country",
+    "text_preview": "Column: Customer.Country. Type: TEXT. Description: Country stores TEXT data representing the Country (e.g. Brazil, Germany, Canada).. Role: "
+  },
+  {
+    "vector_id": 16,
+    "type": "column",
+    "table": "Customer",
+    "column": "PostalCode",
+    "text_preview": "Column: Customer.PostalCode. Type: TEXT. Description: PostalCode stores TEXT data representing the PostalCode (e.g. 12227-000, 70174, H2G 1A"
+  },
+  {
+    "vector_id": 17,
+    "type": "column",
+    "table": "Customer",
+    "column": "Phone",
+    "text_preview": "Column: Customer.Phone. Type: TEXT. Description: Phone stores TEXT data representing the Phone (e.g. +55 (12) 3923-5555, +49 0711 2842222, +"
+  },
+  {
+    "vector_id": 18,
+    "type": "column",
+    "table": "Customer",
+    "column": "Fax",
+    "text_preview": "Column: Customer.Fax. Type: TEXT. Description: Fax stores TEXT data representing the Fax (e.g. +55 (12) 3923-5566, +420 2 4172 5555, +55 (11"
+  },
+  {
+    "vector_id": 19,
+    "type": "column",
+    "table": "Customer",
+    "column": "Email",
+    "text_preview": "Column: Customer.Email. Type: TEXT. Description: Email stores TEXT data representing the Email (e.g. luisg@embraer.com.br, leonekohler@surfe"
+  },
+  {
+    "vector_id": 20,
+    "type": "column",
+    "table": "Customer",
+    "column": "SupportRepId",
+    "text_preview": "Column: Customer.SupportRepId. Type: INTEGER. Description: SupportRepId stores INTEGER data representing the SupportRepId (e.g. 3, 3, 3).. R"
+  },
+  {
+    "vector_id": 21,
+    "type": "table",
+    "table": "Employee",
+    "column": null,
+    "text_preview": "Table: Employee. Description: Employee contains 8 records across 15 columns (keyed by EmployeeId ).. Business Domain: general_analytics. Ali"
+  },
+  {
+    "vector_id": 22,
+    "type": "column",
+    "table": "Employee",
+    "column": "EmployeeId",
+    "text_preview": "Column: Employee.EmployeeId. Type: INTEGER. Description: EmployeeId stores INTEGER data representing the EmployeeId (e.g. 1, 2, 3).. Role: p"
+  },
+  {
+    "vector_id": 23,
+    "type": "column",
+    "table": "Employee",
+    "column": "LastName",
+    "text_preview": "Column: Employee.LastName. Type: TEXT. Description: LastName stores TEXT data representing the LastName (e.g. Adams, Edwards, Peacock).. Rol"
+  },
+  {
+    "vector_id": 24,
+    "type": "column",
+    "table": "Employee",
+    "column": "FirstName",
+    "text_preview": "Column: Employee.FirstName. Type: TEXT. Description: FirstName stores TEXT data representing the FirstName (e.g. Andrew, Nancy, Jane).. Role"
+  },
+  {
+    "vector_id": 25,
+    "type": "column",
+    "table": "Employee",
+    "column": "Title",
+    "text_preview": "Column: Employee.Title. Type: TEXT. Description: Title stores TEXT data representing the Title (e.g. General Manager, Sales Manager, Sales S"
+  },
+  {
+    "vector_id": 26,
+    "type": "column",
+    "table": "Employee",
+    "column": "ReportsTo",
+    "text_preview": "Column: Employee.ReportsTo. Type: FLOAT. Description: ReportsTo stores FLOAT data representing the ReportsTo (e.g. 1, 1, 2).. Role: measure."
+  },
+  {
+    "vector_id": 27,
+    "type": "column",
+    "table": "Employee",
+    "column": "BirthDate",
+    "text_preview": "Column: Employee.BirthDate. Type: TEXT. Description: BirthDate stores TEXT data representing the BirthDate (e.g. 1962-02-18 00:00:00, 1958-1"
+  },
+  {
+    "vector_id": 28,
+    "type": "column",
+    "table": "Employee",
+    "column": "HireDate",
+    "text_preview": "Column: Employee.HireDate. Type: TEXT. Description: HireDate stores TEXT data representing the HireDate (e.g. 2002-08-14 00:00:00, 2002-05-0"
+  },
+  {
+    "vector_id": 29,
+    "type": "column",
+    "table": "Employee",
+    "column": "Address",
+    "text_preview": "Column: Employee.Address. Type: TEXT. Description: Address stores TEXT data representing the Address (e.g. 11120 Jasper Ave NW, 825 8 Ave SW"
+  },
+  {
+    "vector_id": 30,
+    "type": "column",
+    "table": "Employee",
+    "column": "City",
+    "text_preview": "Column: Employee.City. Type: TEXT. Description: City stores TEXT data representing the City (e.g. Edmonton, Calgary, Calgary).. Role: dimens"
+  },
+  {
+    "vector_id": 31,
+    "type": "column",
+    "table": "Employee",
+    "column": "State",
+    "text_preview": "Column: Employee.State. Type: TEXT. Description: State stores TEXT data representing the State (e.g. AB, AB, AB).. Role: status. Key Status:"
+  },
+  {
+    "vector_id": 32,
+    "type": "column",
+    "table": "Employee",
+    "column": "Country",
+    "text_preview": "Column: Employee.Country. Type: TEXT. Description: Country stores TEXT data representing the Country (e.g. Canada, Canada, Canada).. Role: m"
+  },
+  {
+    "vector_id": 33,
+    "type": "column",
+    "table": "Employee",
+    "column": "PostalCode",
+    "text_preview": "Column: Employee.PostalCode. Type: TEXT. Description: PostalCode stores TEXT data representing the PostalCode (e.g. T5K 2N1, T2P 2T3, T2P 5M"
+  },
+  {
+    "vector_id": 34,
+    "type": "column",
+    "table": "Employee",
+    "column": "Phone",
+    "text_preview": "Column: Employee.Phone. Type: TEXT. Description: Phone stores TEXT data representing the Phone (e.g. +1 (780) 428-9482, +1 (403) 262-3443, +"
+  },
+  {
+    "vector_id": 35,
+    "type": "column",
+    "table": "Employee",
+    "column": "Fax",
+    "text_preview": "Column: Employee.Fax. Type: TEXT. Description: Fax stores TEXT data representing the Fax (e.g. +1 (780) 428-3457, +1 (403) 262-3322, +1 (403"
+  },
+  {
+    "vector_id": 36,
+    "type": "column",
+    "table": "Employee",
+    "column": "Email",
+    "text_preview": "Column: Employee.Email. Type: TEXT. Description: Email stores TEXT data representing the Email (e.g. andrew@chinookcorp.com, nancy@chinookco"
+  },
+  {
+    "vector_id": 37,
+    "type": "table",
+    "table": "Genre",
+    "column": null,
+    "text_preview": "Table: Genre. Description: Genre contains 25 records across 2 columns (keyed by GenreId ).. Business Domain: general_analytics. Aliases: Gen"
+  },
+  {
+    "vector_id": 38,
+    "type": "column",
+    "table": "Genre",
+    "column": "GenreId",
+    "text_preview": "Column: Genre.GenreId. Type: INTEGER. Description: GenreId stores INTEGER data representing the GenreId (e.g. 1, 2, 3).. Role: primary_key. "
+  },
+  {
+    "vector_id": 39,
+    "type": "column",
+    "table": "Genre",
+    "column": "Name",
+    "text_preview": "Column: Genre.Name. Type: TEXT. Description: Name stores TEXT data representing the Name (e.g. Rock, Jazz, Metal).. Role: dimension. Key Sta"
+  },
+  {
+    "vector_id": 40,
+    "type": "table",
+    "table": "Invoice",
+    "column": null,
+    "text_preview": "Table: Invoice. Description: Invoice contains 412 records across 9 columns (keyed by InvoiceId with foreign links via CustomerId).. Business"
+  },
+  {
+    "vector_id": 41,
+    "type": "column",
+    "table": "Invoice",
+    "column": "InvoiceId",
+    "text_preview": "Column: Invoice.InvoiceId. Type: INTEGER. Description: InvoiceId stores INTEGER data representing the InvoiceId (e.g. 98, 121, 143).. Role: "
+  },
+  {
+    "vector_id": 42,
+    "type": "column",
+    "table": "Invoice",
+    "column": "CustomerId",
+    "text_preview": "Column: Invoice.CustomerId. Type: INTEGER. Description: CustomerId stores INTEGER data representing the CustomerId (e.g. 1, 1, 1).. Role: fo"
+  },
+  {
+    "vector_id": 43,
+    "type": "column",
+    "table": "Invoice",
+    "column": "InvoiceDate",
+    "text_preview": "Column: Invoice.InvoiceDate. Type: TEXT. Description: InvoiceDate stores TEXT data representing the InvoiceDate (e.g. 2021-01-01 00:00:00, 2"
+  },
+  {
+    "vector_id": 44,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingAddress",
+    "text_preview": "Column: Invoice.BillingAddress. Type: TEXT. Description: BillingAddress stores TEXT data representing the BillingAddress (e.g. Theodor-Heuss"
+  },
+  {
+    "vector_id": 45,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingCity",
+    "text_preview": "Column: Invoice.BillingCity. Type: TEXT. Description: BillingCity stores TEXT data representing the BillingCity (e.g. Stuttgart, Oslo, Bruss"
+  },
+  {
+    "vector_id": 46,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingState",
+    "text_preview": "Column: Invoice.BillingState. Type: TEXT. Description: BillingState stores TEXT data representing the BillingState (e.g. AB, MA, Dublin).. R"
+  },
+  {
+    "vector_id": 47,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingCountry",
+    "text_preview": "Column: Invoice.BillingCountry. Type: TEXT. Description: BillingCountry stores TEXT data representing the BillingCountry (e.g. Germany, Norw"
+  },
+  {
+    "vector_id": 48,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingPostalCode",
+    "text_preview": "Column: Invoice.BillingPostalCode. Type: TEXT. Description: BillingPostalCode stores TEXT data representing the BillingPostalCode (e.g. 7017"
+  },
+  {
+    "vector_id": 49,
+    "type": "column",
+    "table": "Invoice",
+    "column": "Total",
+    "text_preview": "Column: Invoice.Total. Type: FLOAT. Description: Total stores FLOAT data representing the Total (e.g. 1.98, 3.96, 5.94).. Role: measure. Key"
+  },
+  {
+    "vector_id": 50,
+    "type": "table",
+    "table": "InvoiceLine",
+    "column": null,
+    "text_preview": "Table: InvoiceLine. Description: InvoiceLine contains 2,240 records across 5 columns (keyed by InvoiceLineId with foreign links via InvoiceI"
+  },
+  {
+    "vector_id": 51,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "InvoiceLineId",
+    "text_preview": "Column: InvoiceLine.InvoiceLineId. Type: INTEGER. Description: InvoiceLineId stores INTEGER data representing the InvoiceLineId (e.g. 1, 2, "
+  },
+  {
+    "vector_id": 52,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "InvoiceId",
+    "text_preview": "Column: InvoiceLine.InvoiceId. Type: INTEGER. Description: InvoiceId stores INTEGER data representing the InvoiceId (e.g. 1, 1, 2).. Role: f"
+  },
+  {
+    "vector_id": 53,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "TrackId",
+    "text_preview": "Column: InvoiceLine.TrackId. Type: INTEGER. Description: TrackId stores INTEGER data representing the TrackId (e.g. 1, 2, 2).. Role: identif"
+  },
+  {
+    "vector_id": 54,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "UnitPrice",
+    "text_preview": "Column: InvoiceLine.UnitPrice. Type: FLOAT. Description: UnitPrice stores FLOAT data representing the UnitPrice (e.g. 0.99, 0.99, 0.99).. Ro"
+  },
+  {
+    "vector_id": 55,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "Quantity",
+    "text_preview": "Column: InvoiceLine.Quantity. Type: INTEGER. Description: Quantity stores INTEGER data representing the Quantity (e.g. 1, 1, 1).. Role: meas"
+  },
+  {
+    "vector_id": 56,
+    "type": "table",
+    "table": "MediaType",
+    "column": null,
+    "text_preview": "Table: MediaType. Description: MediaType contains 5 records across 2 columns (keyed by MediaTypeId ).. Business Domain: general_analytics. A"
+  },
+  {
+    "vector_id": 57,
+    "type": "column",
+    "table": "MediaType",
+    "column": "MediaTypeId",
+    "text_preview": "Column: MediaType.MediaTypeId. Type: INTEGER. Description: MediaTypeId stores INTEGER data representing the MediaTypeId (e.g. 1, 2, 3).. Rol"
+  },
+  {
+    "vector_id": 58,
+    "type": "column",
+    "table": "MediaType",
+    "column": "Name",
+    "text_preview": "Column: MediaType.Name. Type: TEXT. Description: Name stores TEXT data representing the Name (e.g. MPEG audio file, Protected AAC audio file"
+  },
+  {
+    "vector_id": 59,
+    "type": "table",
+    "table": "Playlist",
+    "column": null,
+    "text_preview": "Table: Playlist. Description: Playlist contains 18 records across 2 columns (keyed by PlaylistId ).. Business Domain: general_analytics. Ali"
+  },
+  {
+    "vector_id": 60,
+    "type": "column",
+    "table": "Playlist",
+    "column": "PlaylistId",
+    "text_preview": "Column: Playlist.PlaylistId. Type: INTEGER. Description: PlaylistId stores INTEGER data representing the PlaylistId (e.g. 1, 2, 3).. Role: p"
+  },
+  {
+    "vector_id": 61,
+    "type": "column",
+    "table": "Playlist",
+    "column": "Name",
+    "text_preview": "Column: Playlist.Name. Type: TEXT. Description: Name stores TEXT data representing the Name (e.g. Music, Movies, TV Shows).. Role: dimension"
+  },
+  {
+    "vector_id": 62,
+    "type": "table",
+    "table": "PlaylistTrack",
+    "column": null,
+    "text_preview": "Table: PlaylistTrack. Description: PlaylistTrack contains 8,715 records across 2 columns (keyed by TrackId with foreign links via PlaylistId"
+  },
+  {
+    "vector_id": 63,
+    "type": "column",
+    "table": "PlaylistTrack",
+    "column": "PlaylistId",
+    "text_preview": "Column: PlaylistTrack.PlaylistId. Type: INTEGER. Description: PlaylistId stores INTEGER data representing the PlaylistId (e.g. 1, 1, 1).. Ro"
+  },
+  {
+    "vector_id": 64,
+    "type": "column",
+    "table": "PlaylistTrack",
+    "column": "TrackId",
+    "text_preview": "Column: PlaylistTrack.TrackId. Type: INTEGER. Description: TrackId stores INTEGER data representing the TrackId (e.g. 1, 1, 1).. Role: prima"
+  },
+  {
+    "vector_id": 65,
+    "type": "table",
+    "table": "Track",
+    "column": null,
+    "text_preview": "Table: Track. Description: Track contains 3,503 records across 9 columns (keyed by TrackId with foreign links via AlbumId, MediaTypeId, Genr"
+  },
+  {
+    "vector_id": 66,
+    "type": "column",
+    "table": "Track",
+    "column": "TrackId",
+    "text_preview": "Column: Track.TrackId. Type: INTEGER. Description: TrackId stores INTEGER data representing the TrackId (e.g. 1, 2, 3).. Role: primary_key. "
+  },
+  {
+    "vector_id": 67,
+    "type": "column",
+    "table": "Track",
+    "column": "Name",
+    "text_preview": "Column: Track.Name. Type: TEXT. Description: Name stores TEXT data representing the Name (e.g. For Those About To Rock (We Salute You), Ball"
+  },
+  {
+    "vector_id": 68,
+    "type": "column",
+    "table": "Track",
+    "column": "AlbumId",
+    "text_preview": "Column: Track.AlbumId. Type: INTEGER. Description: AlbumId stores INTEGER data representing the AlbumId (e.g. 1, 1, 1).. Role: foreign_key. "
+  },
+  {
+    "vector_id": 69,
+    "type": "column",
+    "table": "Track",
+    "column": "MediaTypeId",
+    "text_preview": "Column: Track.MediaTypeId. Type: INTEGER. Description: MediaTypeId stores INTEGER data representing the MediaTypeId (e.g. 1, 1, 1).. Role: f"
+  },
+  {
+    "vector_id": 70,
+    "type": "column",
+    "table": "Track",
+    "column": "GenreId",
+    "text_preview": "Column: Track.GenreId. Type: INTEGER. Description: GenreId stores INTEGER data representing the GenreId (e.g. 1, 1, 1).. Role: foreign_key. "
+  },
+  {
+    "vector_id": 71,
+    "type": "column",
+    "table": "Track",
+    "column": "Composer",
+    "text_preview": "Column: Track.Composer. Type: TEXT. Description: Composer stores TEXT data representing the Composer (e.g. Angus Young, Malcolm Young, Brian"
+  },
+  {
+    "vector_id": 72,
+    "type": "column",
+    "table": "Track",
+    "column": "Milliseconds",
+    "text_preview": "Column: Track.Milliseconds. Type: INTEGER. Description: Milliseconds stores INTEGER data representing the Milliseconds (e.g. 343719, 342562,"
+  },
+  {
+    "vector_id": 73,
+    "type": "column",
+    "table": "Track",
+    "column": "Bytes",
+    "text_preview": "Column: Track.Bytes. Type: INTEGER. Description: Bytes stores INTEGER data representing the Bytes (e.g. 11170334, 5510424, 3990994).. Role: "
+  },
+  {
+    "vector_id": 74,
+    "type": "column",
+    "table": "Track",
+    "column": "UnitPrice",
+    "text_preview": "Column: Track.UnitPrice. Type: FLOAT. Description: UnitPrice stores FLOAT data representing the UnitPrice (e.g. 0.99, 0.99, 0.99).. Role: me"
+  }
+]

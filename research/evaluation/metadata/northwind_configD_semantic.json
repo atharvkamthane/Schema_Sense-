@@ -1,0 +1,5048 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-07T15:35:07.320792+00:00",
+  "generator": "semantic_metadata.py",
+  "model": "qwen3.5:4b",
+  "database_file": "northwind.sqlite",
+  "database_fingerprint": {
+    "mtime": 1796657447.0983348,
+    "size_bytes": 757760,
+    "table_count": 13,
+    "tables": [
+      "Categories",
+      "CustomerCustomerDemo",
+      "CustomerDemographics",
+      "Customers",
+      "EmployeeTerritories",
+      "Employees",
+      "Order Details",
+      "Orders",
+      "Products",
+      "Regions",
+      "Shippers",
+      "Suppliers",
+      "Territories"
+    ]
+  },
+  "table_count": 13,
+  "tables": {
+    "Categories": {
+      "observed": {
+        "table_name": "Categories",
+        "row_count": 8,
+        "column_count": 4,
+        "columns": {
+          "CategoryID": {
+            "name": "CategoryID",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CategoryName": {
+            "name": "CategoryName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "Beverages",
+              "Condiments",
+              "Confections",
+              "Dairy Products",
+              "Grains/Cereals"
+            ],
+            "top_values": [
+              {
+                "value": "Seafood",
+                "count": 1
+              },
+              {
+                "value": "Produce",
+                "count": 1
+              },
+              {
+                "value": "Meat/Poultry",
+                "count": 1
+              },
+              {
+                "value": "Grains/Cereals",
+                "count": 1
+              },
+              {
+                "value": "Dairy Products",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Description": {
+            "name": "Description",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "Soft drinks, coffees, teas, beers, and ales",
+              "Sweet and savory sauces, relishes, spreads, and seasonings",
+              "Desserts, candies, and sweet breads",
+              "Cheeses",
+              "Breads, crackers, pasta, and cereal"
+            ],
+            "top_values": [
+              {
+                "value": "Sweet and savory sauces, relishes, spreads, and seasonings",
+                "count": 1
+              },
+              {
+                "value": "Soft drinks, coffees, teas, beers, and ales",
+                "count": 1
+              },
+              {
+                "value": "Seaweed and fish",
+                "count": 1
+              },
+              {
+                "value": "Prepared meats",
+                "count": 1
+              },
+              {
+                "value": "Dried fruit and bean curd",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Picture": {
+            "name": "Picture",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00L\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00A\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00L\\x0..."
+            ],
+            "top_values": [
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00L\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00L\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00K\\x0...",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Products.CategoryID->Categories.CategoryID",
+            "source": "Products",
+            "target": "Categories",
+            "source_table": "Products",
+            "target_table": "Categories",
+            "source_col": "CategoryID",
+            "target_col": "CategoryID",
+            "source_display": "Products",
+            "target_display": "Categories",
+            "label": "CategoryID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "This table defines the master list of product categories used to classify items within the database, storing unique identifiers, names, descriptions, and image data for each category.",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "Category Master",
+          "Product Classification",
+          "Category Directory"
+        ],
+        "columns": {
+          "CategoryID": {
+            "description": "A unique integer identifier for each category, serving as the primary key for linking to product records.",
+            "semantic_aliases": [
+              "Category ID",
+              "Category Code",
+              "Cat ID",
+              "CategoryID"
+            ],
+            "business_role": "primary_key"
+          },
+          "CategoryName": {
+            "description": "The human-readable name of the category, such as 'Beverages' or 'Condiments', used for display and filtering.",
+            "semantic_aliases": [
+              "Category Title",
+              "Cat Name",
+              "Category Label",
+              "CategoryName"
+            ],
+            "business_role": "dimension"
+          },
+          "Description": {
+            "description": "A textual summary explaining the contents of the category, providing context for products grouped under it.",
+            "semantic_aliases": [
+              "Category Description",
+              "Cat Desc",
+              "Category Summary",
+              "Description"
+            ],
+            "business_role": "attribute"
+          },
+          "Picture": {
+            "description": "Binary data containing the image file associated with the category, used for visual identification in catalogs.",
+            "semantic_aliases": [
+              "Category Image",
+              "Cat Picture",
+              "Category Photo",
+              "Picture"
+            ],
+            "business_role": "text_content"
+          }
+        },
+        "common_questions": [
+          "How many distinct product categories exist in the system?",
+          "What are the names and descriptions of all available categories?",
+          "Which category contains the most products based on the CategoryID relationship?",
+          "Do all categories have associated image files stored in the Picture column?"
+        ],
+        "generated_at": "2026-12-07T15:31:09.460041+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "CustomerCustomerDemo": {
+      "observed": {
+        "table_name": "CustomerCustomerDemo",
+        "row_count": 0,
+        "column_count": 2,
+        "columns": {
+          "CustomerID": {
+            "name": "CustomerID",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.0,
+            "unique_count": null,
+            "sample_values": [],
+            "top_values": [],
+            "fk_reference": null
+          },
+          "CustomerTypeID": {
+            "name": "CustomerTypeID",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.0,
+            "unique_count": null,
+            "sample_values": [],
+            "top_values": [],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "CustomerCustomerDemo.CustomerID->Customers.CustomerID",
+            "source": "CustomerCustomerDemo",
+            "target": "Customers",
+            "source_table": "CustomerCustomerDemo",
+            "target_table": "Customers",
+            "source_col": "CustomerID",
+            "target_col": "CustomerID",
+            "source_display": "CustomerCustomerDemo",
+            "target_display": "Customers",
+            "label": "CustomerID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "CustomerCustomerDemo.CustomerTypeID->CustomerDemographics.CustomerTypeID",
+            "source": "CustomerCustomerDemo",
+            "target": "CustomerDemographics",
+            "source_table": "CustomerCustomerDemo",
+            "target_table": "CustomerDemographics",
+            "source_col": "CustomerTypeID",
+            "target_col": "CustomerTypeID",
+            "source_display": "CustomerCustomerDemo",
+            "target_display": "CustomerDemographics",
+            "label": "CustomerTypeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "The CustomerCustomerDemo table serves as a staging or intermediate layer linking customer identification and demographic type information, currently containing no data rows.",
+        "business_domain": "customer_relations",
+        "semantic_aliases": [
+          "customer_demo_link",
+          "customer_type_reference"
+        ],
+        "columns": {
+          "CustomerID": {
+            "description": "Stores the unique identifier for a customer, acting as a foreign key to reference the primary customer record.",
+            "semantic_aliases": [
+              "customer_unique_id",
+              "customer_ref",
+              "CustomerID"
+            ],
+            "business_role": "foreign_key"
+          },
+          "CustomerTypeID": {
+            "description": "Stores the classification type of the customer, linking to demographic categorization data.",
+            "semantic_aliases": [
+              "customer_category",
+              "demographic_type",
+              "CustomerTypeID"
+            ],
+            "business_role": "foreign_key"
+          }
+        },
+        "common_questions": [
+          "How many customer types are currently linked to the demo staging table?",
+          "Which customers have been assigned a specific demographic type in this dataset?",
+          "What is the relationship status between CustomerCustomerDemo and the main Customers table given the zero row count?"
+        ],
+        "generated_at": "2026-12-07T15:31:24.439687+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "CustomerDemographics": {
+      "observed": {
+        "table_name": "CustomerDemographics",
+        "row_count": 0,
+        "column_count": 2,
+        "columns": {
+          "CustomerTypeID": {
+            "name": "CustomerTypeID",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.0,
+            "unique_count": null,
+            "sample_values": [],
+            "top_values": [],
+            "fk_reference": null
+          },
+          "CustomerDesc": {
+            "name": "CustomerDesc",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.0,
+            "unique_count": null,
+            "sample_values": [],
+            "top_values": [],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "CustomerCustomerDemo.CustomerTypeID->CustomerDemographics.CustomerTypeID",
+            "source": "CustomerCustomerDemo",
+            "target": "CustomerDemographics",
+            "source_table": "CustomerCustomerDemo",
+            "target_table": "CustomerDemographics",
+            "source_col": "CustomerTypeID",
+            "target_col": "CustomerTypeID",
+            "source_display": "CustomerCustomerDemo",
+            "target_display": "CustomerDemographics",
+            "label": "CustomerTypeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "The CustomerDemographics table stores text-based identifiers and descriptions for customer type classifications, serving as a reference table for categorizing customer segments.",
+        "business_domain": "customer_management",
+        "semantic_aliases": [
+          "customer classification",
+          "client type reference",
+          "customer categorization"
+        ],
+        "columns": {
+          "CustomerTypeID": {
+            "description": "Stores the unique text identifier for a specific customer type, linking to the master customer table to classify customer records.",
+            "semantic_aliases": [
+              "customer type code",
+              "segment ID",
+              "classification key",
+              "CustomerTypeID"
+            ],
+            "business_role": "identifier"
+          },
+          "CustomerDesc": {
+            "description": "Provides a descriptive text label for the customer type, enabling human-readable interpretation of the classification.",
+            "semantic_aliases": [
+              "customer type description",
+              "type label",
+              "segment name",
+              "CustomerDesc"
+            ],
+            "business_role": "text_content"
+          }
+        },
+        "common_questions": [
+          "What are the available customer type classifications in the system?",
+          "Which customer types have descriptive labels defined?",
+          "How are customer records linked to their demographic categories?"
+        ],
+        "generated_at": "2026-12-07T15:31:39.812216+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "Customers": {
+      "observed": {
+        "table_name": "Customers",
+        "row_count": 93,
+        "column_count": 11,
+        "columns": {
+          "CustomerID": {
+            "name": "CustomerID",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 93,
+            "sample_values": [
+              "ALFKI",
+              "ANATR",
+              "ANTON",
+              "AROUT",
+              "BERGS"
+            ],
+            "top_values": [
+              {
+                "value": "ALFKI",
+                "count": 1
+              },
+              {
+                "value": "ANATR",
+                "count": 1
+              },
+              {
+                "value": "ANTON",
+                "count": 1
+              },
+              {
+                "value": "AROUT",
+                "count": 1
+              },
+              {
+                "value": "BERGS",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "name": "CompanyName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 98.9,
+            "unique_count": 92,
+            "sample_values": [
+              "Alfreds Futterkiste",
+              "Ana Trujillo Emparedados y helados",
+              "Antonio Moreno Taquería",
+              "Around the Horn",
+              "Berglunds snabbköp"
+            ],
+            "top_values": [
+              {
+                "value": "IT",
+                "count": 2
+              },
+              {
+                "value": "Wolski  Zajazd",
+                "count": 1
+              },
+              {
+                "value": "Wilman Kala",
+                "count": 1
+              },
+              {
+                "value": "White Clover Markets",
+                "count": 1
+              },
+              {
+                "value": "Wellington Importadora",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ContactName": {
+            "name": "ContactName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 93,
+            "sample_values": [
+              "Maria Anders",
+              "Ana Trujillo",
+              "Antonio Moreno",
+              "Thomas Hardy",
+              "Christina Berglund"
+            ],
+            "top_values": [
+              {
+                "value": "Zbyszek Piestrzeniewicz",
+                "count": 1
+              },
+              {
+                "value": "Yvonne Moncada",
+                "count": 1
+              },
+              {
+                "value": "Yoshi Tannamuri",
+                "count": 1
+              },
+              {
+                "value": "Yoshi Latimer",
+                "count": 1
+              },
+              {
+                "value": "Yang Wang",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ContactTitle": {
+            "name": "ContactTitle",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 14.0,
+            "unique_count": 13,
+            "sample_values": [
+              "Sales Representative",
+              "Owner",
+              "Owner",
+              "Sales Representative",
+              "Order Administrator"
+            ],
+            "top_values": [
+              {
+                "value": "Sales Representative",
+                "count": 17
+              },
+              {
+                "value": "Owner",
+                "count": 17
+              },
+              {
+                "value": "Marketing Manager",
+                "count": 12
+              },
+              {
+                "value": "Sales Manager",
+                "count": 11
+              },
+              {
+                "value": "Accounting Manager",
+                "count": 10
+              }
+            ],
+            "fk_reference": null
+          },
+          "Address": {
+            "name": "Address",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.2,
+            "uniqueness": 97.8,
+            "unique_count": 91,
+            "sample_values": [
+              "Obere Str. 57",
+              "Avda. de la Constitución 2222",
+              "Mataderos  2312",
+              "120 Hanover Sq.",
+              "Berguvsvägen  8"
+            ],
+            "top_values": [
+              {
+                "value": "Åkergatan 24",
+                "count": 1
+              },
+              {
+                "value": "ul. Filtrowa 68",
+                "count": 1
+              },
+              {
+                "value": "Walserweg 21",
+                "count": 1
+              },
+              {
+                "value": "Vinbæltet 34",
+                "count": 1
+              },
+              {
+                "value": "Via Monte Bianco 34",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "City": {
+            "name": "City",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.2,
+            "uniqueness": 74.2,
+            "unique_count": 69,
+            "sample_values": [
+              "Berlin",
+              "México D.F.",
+              "México D.F.",
+              "London",
+              "Luleå"
+            ],
+            "top_values": [
+              {
+                "value": "London",
+                "count": 6
+              },
+              {
+                "value": "México D.F.",
+                "count": 5
+              },
+              {
+                "value": "Sao Paulo",
+                "count": 4
+              },
+              {
+                "value": "Rio de Janeiro",
+                "count": 3
+              },
+              {
+                "value": "Madrid",
+                "count": 3
+              }
+            ],
+            "fk_reference": null
+          },
+          "Region": {
+            "name": "Region",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.2,
+            "uniqueness": 9.7,
+            "unique_count": 9,
+            "sample_values": [
+              "Western Europe",
+              "Central America",
+              "Central America",
+              "British Isles",
+              "Northern Europe"
+            ],
+            "top_values": [
+              {
+                "value": "Western Europe",
+                "count": 28
+              },
+              {
+                "value": "South America",
+                "count": 16
+              },
+              {
+                "value": "North America",
+                "count": 16
+              },
+              {
+                "value": "Southern Europe",
+                "count": 10
+              },
+              {
+                "value": "British Isles",
+                "count": 8
+              }
+            ],
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "name": "PostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 3.2,
+            "uniqueness": 92.5,
+            "unique_count": 86,
+            "sample_values": [
+              "12209",
+              "05021",
+              "05023",
+              "WA1 1DP",
+              "S-958 22"
+            ],
+            "top_values": [
+              {
+                "value": "1010",
+                "count": 3
+              },
+              {
+                "value": "44000",
+                "count": 2
+              },
+              {
+                "value": "05033",
+                "count": 2
+              },
+              {
+                "value": "WX3 6FW",
+                "count": 1
+              },
+              {
+                "value": "WX1 6LT",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Country": {
+            "name": "Country",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.2,
+            "uniqueness": 22.6,
+            "unique_count": 21,
+            "sample_values": [
+              "Germany",
+              "Mexico",
+              "Mexico",
+              "UK",
+              "Sweden"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 13
+              },
+              {
+                "value": "Germany",
+                "count": 11
+              },
+              {
+                "value": "France",
+                "count": 11
+              },
+              {
+                "value": "Brazil",
+                "count": 9
+              },
+              {
+                "value": "UK",
+                "count": 7
+              }
+            ],
+            "fk_reference": null
+          },
+          "Phone": {
+            "name": "Phone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.2,
+            "uniqueness": 97.8,
+            "unique_count": 91,
+            "sample_values": [
+              "030-0074321",
+              "(5) 555-4729",
+              "(5) 555-3932",
+              "(171) 555-7788",
+              "0921-12 34 65"
+            ],
+            "top_values": [
+              {
+                "value": "981-443655",
+                "count": 1
+              },
+              {
+                "value": "91.24.45.40",
+                "count": 1
+              },
+              {
+                "value": "90-224 8858",
+                "count": 1
+              },
+              {
+                "value": "88.60.15.31",
+                "count": 1
+              },
+              {
+                "value": "86 21 32 43",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Fax": {
+            "name": "Fax",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 25.8,
+            "uniqueness": 74.2,
+            "unique_count": 69,
+            "sample_values": [
+              "030-0076545",
+              "(5) 555-3745",
+              "(171) 555-6750",
+              "0921-12 34 67",
+              "0621-08924"
+            ],
+            "top_values": [
+              {
+                "value": "981-443655",
+                "count": 1
+              },
+              {
+                "value": "91.24.45.41",
+                "count": 1
+              },
+              {
+                "value": "90-224 8858",
+                "count": 1
+              },
+              {
+                "value": "88.60.15.32",
+                "count": 1
+              },
+              {
+                "value": "86 22 33 44",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Orders.CustomerID->Customers.CustomerID",
+            "source": "Orders",
+            "target": "Customers",
+            "source_table": "Orders",
+            "target_table": "Customers",
+            "source_col": "CustomerID",
+            "target_col": "CustomerID",
+            "source_display": "Orders",
+            "target_display": "Customers",
+            "label": "CustomerID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "CustomerCustomerDemo.CustomerID->Customers.CustomerID",
+            "source": "CustomerCustomerDemo",
+            "target": "Customers",
+            "source_table": "CustomerCustomerDemo",
+            "target_table": "Customers",
+            "source_col": "CustomerID",
+            "target_col": "CustomerID",
+            "source_display": "CustomerCustomerDemo",
+            "target_display": "Customers",
+            "label": "CustomerID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Customers contains 93 records across 11 columns (keyed by CustomerID ).",
+        "business_domain": "user_management",
+        "semantic_aliases": [
+          "Customers",
+          "customers",
+          "Customer"
+        ],
+        "columns": {
+          "CustomerID": {
+            "description": "CustomerID stores TEXT data representing the CustomerID (e.g. ALFKI, ANATR, ANTON).",
+            "semantic_aliases": [
+              "CustomerID",
+              "customerid"
+            ],
+            "business_role": "primary_key"
+          },
+          "CompanyName": {
+            "description": "CompanyName stores TEXT data representing the CompanyName (e.g. Alfreds Futterkiste, Ana Trujillo Emparedados y helados, Antonio Moreno Taquería).",
+            "semantic_aliases": [
+              "CompanyName",
+              "companyname"
+            ],
+            "business_role": "dimension"
+          },
+          "ContactName": {
+            "description": "ContactName stores TEXT data representing the ContactName (e.g. Maria Anders, Ana Trujillo, Antonio Moreno).",
+            "semantic_aliases": [
+              "ContactName",
+              "contactname"
+            ],
+            "business_role": "dimension"
+          },
+          "ContactTitle": {
+            "description": "ContactTitle stores TEXT data representing the ContactTitle (e.g. Sales Representative, Owner, Owner).",
+            "semantic_aliases": [
+              "ContactTitle",
+              "contacttitle"
+            ],
+            "business_role": "dimension"
+          },
+          "Address": {
+            "description": "Address stores TEXT data representing the Address (e.g. Obere Str. 57, Avda. de la Constitución 2222, Mataderos  2312).",
+            "semantic_aliases": [
+              "Address",
+              "address"
+            ],
+            "business_role": "attribute"
+          },
+          "City": {
+            "description": "City stores TEXT data representing the City (e.g. Berlin, México D.F., México D.F.).",
+            "semantic_aliases": [
+              "City",
+              "city"
+            ],
+            "business_role": "dimension"
+          },
+          "Region": {
+            "description": "Region stores TEXT data representing the Region (e.g. Western Europe, Central America, Central America).",
+            "semantic_aliases": [
+              "Region",
+              "region"
+            ],
+            "business_role": "dimension"
+          },
+          "PostalCode": {
+            "description": "PostalCode stores TEXT data representing the PostalCode (e.g. 12209, 05021, 05023).",
+            "semantic_aliases": [
+              "PostalCode",
+              "postalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Country": {
+            "description": "Country stores TEXT data representing the Country (e.g. Germany, Mexico, Mexico).",
+            "semantic_aliases": [
+              "Country",
+              "country"
+            ],
+            "business_role": "measure"
+          },
+          "Phone": {
+            "description": "Phone stores TEXT data representing the Phone (e.g. 030-0074321, (5) 555-4729, (5) 555-3932).",
+            "semantic_aliases": [
+              "Phone",
+              "phone"
+            ],
+            "business_role": "attribute"
+          },
+          "Fax": {
+            "description": "Fax stores TEXT data representing the Fax (e.g. 030-0076545, (5) 555-3745, (171) 555-6750).",
+            "semantic_aliases": [
+              "Fax",
+              "fax"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "How many records are in Customers?",
+          "What is the distribution of CustomerID in Customers?",
+          "Find details for a specific CustomerID in Customers"
+        ],
+        "generated_at": "2026-12-07T15:32:02.648981+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "EmployeeTerritories": {
+      "observed": {
+        "table_name": "EmployeeTerritories",
+        "row_count": 49,
+        "column_count": 2,
+        "columns": {
+          "EmployeeID": {
+            "name": "EmployeeID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 18.4,
+            "unique_count": 9,
+            "sample_values": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "7",
+                "count": 10
+              },
+              {
+                "value": "2",
+                "count": 7
+              },
+              {
+                "value": "5",
+                "count": 7
+              },
+              {
+                "value": "9",
+                "count": 7
+              },
+              {
+                "value": "6",
+                "count": 5
+              }
+            ],
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "TerritoryID": {
+            "name": "TerritoryID",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 49,
+            "sample_values": [
+              "01581",
+              "01730",
+              "01833",
+              "02116",
+              "02139"
+            ],
+            "top_values": [
+              {
+                "value": "01581",
+                "count": 1
+              },
+              {
+                "value": "01730",
+                "count": 1
+              },
+              {
+                "value": "01833",
+                "count": 1
+              },
+              {
+                "value": "02116",
+                "count": 1
+              },
+              {
+                "value": "02139",
+                "count": 1
+              }
+            ],
+            "fk_reference": "Territories.TerritoryID"
+          }
+        },
+        "relationships": [
+          {
+            "id": "EmployeeTerritories.TerritoryID->Territories.TerritoryID",
+            "source": "EmployeeTerritories",
+            "target": "Territories",
+            "source_table": "EmployeeTerritories",
+            "target_table": "Territories",
+            "source_col": "TerritoryID",
+            "target_col": "TerritoryID",
+            "source_display": "EmployeeTerritories",
+            "target_display": "Territories",
+            "label": "TerritoryID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "EmployeeTerritories.EmployeeID->Employees.EmployeeID",
+            "source": "EmployeeTerritories",
+            "target": "Employees",
+            "source_table": "EmployeeTerritories",
+            "target_table": "Employees",
+            "source_col": "EmployeeID",
+            "target_col": "EmployeeID",
+            "source_display": "EmployeeTerritories",
+            "target_display": "Employees",
+            "label": "EmployeeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "This table maps employees to their assigned territories, serving as a junction table to establish many-to-many relationships between the Employees and Territories tables. It tracks which specific territory each employee is responsible for.",
+        "business_domain": "operations",
+        "semantic_aliases": [
+          "employee territory assignment",
+          "staff region mapping",
+          "employee-territory link"
+        ],
+        "columns": {
+          "EmployeeID": {
+            "description": "Stores the unique identifier for the employee, linking this record to the Employees table to identify the staff member.",
+            "semantic_aliases": [
+              "employee reference",
+              "staff ID",
+              "personnel code",
+              "EmployeeID"
+            ],
+            "business_role": "identifier"
+          },
+          "TerritoryID": {
+            "description": "Acts as the primary key for this table and stores the unique identifier for the territory, linking to the Territories table to define the specific geographic or organizational area.",
+            "semantic_aliases": [
+              "territory reference",
+              "region code",
+              "area ID",
+              "TerritoryID"
+            ],
+            "business_role": "primary_key"
+          }
+        },
+        "common_questions": [
+          "Which employees are assigned to a specific territory?",
+          "How many territories does each employee manage?",
+          "List all unique territory IDs currently staffed by employees."
+        ],
+        "generated_at": "2026-12-07T15:32:19.334947+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "Employees": {
+      "observed": {
+        "table_name": "Employees",
+        "row_count": 9,
+        "column_count": 18,
+        "columns": {
+          "EmployeeID": {
+            "name": "EmployeeID",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "LastName": {
+            "name": "LastName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "Davolio",
+              "Fuller",
+              "Leverling",
+              "Peacock",
+              "Buchanan"
+            ],
+            "top_values": [
+              {
+                "value": "Suyama",
+                "count": 1
+              },
+              {
+                "value": "Peacock",
+                "count": 1
+              },
+              {
+                "value": "Leverling",
+                "count": 1
+              },
+              {
+                "value": "King",
+                "count": 1
+              },
+              {
+                "value": "Fuller",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "FirstName": {
+            "name": "FirstName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "Nancy",
+              "Andrew",
+              "Janet",
+              "Margaret",
+              "Steven"
+            ],
+            "top_values": [
+              {
+                "value": "Steven",
+                "count": 1
+              },
+              {
+                "value": "Robert",
+                "count": 1
+              },
+              {
+                "value": "Nancy",
+                "count": 1
+              },
+              {
+                "value": "Michael",
+                "count": 1
+              },
+              {
+                "value": "Margaret",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Title": {
+            "name": "Title",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 44.4,
+            "unique_count": 4,
+            "sample_values": [
+              "Sales Representative",
+              "Vice President, Sales",
+              "Sales Representative",
+              "Sales Representative",
+              "Sales Manager"
+            ],
+            "top_values": [
+              {
+                "value": "Sales Representative",
+                "count": 6
+              },
+              {
+                "value": "Vice President, Sales",
+                "count": 1
+              },
+              {
+                "value": "Sales Manager",
+                "count": 1
+              },
+              {
+                "value": "Inside Sales Coordinator",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "TitleOfCourtesy": {
+            "name": "TitleOfCourtesy",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 44.4,
+            "unique_count": 4,
+            "sample_values": [
+              "Ms.",
+              "Dr.",
+              "Ms.",
+              "Mrs.",
+              "Mr."
+            ],
+            "top_values": [
+              {
+                "value": "Ms.",
+                "count": 4
+              },
+              {
+                "value": "Mr.",
+                "count": 3
+              },
+              {
+                "value": "Mrs.",
+                "count": 1
+              },
+              {
+                "value": "Dr.",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "BirthDate": {
+            "name": "BirthDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "1968-12-08",
+              "1972-02-19",
+              "1983-08-30",
+              "1957-09-19",
+              "1975-03-04"
+            ],
+            "top_values": [
+              {
+                "value": "1986-01-27",
+                "count": 1
+              },
+              {
+                "value": "1983-08-30",
+                "count": 1
+              },
+              {
+                "value": "1983-07-02",
+                "count": 1
+              },
+              {
+                "value": "1980-05-29",
+                "count": 1
+              },
+              {
+                "value": "1978-01-09",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "HireDate": {
+            "name": "HireDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 88.9,
+            "unique_count": 8,
+            "sample_values": [
+              "2012-05-01",
+              "2012-08-14",
+              "2012-04-01",
+              "2013-05-03",
+              "2013-10-17"
+            ],
+            "top_values": [
+              {
+                "value": "2013-10-17",
+                "count": 2
+              },
+              {
+                "value": "2014-11-15",
+                "count": 1
+              },
+              {
+                "value": "2014-03-05",
+                "count": 1
+              },
+              {
+                "value": "2014-01-02",
+                "count": 1
+              },
+              {
+                "value": "2013-05-03",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Address": {
+            "name": "Address",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "507 - 20th Ave. E.Apt. 2A",
+              "908 W. Capital Way",
+              "722 Moss Bay Blvd.",
+              "4110 Old Redmond Rd.",
+              "14 Garrett Hill"
+            ],
+            "top_values": [
+              {
+                "value": "Edgeham Hollow\r\nWinchester Way",
+                "count": 1
+              },
+              {
+                "value": "Coventry House\r\nMiner Rd.",
+                "count": 1
+              },
+              {
+                "value": "908 W. Capital Way",
+                "count": 1
+              },
+              {
+                "value": "722 Moss Bay Blvd.",
+                "count": 1
+              },
+              {
+                "value": "7 Houndstooth Rd.",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "City": {
+            "name": "City",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 55.6,
+            "unique_count": 5,
+            "sample_values": [
+              "Seattle",
+              "Tacoma",
+              "Kirkland",
+              "Redmond",
+              "London"
+            ],
+            "top_values": [
+              {
+                "value": "London",
+                "count": 4
+              },
+              {
+                "value": "Seattle",
+                "count": 2
+              },
+              {
+                "value": "Tacoma",
+                "count": 1
+              },
+              {
+                "value": "Redmond",
+                "count": 1
+              },
+              {
+                "value": "Kirkland",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Region": {
+            "name": "Region",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 22.2,
+            "unique_count": 2,
+            "sample_values": [
+              "North America",
+              "North America",
+              "North America",
+              "North America",
+              "British Isles"
+            ],
+            "top_values": [
+              {
+                "value": "North America",
+                "count": 5
+              },
+              {
+                "value": "British Isles",
+                "count": 4
+              }
+            ],
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "name": "PostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "98122",
+              "98401",
+              "98033",
+              "98052",
+              "SW1 8JR"
+            ],
+            "top_values": [
+              {
+                "value": "WG2 7LT",
+                "count": 1
+              },
+              {
+                "value": "SW1 8JR",
+                "count": 1
+              },
+              {
+                "value": "RG1 9SP",
+                "count": 1
+              },
+              {
+                "value": "EC2 7JR",
+                "count": 1
+              },
+              {
+                "value": "98401",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Country": {
+            "name": "Country",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 22.2,
+            "unique_count": 2,
+            "sample_values": [
+              "USA",
+              "USA",
+              "USA",
+              "USA",
+              "UK"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 5
+              },
+              {
+                "value": "UK",
+                "count": 4
+              }
+            ],
+            "fk_reference": null
+          },
+          "HomePhone": {
+            "name": "HomePhone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "(206) 555-9857",
+              "(206) 555-9482",
+              "(206) 555-3412",
+              "(206) 555-8122",
+              "(71) 555-4848"
+            ],
+            "top_values": [
+              {
+                "value": "(71) 555-7773",
+                "count": 1
+              },
+              {
+                "value": "(71) 555-5598",
+                "count": 1
+              },
+              {
+                "value": "(71) 555-4848",
+                "count": 1
+              },
+              {
+                "value": "(71) 555-4444",
+                "count": 1
+              },
+              {
+                "value": "(206) 555-9857",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Extension": {
+            "name": "Extension",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "5467",
+              "3457",
+              "3355",
+              "5176",
+              "3453"
+            ],
+            "top_values": [
+              {
+                "value": "5467",
+                "count": 1
+              },
+              {
+                "value": "5176",
+                "count": 1
+              },
+              {
+                "value": "465",
+                "count": 1
+              },
+              {
+                "value": "452",
+                "count": 1
+              },
+              {
+                "value": "428",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Photo": {
+            "name": "Photo",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00N\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00K\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00J\\x0...",
+              "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00K\\x0..."
+            ],
+            "top_values": [
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00N\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00N\\x0...",
+                "count": 1
+              },
+              {
+                "value": "b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00K\\x0...",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Notes": {
+            "name": "Notes",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 9,
+            "sample_values": [
+              "Education includes a BA in psychology from Colorado State University in 1970.  She also completed \"The Art of the Col...",
+              "Andrew received his BTS commercial in 1974 and a Ph.D. in international marketing from the University of Dallas in 19...",
+              "Janet has a BS degree in chemistry from Boston College (1984).  She has also completed a certificate program in food ...",
+              "Margaret holds a BA in English literature from Concordia College (1958) and an MA from the American Institute of Culi...",
+              "Steven Buchanan graduated from St. Andrews University, Scotland, with a BSC degree in 1976.  Upon joining the company..."
+            ],
+            "top_values": [
+              {
+                "value": "Steven Buchanan graduated from St. Andrews University, Scotland, with a BSC degree in 1976.  Upon joining the company...",
+                "count": 1
+              },
+              {
+                "value": "Robert King served in the Peace Corps and traveled extensively before completing his degree in English at the Univers...",
+                "count": 1
+              },
+              {
+                "value": "Michael is a graduate of Sussex University (MA, economics, 1983) and the University of California at Los Angeles (MBA...",
+                "count": 1
+              },
+              {
+                "value": "Margaret holds a BA in English literature from Concordia College (1958) and an MA from the American Institute of Culi...",
+                "count": 1
+              },
+              {
+                "value": "Laura received a BA in psychology from the University of Washington.  She has also completed a course in business Fre...",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ReportsTo": {
+            "name": "ReportsTo",
+            "type": "FLOAT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 11.1,
+            "uniqueness": 22.2,
+            "unique_count": 2,
+            "sample_values": [
+              "2",
+              "2",
+              "2",
+              "2",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "2",
+                "count": 5
+              },
+              {
+                "value": "5",
+                "count": 3
+              }
+            ],
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "PhotoPath": {
+            "name": "PhotoPath",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 55.6,
+            "unique_count": 5,
+            "sample_values": [
+              "http://accweb/emmployees/davolio.bmp",
+              "http://accweb/emmployees/fuller.bmp",
+              "http://accweb/emmployees/leverling.bmp",
+              "http://accweb/emmployees/peacock.bmp",
+              "http://accweb/emmployees/buchanan.bmp"
+            ],
+            "top_values": [
+              {
+                "value": "http://accweb/emmployees/davolio.bmp",
+                "count": 5
+              },
+              {
+                "value": "http://accweb/emmployees/peacock.bmp",
+                "count": 1
+              },
+              {
+                "value": "http://accweb/emmployees/leverling.bmp",
+                "count": 1
+              },
+              {
+                "value": "http://accweb/emmployees/fuller.bmp",
+                "count": 1
+              },
+              {
+                "value": "http://accweb/emmployees/buchanan.bmp",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Orders.EmployeeID->Employees.EmployeeID",
+            "source": "Orders",
+            "target": "Employees",
+            "source_table": "Orders",
+            "target_table": "Employees",
+            "source_col": "EmployeeID",
+            "target_col": "EmployeeID",
+            "source_display": "Orders",
+            "target_display": "Employees",
+            "label": "EmployeeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Employees.ReportsTo->Employees.EmployeeID",
+            "source": "Employees",
+            "target": "Employees",
+            "source_table": "Employees",
+            "target_table": "Employees",
+            "source_col": "ReportsTo",
+            "target_col": "EmployeeID",
+            "source_display": "Employees",
+            "target_display": "Employees",
+            "label": "ReportsTo",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "EmployeeTerritories.EmployeeID->Employees.EmployeeID",
+            "source": "EmployeeTerritories",
+            "target": "Employees",
+            "source_table": "EmployeeTerritories",
+            "target_table": "Employees",
+            "source_col": "EmployeeID",
+            "target_col": "EmployeeID",
+            "source_display": "EmployeeTerritories",
+            "target_display": "Employees",
+            "label": "EmployeeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Employees contains 9 records across 18 columns (keyed by EmployeeID ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Employees",
+          "employees",
+          "Employee"
+        ],
+        "columns": {
+          "EmployeeID": {
+            "description": "EmployeeID stores INTEGER data representing the EmployeeID (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "EmployeeID",
+              "employeeid"
+            ],
+            "business_role": "primary_key"
+          },
+          "LastName": {
+            "description": "LastName stores TEXT data representing the LastName (e.g. Davolio, Fuller, Leverling).",
+            "semantic_aliases": [
+              "LastName",
+              "lastname"
+            ],
+            "business_role": "dimension"
+          },
+          "FirstName": {
+            "description": "FirstName stores TEXT data representing the FirstName (e.g. Nancy, Andrew, Janet).",
+            "semantic_aliases": [
+              "FirstName",
+              "firstname"
+            ],
+            "business_role": "dimension"
+          },
+          "Title": {
+            "description": "Title stores TEXT data representing the Title (e.g. Sales Representative, Vice President, Sales, Sales Representative).",
+            "semantic_aliases": [
+              "Title",
+              "title"
+            ],
+            "business_role": "dimension"
+          },
+          "TitleOfCourtesy": {
+            "description": "TitleOfCourtesy stores TEXT data representing the TitleOfCourtesy (e.g. Ms., Dr., Ms.).",
+            "semantic_aliases": [
+              "TitleOfCourtesy",
+              "titleofcourtesy"
+            ],
+            "business_role": "dimension"
+          },
+          "BirthDate": {
+            "description": "BirthDate stores TEXT data representing the BirthDate (e.g. 1968-12-08, 1972-02-19, 1983-08-30).",
+            "semantic_aliases": [
+              "BirthDate",
+              "birthdate"
+            ],
+            "business_role": "timestamp"
+          },
+          "HireDate": {
+            "description": "HireDate stores TEXT data representing the HireDate (e.g. 2012-05-01, 2012-08-14, 2012-04-01).",
+            "semantic_aliases": [
+              "HireDate",
+              "hiredate"
+            ],
+            "business_role": "timestamp"
+          },
+          "Address": {
+            "description": "Address stores TEXT data representing the Address (e.g. 507 - 20th Ave. E.Apt. 2A, 908 W. Capital Way, 722 Moss Bay Blvd.).",
+            "semantic_aliases": [
+              "Address",
+              "address"
+            ],
+            "business_role": "attribute"
+          },
+          "City": {
+            "description": "City stores TEXT data representing the City (e.g. Seattle, Tacoma, Kirkland).",
+            "semantic_aliases": [
+              "City",
+              "city"
+            ],
+            "business_role": "dimension"
+          },
+          "Region": {
+            "description": "Region stores TEXT data representing the Region (e.g. North America, North America, North America).",
+            "semantic_aliases": [
+              "Region",
+              "region"
+            ],
+            "business_role": "dimension"
+          },
+          "PostalCode": {
+            "description": "PostalCode stores TEXT data representing the PostalCode (e.g. 98122, 98401, 98033).",
+            "semantic_aliases": [
+              "PostalCode",
+              "postalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Country": {
+            "description": "Country stores TEXT data representing the Country (e.g. USA, USA, USA).",
+            "semantic_aliases": [
+              "Country",
+              "country"
+            ],
+            "business_role": "measure"
+          },
+          "HomePhone": {
+            "description": "HomePhone stores TEXT data representing the HomePhone (e.g. (206) 555-9857, (206) 555-9482, (206) 555-3412).",
+            "semantic_aliases": [
+              "HomePhone",
+              "homephone"
+            ],
+            "business_role": "attribute"
+          },
+          "Extension": {
+            "description": "Extension stores TEXT data representing the Extension (e.g. 5467, 3457, 3355).",
+            "semantic_aliases": [
+              "Extension",
+              "extension"
+            ],
+            "business_role": "attribute"
+          },
+          "Photo": {
+            "description": "Photo stores TEXT data representing the Photo (e.g. b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00N\\x0..., b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00P\\x0..., b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01\\x02\\x00\\x00d\\x00d\\x00\\x00\\xff\\xec\\x00\\x11Ducky\\x00\\x01\\x00\\x04\\x00\\x00\\x00K\\x0...).",
+            "semantic_aliases": [
+              "Photo",
+              "photo"
+            ],
+            "business_role": "attribute"
+          },
+          "Notes": {
+            "description": "Notes stores TEXT data representing the Notes (e.g. Education includes a BA in psychology from Colorado State University in 1970.  She also completed \"The Art of the Col..., Andrew received his BTS commercial in 1974 and a Ph.D. in international marketing from the University of Dallas in 19..., Janet has a BS degree in chemistry from Boston College (1984).  She has also completed a certificate program in food ...).",
+            "semantic_aliases": [
+              "Notes",
+              "notes"
+            ],
+            "business_role": "attribute"
+          },
+          "ReportsTo": {
+            "description": "ReportsTo stores FLOAT data representing the ReportsTo (e.g. 2, 2, 2).",
+            "semantic_aliases": [
+              "ReportsTo",
+              "reportsto"
+            ],
+            "business_role": "measure"
+          },
+          "PhotoPath": {
+            "description": "PhotoPath stores TEXT data representing the PhotoPath (e.g. http://accweb/emmployees/davolio.bmp, http://accweb/emmployees/fuller.bmp, http://accweb/emmployees/leverling.bmp).",
+            "semantic_aliases": [
+              "PhotoPath",
+              "photopath"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "How many records are in Employees?",
+          "What is the distribution of EmployeeID in Employees?",
+          "Find details for a specific EmployeeID in Employees"
+        ],
+        "generated_at": "2026-12-07T15:32:42.927138+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Order Details": {
+      "observed": {
+        "table_name": "Order Details",
+        "row_count": 2155,
+        "column_count": 5,
+        "columns": {
+          "OrderID": {
+            "name": "OrderID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 38.5,
+            "unique_count": 830,
+            "sample_values": [
+              "10248",
+              "10248",
+              "10248",
+              "10249",
+              "10249"
+            ],
+            "top_values": [
+              {
+                "value": "11077",
+                "count": 25
+              },
+              {
+                "value": "10657",
+                "count": 6
+              },
+              {
+                "value": "10847",
+                "count": 6
+              },
+              {
+                "value": "10979",
+                "count": 6
+              },
+              {
+                "value": "10273",
+                "count": 5
+              }
+            ],
+            "fk_reference": "Orders.OrderID"
+          },
+          "ProductID": {
+            "name": "ProductID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 3.6,
+            "unique_count": 77,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "59",
+                "count": 54
+              },
+              {
+                "value": "24",
+                "count": 51
+              },
+              {
+                "value": "31",
+                "count": 51
+              },
+              {
+                "value": "60",
+                "count": 51
+              },
+              {
+                "value": "56",
+                "count": 50
+              }
+            ],
+            "fk_reference": "Products.ProductID"
+          },
+          "UnitPrice": {
+            "name": "UnitPrice",
+            "type": "FLOAT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 5.4,
+            "unique_count": 116,
+            "sample_values": [
+              "14",
+              "9.8",
+              "34.8",
+              "18.6",
+              "42.4"
+            ],
+            "top_values": [
+              {
+                "value": "18",
+                "count": 102
+              },
+              {
+                "value": "10",
+                "count": 71
+              },
+              {
+                "value": "14",
+                "count": 56
+              },
+              {
+                "value": "12.5",
+                "count": 55
+              },
+              {
+                "value": "19",
+                "count": 53
+              }
+            ],
+            "fk_reference": null
+          },
+          "Quantity": {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 2.6,
+            "unique_count": 55,
+            "sample_values": [
+              "12",
+              "10",
+              "5",
+              "9",
+              "40"
+            ],
+            "top_values": [
+              {
+                "value": "20",
+                "count": 252
+              },
+              {
+                "value": "30",
+                "count": 194
+              },
+              {
+                "value": "10",
+                "count": 181
+              },
+              {
+                "value": "15",
+                "count": 169
+              },
+              {
+                "value": "40",
+                "count": 113
+              }
+            ],
+            "fk_reference": null
+          },
+          "Discount": {
+            "name": "Discount",
+            "type": "FLOAT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.5,
+            "unique_count": 11,
+            "sample_values": [
+              "0.0",
+              "0.0",
+              "0.0",
+              "0.0",
+              "0.0"
+            ],
+            "top_values": [
+              {
+                "value": "0.0",
+                "count": 1317
+              },
+              {
+                "value": "0.05",
+                "count": 185
+              },
+              {
+                "value": "0.1",
+                "count": 173
+              },
+              {
+                "value": "0.2",
+                "count": 161
+              },
+              {
+                "value": "0.15",
+                "count": 157
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Order Details.ProductID->Products.ProductID",
+            "source": "Order Details",
+            "target": "Products",
+            "source_table": "Order Details",
+            "target_table": "Products",
+            "source_col": "ProductID",
+            "target_col": "ProductID",
+            "source_display": "Order Details",
+            "target_display": "Products",
+            "label": "ProductID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Order Details.OrderID->Orders.OrderID",
+            "source": "Order Details",
+            "target": "Orders",
+            "source_table": "Order Details",
+            "target_table": "Orders",
+            "source_col": "OrderID",
+            "target_col": "OrderID",
+            "source_display": "Order Details",
+            "target_display": "Orders",
+            "label": "OrderID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Order Details contains 2,155 records across 5 columns (keyed by OrderID, ProductID with foreign links via OrderID, ProductID).",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "Order Details",
+          "order details",
+          "Order Detail"
+        ],
+        "columns": {
+          "OrderID": {
+            "description": "OrderID stores INTEGER data representing the OrderID (e.g. 10248, 10248, 10248).",
+            "semantic_aliases": [
+              "OrderID",
+              "orderid"
+            ],
+            "business_role": "primary_key"
+          },
+          "ProductID": {
+            "description": "ProductID stores INTEGER data representing the ProductID (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "ProductID",
+              "productid"
+            ],
+            "business_role": "primary_key"
+          },
+          "UnitPrice": {
+            "description": "UnitPrice stores FLOAT data representing the UnitPrice (e.g. 14, 9.8, 34.8).",
+            "semantic_aliases": [
+              "UnitPrice",
+              "unitprice"
+            ],
+            "business_role": "measure"
+          },
+          "Quantity": {
+            "description": "Quantity stores INTEGER data representing the Quantity (e.g. 12, 10, 5).",
+            "semantic_aliases": [
+              "Quantity",
+              "quantity"
+            ],
+            "business_role": "measure"
+          },
+          "Discount": {
+            "description": "Discount stores FLOAT data representing the Discount (e.g. 0.0, 0.0, 0.0).",
+            "semantic_aliases": [
+              "Discount",
+              "discount"
+            ],
+            "business_role": "measure"
+          }
+        },
+        "common_questions": [
+          "How many records are in Order Details?",
+          "What is the distribution of OrderID in Order Details?",
+          "Find details for a specific OrderID in Order Details"
+        ],
+        "generated_at": "2026-12-07T15:33:05.304851+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Orders": {
+      "observed": {
+        "table_name": "Orders",
+        "row_count": 830,
+        "column_count": 14,
+        "columns": {
+          "OrderID": {
+            "name": "OrderID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 830,
+            "sample_values": [
+              "10258",
+              "10270",
+              "10275",
+              "10285",
+              "10292"
+            ],
+            "top_values": [
+              {
+                "value": "10248",
+                "count": 1
+              },
+              {
+                "value": "10249",
+                "count": 1
+              },
+              {
+                "value": "10250",
+                "count": 1
+              },
+              {
+                "value": "10251",
+                "count": 1
+              },
+              {
+                "value": "10252",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CustomerID": {
+            "name": "CustomerID",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 10.7,
+            "unique_count": 89,
+            "sample_values": [
+              "ALFKI",
+              "ALFKI",
+              "ALFKI",
+              "ALFKI",
+              "ALFKI"
+            ],
+            "top_values": [
+              {
+                "value": "SAVEA",
+                "count": 31
+              },
+              {
+                "value": "ERNSH",
+                "count": 30
+              },
+              {
+                "value": "QUICK",
+                "count": 28
+              },
+              {
+                "value": "FOLKO",
+                "count": 19
+              },
+              {
+                "value": "HUNGO",
+                "count": 19
+              }
+            ],
+            "fk_reference": "Customers.CustomerID"
+          },
+          "EmployeeID": {
+            "name": "EmployeeID",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 1.1,
+            "unique_count": 9,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "4",
+                "count": 156
+              },
+              {
+                "value": "3",
+                "count": 127
+              },
+              {
+                "value": "1",
+                "count": 123
+              },
+              {
+                "value": "8",
+                "count": 104
+              },
+              {
+                "value": "2",
+                "count": 96
+              }
+            ],
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "OrderDate": {
+            "name": "OrderDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 57.8,
+            "unique_count": 480,
+            "sample_values": [
+              "2016-07-04",
+              "2016-07-05",
+              "2016-07-08",
+              "2016-07-08",
+              "2016-07-09"
+            ],
+            "top_values": [
+              {
+                "value": "2018-02-26",
+                "count": 6
+              },
+              {
+                "value": "2018-05-06",
+                "count": 4
+              },
+              {
+                "value": "2018-05-05",
+                "count": 4
+              },
+              {
+                "value": "2018-04-30",
+                "count": 4
+              },
+              {
+                "value": "2018-04-27",
+                "count": 4
+              }
+            ],
+            "fk_reference": null
+          },
+          "RequiredDate": {
+            "name": "RequiredDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 54.7,
+            "unique_count": 454,
+            "sample_values": [
+              "2016-08-01",
+              "2016-08-16",
+              "2016-08-05",
+              "2016-08-05",
+              "2016-08-06"
+            ],
+            "top_values": [
+              {
+                "value": "2018-03-26",
+                "count": 7
+              },
+              {
+                "value": "2018-04-28",
+                "count": 6
+              },
+              {
+                "value": "2018-05-15",
+                "count": 5
+              },
+              {
+                "value": "2018-05-06",
+                "count": 5
+              },
+              {
+                "value": "2018-04-27",
+                "count": 5
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShippedDate": {
+            "name": "ShippedDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.5,
+            "uniqueness": 46.6,
+            "unique_count": 387,
+            "sample_values": [
+              "2016-07-16",
+              "2016-07-10",
+              "2016-07-12",
+              "2016-07-15",
+              "2016-07-11"
+            ],
+            "top_values": [
+              {
+                "value": "2018-04-10",
+                "count": 8
+              },
+              {
+                "value": "2018-03-18",
+                "count": 7
+              },
+              {
+                "value": "2018-05-01",
+                "count": 6
+              },
+              {
+                "value": "2018-04-24",
+                "count": 6
+              },
+              {
+                "value": "2018-04-08",
+                "count": 6
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipVia": {
+            "name": "ShipVia",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.4,
+            "unique_count": 3,
+            "sample_values": [
+              "3",
+              "1",
+              "2",
+              "1",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "2",
+                "count": 326
+              },
+              {
+                "value": "3",
+                "count": 255
+              },
+              {
+                "value": "1",
+                "count": 249
+              }
+            ],
+            "fk_reference": "Shippers.ShipperID"
+          },
+          "Freight": {
+            "name": "Freight",
+            "type": "FLOAT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 96.3,
+            "unique_count": 799,
+            "sample_values": [
+              "32.38",
+              "11.61",
+              "65.83",
+              "41.34",
+              "51.3"
+            ],
+            "top_values": [
+              {
+                "value": "53.05",
+                "count": 2
+              },
+              {
+                "value": "44.12",
+                "count": 2
+              },
+              {
+                "value": "36.71",
+                "count": 2
+              },
+              {
+                "value": "30.34",
+                "count": 2
+              },
+              {
+                "value": "29.59",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipName": {
+            "name": "ShipName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 10.8,
+            "unique_count": 90,
+            "sample_values": [
+              "Vins et alcools Chevalier",
+              "Toms Spezialitäten",
+              "Hanari Carnes",
+              "Victuailles en stock",
+              "Suprêmes délices"
+            ],
+            "top_values": [
+              {
+                "value": "Save-a-lot Markets",
+                "count": 31
+              },
+              {
+                "value": "Ernst Handel",
+                "count": 30
+              },
+              {
+                "value": "QUICK-Stop",
+                "count": 28
+              },
+              {
+                "value": "Hungry Owl All-Night Grocers",
+                "count": 19
+              },
+              {
+                "value": "Folk och fä HB",
+                "count": 19
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipAddress": {
+            "name": "ShipAddress",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 10.7,
+            "unique_count": 89,
+            "sample_values": [
+              "59 rue de l-Abbaye",
+              "Luisenstr. 48",
+              "Rua do Paço, 67",
+              "2, rue du Commerce",
+              "Boulevard Tirou, 255"
+            ],
+            "top_values": [
+              {
+                "value": "187 Suffolk Ln.",
+                "count": 31
+              },
+              {
+                "value": "Kirchgasse 6",
+                "count": 30
+              },
+              {
+                "value": "Taucherstraße 10",
+                "count": 28
+              },
+              {
+                "value": "Åkergatan 24",
+                "count": 19
+              },
+              {
+                "value": "8 Johnstown Road",
+                "count": 19
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipCity": {
+            "name": "ShipCity",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 8.4,
+            "unique_count": 70,
+            "sample_values": [
+              "Reims",
+              "Münster",
+              "Rio de Janeiro",
+              "Lyon",
+              "Charleroi"
+            ],
+            "top_values": [
+              {
+                "value": "Rio de Janeiro",
+                "count": 34
+              },
+              {
+                "value": "London",
+                "count": 33
+              },
+              {
+                "value": "Sao Paulo",
+                "count": 31
+              },
+              {
+                "value": "Boise",
+                "count": 31
+              },
+              {
+                "value": "Graz",
+                "count": 30
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipRegion": {
+            "name": "ShipRegion",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 1.1,
+            "unique_count": 9,
+            "sample_values": [
+              "Western Europe",
+              "Western Europe",
+              "South America",
+              "Western Europe",
+              "Western Europe"
+            ],
+            "top_values": [
+              {
+                "value": "Western Europe",
+                "count": 276
+              },
+              {
+                "value": "North America",
+                "count": 152
+              },
+              {
+                "value": "South America",
+                "count": 145
+              },
+              {
+                "value": "British Isles",
+                "count": 75
+              },
+              {
+                "value": "Southern Europe",
+                "count": 64
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipPostalCode": {
+            "name": "ShipPostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 2.3,
+            "uniqueness": 10.0,
+            "unique_count": 83,
+            "sample_values": [
+              "51100",
+              "44087",
+              "05454-876",
+              "69004",
+              "B-6000"
+            ],
+            "top_values": [
+              {
+                "value": "83720",
+                "count": 31
+              },
+              {
+                "value": "8010",
+                "count": 30
+              },
+              {
+                "value": "1307",
+                "count": 28
+              },
+              {
+                "value": "S-844 67",
+                "count": 19
+              },
+              {
+                "value": "5022",
+                "count": 19
+              }
+            ],
+            "fk_reference": null
+          },
+          "ShipCountry": {
+            "name": "ShipCountry",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 2.5,
+            "unique_count": 21,
+            "sample_values": [
+              "France",
+              "Germany",
+              "Brazil",
+              "France",
+              "Belgium"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 122
+              },
+              {
+                "value": "Germany",
+                "count": 122
+              },
+              {
+                "value": "Brazil",
+                "count": 83
+              },
+              {
+                "value": "France",
+                "count": 77
+              },
+              {
+                "value": "UK",
+                "count": 56
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Orders.ShipVia->Shippers.ShipperID",
+            "source": "Orders",
+            "target": "Shippers",
+            "source_table": "Orders",
+            "target_table": "Shippers",
+            "source_col": "ShipVia",
+            "target_col": "ShipperID",
+            "source_display": "Orders",
+            "target_display": "Shippers",
+            "label": "ShipVia",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Orders.EmployeeID->Employees.EmployeeID",
+            "source": "Orders",
+            "target": "Employees",
+            "source_table": "Orders",
+            "target_table": "Employees",
+            "source_col": "EmployeeID",
+            "target_col": "EmployeeID",
+            "source_display": "Orders",
+            "target_display": "Employees",
+            "label": "EmployeeID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Orders.CustomerID->Customers.CustomerID",
+            "source": "Orders",
+            "target": "Customers",
+            "source_table": "Orders",
+            "target_table": "Customers",
+            "source_col": "CustomerID",
+            "target_col": "CustomerID",
+            "source_display": "Orders",
+            "target_display": "Customers",
+            "label": "CustomerID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Order Details.OrderID->Orders.OrderID",
+            "source": "Order Details",
+            "target": "Orders",
+            "source_table": "Order Details",
+            "target_table": "Orders",
+            "source_col": "OrderID",
+            "target_col": "OrderID",
+            "source_display": "Order Details",
+            "target_display": "Orders",
+            "label": "OrderID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Orders contains 830 records across 14 columns (keyed by OrderID with foreign links via CustomerID, EmployeeID).",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "Orders",
+          "orders",
+          "Order"
+        ],
+        "columns": {
+          "OrderID": {
+            "description": "OrderID stores INTEGER data representing the OrderID (e.g. 10258, 10270, 10275).",
+            "semantic_aliases": [
+              "OrderID",
+              "orderid"
+            ],
+            "business_role": "primary_key"
+          },
+          "CustomerID": {
+            "description": "CustomerID stores TEXT data representing the CustomerID (e.g. ALFKI, ALFKI, ALFKI).",
+            "semantic_aliases": [
+              "CustomerID",
+              "customerid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "EmployeeID": {
+            "description": "EmployeeID stores INTEGER data representing the EmployeeID (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "EmployeeID",
+              "employeeid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "OrderDate": {
+            "description": "OrderDate stores TEXT data representing the OrderDate (e.g. 2016-07-04, 2016-07-05, 2016-07-08).",
+            "semantic_aliases": [
+              "OrderDate",
+              "orderdate"
+            ],
+            "business_role": "timestamp"
+          },
+          "RequiredDate": {
+            "description": "RequiredDate stores TEXT data representing the RequiredDate (e.g. 2016-08-01, 2016-08-16, 2016-08-05).",
+            "semantic_aliases": [
+              "RequiredDate",
+              "requireddate"
+            ],
+            "business_role": "timestamp"
+          },
+          "ShippedDate": {
+            "description": "ShippedDate stores TEXT data representing the ShippedDate (e.g. 2016-07-16, 2016-07-10, 2016-07-12).",
+            "semantic_aliases": [
+              "ShippedDate",
+              "shippeddate"
+            ],
+            "business_role": "timestamp"
+          },
+          "ShipVia": {
+            "description": "ShipVia stores INTEGER data representing the ShipVia (e.g. 3, 1, 2).",
+            "semantic_aliases": [
+              "ShipVia",
+              "shipvia"
+            ],
+            "business_role": "measure"
+          },
+          "Freight": {
+            "description": "Freight stores FLOAT data representing the Freight (e.g. 32.38, 11.61, 65.83).",
+            "semantic_aliases": [
+              "Freight",
+              "freight"
+            ],
+            "business_role": "measure"
+          },
+          "ShipName": {
+            "description": "ShipName stores TEXT data representing the ShipName (e.g. Vins et alcools Chevalier, Toms Spezialitäten, Hanari Carnes).",
+            "semantic_aliases": [
+              "ShipName",
+              "shipname"
+            ],
+            "business_role": "dimension"
+          },
+          "ShipAddress": {
+            "description": "ShipAddress stores TEXT data representing the ShipAddress (e.g. 59 rue de l-Abbaye, Luisenstr. 48, Rua do Paço, 67).",
+            "semantic_aliases": [
+              "ShipAddress",
+              "shipaddress"
+            ],
+            "business_role": "attribute"
+          },
+          "ShipCity": {
+            "description": "ShipCity stores TEXT data representing the ShipCity (e.g. Reims, Münster, Rio de Janeiro).",
+            "semantic_aliases": [
+              "ShipCity",
+              "shipcity"
+            ],
+            "business_role": "dimension"
+          },
+          "ShipRegion": {
+            "description": "ShipRegion stores TEXT data representing the ShipRegion (e.g. Western Europe, Western Europe, South America).",
+            "semantic_aliases": [
+              "ShipRegion",
+              "shipregion"
+            ],
+            "business_role": "dimension"
+          },
+          "ShipPostalCode": {
+            "description": "ShipPostalCode stores TEXT data representing the ShipPostalCode (e.g. 51100, 44087, 05454-876).",
+            "semantic_aliases": [
+              "ShipPostalCode",
+              "shippostalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "ShipCountry": {
+            "description": "ShipCountry stores TEXT data representing the ShipCountry (e.g. France, Germany, Brazil).",
+            "semantic_aliases": [
+              "ShipCountry",
+              "shipcountry"
+            ],
+            "business_role": "measure"
+          }
+        },
+        "common_questions": [
+          "How many records are in Orders?",
+          "What is the distribution of OrderID in Orders?",
+          "Find details for a specific OrderID in Orders"
+        ],
+        "generated_at": "2026-12-07T15:33:28.238102+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Products": {
+      "observed": {
+        "table_name": "Products",
+        "row_count": 77,
+        "column_count": 10,
+        "columns": {
+          "ProductID": {
+            "name": "ProductID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 77,
+            "sample_values": [
+              "1",
+              "2",
+              "24",
+              "34",
+              "35"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ProductName": {
+            "name": "ProductName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 77,
+            "sample_values": [
+              "Chai",
+              "Chang",
+              "Aniseed Syrup",
+              "Chef Anton's Cajun Seasoning",
+              "Chef Anton's Gumbo Mix"
+            ],
+            "top_values": [
+              {
+                "value": "Zaanse koeken",
+                "count": 1
+              },
+              {
+                "value": "Wimmers gute Semmelknödel",
+                "count": 1
+              },
+              {
+                "value": "Vegie-spread",
+                "count": 1
+              },
+              {
+                "value": "Valkoinen suklaa",
+                "count": 1
+              },
+              {
+                "value": "Uncle Bob's Organic Dried Pears",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "SupplierID": {
+            "name": "SupplierID",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 37.7,
+            "unique_count": 29,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "2",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "7",
+                "count": 5
+              },
+              {
+                "value": "12",
+                "count": 5
+              },
+              {
+                "value": "2",
+                "count": 4
+              },
+              {
+                "value": "8",
+                "count": 4
+              },
+              {
+                "value": "1",
+                "count": 3
+              }
+            ],
+            "fk_reference": "Suppliers.SupplierID"
+          },
+          "CategoryID": {
+            "name": "CategoryID",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 10.4,
+            "unique_count": 8,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "3",
+                "count": 13
+              },
+              {
+                "value": "1",
+                "count": 12
+              },
+              {
+                "value": "2",
+                "count": 12
+              },
+              {
+                "value": "8",
+                "count": 12
+              },
+              {
+                "value": "4",
+                "count": 10
+              }
+            ],
+            "fk_reference": "Categories.CategoryID"
+          },
+          "QuantityPerUnit": {
+            "name": "QuantityPerUnit",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 90.9,
+            "unique_count": 70,
+            "sample_values": [
+              "10 boxes x 20 bags",
+              "24 - 12 oz bottles",
+              "12 - 550 ml bottles",
+              "48 - 6 oz jars",
+              "36 boxes"
+            ],
+            "top_values": [
+              {
+                "value": "24 - 12 oz bottles",
+                "count": 4
+              },
+              {
+                "value": "5 kg pkg.",
+                "count": 2
+              },
+              {
+                "value": "24 - 250 g pkgs.",
+                "count": 2
+              },
+              {
+                "value": "24 - 200 g pkgs.",
+                "count": 2
+              },
+              {
+                "value": "10 - 500 g pkgs.",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "UnitPrice": {
+            "name": "UnitPrice",
+            "type": "FLOAT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 80.5,
+            "unique_count": 62,
+            "sample_values": [
+              "18",
+              "19",
+              "10",
+              "22",
+              "21.35"
+            ],
+            "top_values": [
+              {
+                "value": "18",
+                "count": 4
+              },
+              {
+                "value": "14",
+                "count": 4
+              },
+              {
+                "value": "10",
+                "count": 3
+              },
+              {
+                "value": "43.9",
+                "count": 2
+              },
+              {
+                "value": "38",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "UnitsInStock": {
+            "name": "UnitsInStock",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 66.2,
+            "unique_count": 51,
+            "sample_values": [
+              "39",
+              "17",
+              "13",
+              "53",
+              "0"
+            ],
+            "top_values": [
+              {
+                "value": "0",
+                "count": 5
+              },
+              {
+                "value": "26",
+                "count": 4
+              },
+              {
+                "value": "17",
+                "count": 4
+              },
+              {
+                "value": "15",
+                "count": 4
+              },
+              {
+                "value": "20",
+                "count": 3
+              }
+            ],
+            "fk_reference": null
+          },
+          "UnitsOnOrder": {
+            "name": "UnitsOnOrder",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 13.0,
+            "unique_count": 10,
+            "sample_values": [
+              "0",
+              "40",
+              "70",
+              "0",
+              "0"
+            ],
+            "top_values": [
+              {
+                "value": "0",
+                "count": 60
+              },
+              {
+                "value": "70",
+                "count": 4
+              },
+              {
+                "value": "10",
+                "count": 4
+              },
+              {
+                "value": "40",
+                "count": 3
+              },
+              {
+                "value": "100",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ReorderLevel": {
+            "name": "ReorderLevel",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 9.1,
+            "unique_count": 7,
+            "sample_values": [
+              "10",
+              "25",
+              "25",
+              "0",
+              "0"
+            ],
+            "top_values": [
+              {
+                "value": "0",
+                "count": 24
+              },
+              {
+                "value": "25",
+                "count": 12
+              },
+              {
+                "value": "15",
+                "count": 10
+              },
+              {
+                "value": "30",
+                "count": 8
+              },
+              {
+                "value": "20",
+                "count": 8
+              }
+            ],
+            "fk_reference": null
+          },
+          "Discontinued": {
+            "name": "Discontinued",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 2.6,
+            "unique_count": 2,
+            "sample_values": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "0",
+                "count": 69
+              },
+              {
+                "value": "1",
+                "count": 8
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Products.SupplierID->Suppliers.SupplierID",
+            "source": "Products",
+            "target": "Suppliers",
+            "source_table": "Products",
+            "target_table": "Suppliers",
+            "source_col": "SupplierID",
+            "target_col": "SupplierID",
+            "source_display": "Products",
+            "target_display": "Suppliers",
+            "label": "SupplierID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Products.CategoryID->Categories.CategoryID",
+            "source": "Products",
+            "target": "Categories",
+            "source_table": "Products",
+            "target_table": "Categories",
+            "source_col": "CategoryID",
+            "target_col": "CategoryID",
+            "source_display": "Products",
+            "target_display": "Categories",
+            "label": "CategoryID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Order Details.ProductID->Products.ProductID",
+            "source": "Order Details",
+            "target": "Products",
+            "source_table": "Order Details",
+            "target_table": "Products",
+            "source_col": "ProductID",
+            "target_col": "ProductID",
+            "source_display": "Order Details",
+            "target_display": "Products",
+            "label": "ProductID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Products contains 77 records across 10 columns (keyed by ProductID with foreign links via SupplierID, CategoryID).",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "Products",
+          "products",
+          "Product"
+        ],
+        "columns": {
+          "ProductID": {
+            "description": "ProductID stores INTEGER data representing the ProductID (e.g. 1, 2, 24).",
+            "semantic_aliases": [
+              "ProductID",
+              "productid"
+            ],
+            "business_role": "primary_key"
+          },
+          "ProductName": {
+            "description": "ProductName stores TEXT data representing the ProductName (e.g. Chai, Chang, Aniseed Syrup).",
+            "semantic_aliases": [
+              "ProductName",
+              "productname"
+            ],
+            "business_role": "dimension"
+          },
+          "SupplierID": {
+            "description": "SupplierID stores INTEGER data representing the SupplierID (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "SupplierID",
+              "supplierid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "CategoryID": {
+            "description": "CategoryID stores INTEGER data representing the CategoryID (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "CategoryID",
+              "categoryid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "QuantityPerUnit": {
+            "description": "QuantityPerUnit stores TEXT data representing the QuantityPerUnit (e.g. 10 boxes x 20 bags, 24 - 12 oz bottles, 12 - 550 ml bottles).",
+            "semantic_aliases": [
+              "QuantityPerUnit",
+              "quantityperunit"
+            ],
+            "business_role": "dimension"
+          },
+          "UnitPrice": {
+            "description": "UnitPrice stores FLOAT data representing the UnitPrice (e.g. 18, 19, 10).",
+            "semantic_aliases": [
+              "UnitPrice",
+              "unitprice"
+            ],
+            "business_role": "measure"
+          },
+          "UnitsInStock": {
+            "description": "UnitsInStock stores INTEGER data representing the UnitsInStock (e.g. 39, 17, 13).",
+            "semantic_aliases": [
+              "UnitsInStock",
+              "unitsinstock"
+            ],
+            "business_role": "measure"
+          },
+          "UnitsOnOrder": {
+            "description": "UnitsOnOrder stores INTEGER data representing the UnitsOnOrder (e.g. 0, 40, 70).",
+            "semantic_aliases": [
+              "UnitsOnOrder",
+              "unitsonorder"
+            ],
+            "business_role": "measure"
+          },
+          "ReorderLevel": {
+            "description": "ReorderLevel stores INTEGER data representing the ReorderLevel (e.g. 10, 25, 25).",
+            "semantic_aliases": [
+              "ReorderLevel",
+              "reorderlevel"
+            ],
+            "business_role": "measure"
+          },
+          "Discontinued": {
+            "description": "Discontinued stores TEXT data representing the Discontinued (e.g. 0, 0, 0).",
+            "semantic_aliases": [
+              "Discontinued",
+              "discontinued"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "How many records are in Products?",
+          "What is the distribution of ProductID in Products?",
+          "Find details for a specific ProductID in Products"
+        ],
+        "generated_at": "2026-12-07T15:33:50.842412+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Regions": {
+      "observed": {
+        "table_name": "Regions",
+        "row_count": 4,
+        "column_count": 2,
+        "columns": {
+          "RegionID": {
+            "name": "RegionID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 4,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "RegionDescription": {
+            "name": "RegionDescription",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 4,
+            "sample_values": [
+              "Eastern",
+              "Western",
+              "Northern",
+              "Southern"
+            ],
+            "top_values": [
+              {
+                "value": "Western",
+                "count": 1
+              },
+              {
+                "value": "Southern",
+                "count": 1
+              },
+              {
+                "value": "Northern",
+                "count": 1
+              },
+              {
+                "value": "Eastern",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Territories.RegionID->Regions.RegionID",
+            "source": "Territories",
+            "target": "Regions",
+            "source_table": "Territories",
+            "target_table": "Regions",
+            "source_col": "RegionID",
+            "target_col": "RegionID",
+            "source_display": "Territories",
+            "target_display": "Regions",
+            "label": "RegionID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "This table defines the top-level geographic regions used for aggregating data from the Territories table, serving as the primary organizational structure for the region domain. It contains a single unique identifier and a descriptive label for each region.",
+        "business_domain": "operations",
+        "semantic_aliases": [
+          "geographic regions",
+          "area divisions",
+          "territory groups"
+        ],
+        "columns": {
+          "RegionID": {
+            "description": "Stores the unique integer identifier for each region, serving as the primary key for joining with Territories.",
+            "semantic_aliases": [
+              "region code",
+              "area ID",
+              "location key",
+              "RegionID"
+            ],
+            "business_role": "primary_key"
+          },
+          "RegionDescription": {
+            "description": "Provides the human-readable name for the region, such as 'Eastern' or 'Western', used for reporting and filtering.",
+            "semantic_aliases": [
+              "region name",
+              "area name",
+              "location label",
+              "RegionDescription"
+            ],
+            "business_role": "dimension"
+          }
+        },
+        "common_questions": [
+          "How many distinct regions exist in the system?",
+          "Which regions have associated territories?",
+          "What are the names of all available regions?"
+        ],
+        "generated_at": "2026-12-07T15:34:05.358557+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "Shippers": {
+      "observed": {
+        "table_name": "Shippers",
+        "row_count": 3,
+        "column_count": 3,
+        "columns": {
+          "ShipperID": {
+            "name": "ShipperID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 3,
+            "sample_values": [
+              "1",
+              "2",
+              "3"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "name": "CompanyName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 3,
+            "sample_values": [
+              "Speedy Express",
+              "United Package",
+              "Federal Shipping"
+            ],
+            "top_values": [
+              {
+                "value": "United Package",
+                "count": 1
+              },
+              {
+                "value": "Speedy Express",
+                "count": 1
+              },
+              {
+                "value": "Federal Shipping",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Phone": {
+            "name": "Phone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 3,
+            "sample_values": [
+              "(503) 555-9831",
+              "(503) 555-3199",
+              "(503) 555-9931"
+            ],
+            "top_values": [
+              {
+                "value": "(503) 555-9931",
+                "count": 1
+              },
+              {
+                "value": "(503) 555-9831",
+                "count": 1
+              },
+              {
+                "value": "(503) 555-3199",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Orders.ShipVia->Shippers.ShipperID",
+            "source": "Orders",
+            "target": "Shippers",
+            "source_table": "Orders",
+            "target_table": "Shippers",
+            "source_col": "ShipVia",
+            "target_col": "ShipperID",
+            "source_display": "Orders",
+            "target_display": "Shippers",
+            "label": "ShipVia",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "This table defines the entities responsible for fulfilling orders, storing their unique identifiers, company names, and contact phone numbers.",
+        "business_domain": "logistics",
+        "semantic_aliases": [
+          "shipping companies",
+          "delivery providers",
+          "freight carriers"
+        ],
+        "columns": {
+          "ShipperID": {
+            "description": "A unique integer identifier for each shipping company, serving as the primary key for linking orders to their fulfillment provider.",
+            "semantic_aliases": [
+              "shipping_id",
+              "carrier_id",
+              "provider_key",
+              "ShipperID"
+            ],
+            "business_role": "primary_key"
+          },
+          "CompanyName": {
+            "description": "The official name of the shipping company, used to identify the specific organization handling order deliveries.",
+            "semantic_aliases": [
+              "company_name",
+              "carrier_name",
+              "shipper_name",
+              "CompanyName"
+            ],
+            "business_role": "identifier"
+          },
+          "Phone": {
+            "description": "The contact telephone number for the shipping company, enabling direct communication regarding order status or logistics issues.",
+            "semantic_aliases": [
+              "contact_phone",
+              "shipping_number",
+              "carrier_phone",
+              "Phone"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "Which shipping companies are associated with the orders in the Orders table?",
+          "What is the contact information for the provider handling a specific order?",
+          "How many distinct shipping companies are registered in the system?"
+        ],
+        "generated_at": "2026-12-07T15:34:24.667878+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    },
+    "Suppliers": {
+      "observed": {
+        "table_name": "Suppliers",
+        "row_count": 29,
+        "column_count": 12,
+        "columns": {
+          "SupplierID": {
+            "name": "SupplierID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "name": "CompanyName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "Exotic Liquids",
+              "New Orleans Cajun Delights",
+              "Grandma Kelly's Homestead",
+              "Tokyo Traders",
+              "Cooperativa de Quesos 'Las Cabras'"
+            ],
+            "top_values": [
+              {
+                "value": "Zaanse Snoepfabriek",
+                "count": 1
+              },
+              {
+                "value": "Tokyo Traders",
+                "count": 1
+              },
+              {
+                "value": "Svensk Sjöföda AB",
+                "count": 1
+              },
+              {
+                "value": "Specialty Biscuits, Ltd.",
+                "count": 1
+              },
+              {
+                "value": "Refrescos Americanas LTDA",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ContactName": {
+            "name": "ContactName",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "Charlotte Cooper",
+              "Shelley Burke",
+              "Regina Murphy",
+              "Yoshi Nagase",
+              "Antonio del Valle Saavedra"
+            ],
+            "top_values": [
+              {
+                "value": "Yoshi Nagase",
+                "count": 1
+              },
+              {
+                "value": "Wendy Mackenzie",
+                "count": 1
+              },
+              {
+                "value": "Sven Petersen",
+                "count": 1
+              },
+              {
+                "value": "Shelley Burke",
+                "count": 1
+              },
+              {
+                "value": "Robb Merchant",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ContactTitle": {
+            "name": "ContactTitle",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 51.7,
+            "unique_count": 15,
+            "sample_values": [
+              "Purchasing Manager",
+              "Order Administrator",
+              "Sales Representative",
+              "Marketing Manager",
+              "Export Administrator"
+            ],
+            "top_values": [
+              {
+                "value": "Sales Representative",
+                "count": 6
+              },
+              {
+                "value": "Marketing Manager",
+                "count": 5
+              },
+              {
+                "value": "Sales Manager",
+                "count": 4
+              },
+              {
+                "value": "Order Administrator",
+                "count": 2
+              },
+              {
+                "value": "Accounting Manager",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "Address": {
+            "name": "Address",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "49 Gilbert St.",
+              "P.O. Box 78934",
+              "707 Oxford Rd.",
+              "9-8 Sekimai\r\nMusashino-shi",
+              "Calle del Rosal 4"
+            ],
+            "top_values": [
+              {
+                "value": "Viale Dante, 75",
+                "count": 1
+              },
+              {
+                "value": "Via dei Gelsomini, 153",
+                "count": 1
+              },
+              {
+                "value": "Verkoop\r\nRijnweg 22",
+                "count": 1
+              },
+              {
+                "value": "Valtakatu 12",
+                "count": 1
+              },
+              {
+                "value": "Tiergartenstraße 5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "City": {
+            "name": "City",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "London",
+              "New Orleans",
+              "Ann Arbor",
+              "Tokyo",
+              "Oviedo"
+            ],
+            "top_values": [
+              {
+                "value": "Zaandam",
+                "count": 1
+              },
+              {
+                "value": "Tokyo",
+                "count": 1
+              },
+              {
+                "value": "São Paulo",
+                "count": 1
+              },
+              {
+                "value": "Sydney",
+                "count": 1
+              },
+              {
+                "value": "Stockholm",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Region": {
+            "name": "Region",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 3.4,
+            "uniqueness": 37.9,
+            "unique_count": 11,
+            "sample_values": [
+              "British Isles",
+              "North America",
+              "North America",
+              "Eastern Asia",
+              "Southern Europe"
+            ],
+            "top_values": [
+              {
+                "value": "Western Europe",
+                "count": 6
+              },
+              {
+                "value": "North America",
+                "count": 6
+              },
+              {
+                "value": "Southern Europe",
+                "count": 3
+              },
+              {
+                "value": "Northern Europe",
+                "count": 3
+              },
+              {
+                "value": "Scandinavia",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "name": "PostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "EC1 4SD",
+              "70117",
+              "48104",
+              "100",
+              "33007"
+            ],
+            "top_values": [
+              {
+                "value": "S-345 67",
+                "count": 1
+              },
+              {
+                "value": "S-123 45",
+                "count": 1
+              },
+              {
+                "value": "M14 GSD",
+                "count": 1
+              },
+              {
+                "value": "J2S 7S8",
+                "count": 1
+              },
+              {
+                "value": "H1J 1C3",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Country": {
+            "name": "Country",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 58.6,
+            "unique_count": 17,
+            "sample_values": [
+              "UK",
+              "USA",
+              "USA",
+              "Japan",
+              "Spain"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 4
+              },
+              {
+                "value": "Germany",
+                "count": 3
+              },
+              {
+                "value": "France",
+                "count": 3
+              },
+              {
+                "value": "UK",
+                "count": 2
+              },
+              {
+                "value": "Japan",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "Phone": {
+            "name": "Phone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 29,
+            "sample_values": [
+              "(171) 555-2222",
+              "(100) 555-4822",
+              "(313) 555-5735",
+              "(03) 3555-5011",
+              "(98) 598 76 54"
+            ],
+            "top_values": [
+              {
+                "value": "85.57.00.07",
+                "count": 1
+              },
+              {
+                "value": "555-8787",
+                "count": 1
+              },
+              {
+                "value": "43844108",
+                "count": 1
+              },
+              {
+                "value": "38.76.98.06",
+                "count": 1
+              },
+              {
+                "value": "08-123 45 67",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Fax": {
+            "name": "Fax",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 55.2,
+            "uniqueness": 44.8,
+            "unique_count": 13,
+            "sample_values": [
+              "(313) 555-3349",
+              "(03) 444-6588",
+              "031-987 65 91",
+              "(04721) 8714",
+              "(0544) 60603"
+            ],
+            "top_values": [
+              {
+                "value": "43844115",
+                "count": 1
+              },
+              {
+                "value": "38.76.98.58",
+                "count": 1
+              },
+              {
+                "value": "031-987 65 91",
+                "count": 1
+              },
+              {
+                "value": "(617) 555-3389",
+                "count": 1
+              },
+              {
+                "value": "(514) 555-2921",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "HomePage": {
+            "name": "HomePage",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 82.8,
+            "uniqueness": 17.2,
+            "unique_count": 5,
+            "sample_values": [
+              "#CAJUN.HTM#",
+              "Mayumi's (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/mayumi.htm#",
+              "Plutzer (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/plutzer.htm#",
+              "#FORMAGGI.HTM#",
+              "G'day Mate (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/gdaymate.htm#"
+            ],
+            "top_values": [
+              {
+                "value": "Plutzer (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/plutzer.htm#",
+                "count": 1
+              },
+              {
+                "value": "Mayumi's (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/mayumi.htm#",
+                "count": 1
+              },
+              {
+                "value": "G'day Mate (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/gdaymate.htm#",
+                "count": 1
+              },
+              {
+                "value": "#FORMAGGI.HTM#",
+                "count": 1
+              },
+              {
+                "value": "#CAJUN.HTM#",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Products.SupplierID->Suppliers.SupplierID",
+            "source": "Products",
+            "target": "Suppliers",
+            "source_table": "Products",
+            "target_table": "Suppliers",
+            "source_col": "SupplierID",
+            "target_col": "SupplierID",
+            "source_display": "Products",
+            "target_display": "Suppliers",
+            "label": "SupplierID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Suppliers contains 29 records across 12 columns (keyed by SupplierID ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Suppliers",
+          "suppliers",
+          "Supplier"
+        ],
+        "columns": {
+          "SupplierID": {
+            "description": "SupplierID stores INTEGER data representing the SupplierID (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "SupplierID",
+              "supplierid"
+            ],
+            "business_role": "primary_key"
+          },
+          "CompanyName": {
+            "description": "CompanyName stores TEXT data representing the CompanyName (e.g. Exotic Liquids, New Orleans Cajun Delights, Grandma Kelly's Homestead).",
+            "semantic_aliases": [
+              "CompanyName",
+              "companyname"
+            ],
+            "business_role": "dimension"
+          },
+          "ContactName": {
+            "description": "ContactName stores TEXT data representing the ContactName (e.g. Charlotte Cooper, Shelley Burke, Regina Murphy).",
+            "semantic_aliases": [
+              "ContactName",
+              "contactname"
+            ],
+            "business_role": "dimension"
+          },
+          "ContactTitle": {
+            "description": "ContactTitle stores TEXT data representing the ContactTitle (e.g. Purchasing Manager, Order Administrator, Sales Representative).",
+            "semantic_aliases": [
+              "ContactTitle",
+              "contacttitle"
+            ],
+            "business_role": "dimension"
+          },
+          "Address": {
+            "description": "Address stores TEXT data representing the Address (e.g. 49 Gilbert St., P.O. Box 78934, 707 Oxford Rd.).",
+            "semantic_aliases": [
+              "Address",
+              "address"
+            ],
+            "business_role": "attribute"
+          },
+          "City": {
+            "description": "City stores TEXT data representing the City (e.g. London, New Orleans, Ann Arbor).",
+            "semantic_aliases": [
+              "City",
+              "city"
+            ],
+            "business_role": "dimension"
+          },
+          "Region": {
+            "description": "Region stores TEXT data representing the Region (e.g. British Isles, North America, North America).",
+            "semantic_aliases": [
+              "Region",
+              "region"
+            ],
+            "business_role": "dimension"
+          },
+          "PostalCode": {
+            "description": "PostalCode stores TEXT data representing the PostalCode (e.g. EC1 4SD, 70117, 48104).",
+            "semantic_aliases": [
+              "PostalCode",
+              "postalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Country": {
+            "description": "Country stores TEXT data representing the Country (e.g. UK, USA, USA).",
+            "semantic_aliases": [
+              "Country",
+              "country"
+            ],
+            "business_role": "measure"
+          },
+          "Phone": {
+            "description": "Phone stores TEXT data representing the Phone (e.g. (171) 555-2222, (100) 555-4822, (313) 555-5735).",
+            "semantic_aliases": [
+              "Phone",
+              "phone"
+            ],
+            "business_role": "attribute"
+          },
+          "Fax": {
+            "description": "Fax stores TEXT data representing the Fax (e.g. (313) 555-3349, (03) 444-6588, 031-987 65 91).",
+            "semantic_aliases": [
+              "Fax",
+              "fax"
+            ],
+            "business_role": "attribute"
+          },
+          "HomePage": {
+            "description": "HomePage stores TEXT data representing the HomePage (e.g. #CAJUN.HTM#, Mayumi's (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/mayumi.htm#, Plutzer (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/plutzer.htm#).",
+            "semantic_aliases": [
+              "HomePage",
+              "homepage"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "How many records are in Suppliers?",
+          "What is the distribution of SupplierID in Suppliers?",
+          "Find details for a specific SupplierID in Suppliers"
+        ],
+        "generated_at": "2026-12-07T15:34:48.246501+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Territories": {
+      "observed": {
+        "table_name": "Territories",
+        "row_count": 53,
+        "column_count": 3,
+        "columns": {
+          "TerritoryID": {
+            "name": "TerritoryID",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 53,
+            "sample_values": [
+              "01581",
+              "01730",
+              "01833",
+              "02116",
+              "02139"
+            ],
+            "top_values": [
+              {
+                "value": "01581",
+                "count": 1
+              },
+              {
+                "value": "01730",
+                "count": 1
+              },
+              {
+                "value": "01833",
+                "count": 1
+              },
+              {
+                "value": "02116",
+                "count": 1
+              },
+              {
+                "value": "02139",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "TerritoryDescription": {
+            "name": "TerritoryDescription",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 98.1,
+            "unique_count": 52,
+            "sample_values": [
+              "Westboro",
+              "Bedford",
+              "Georgetow",
+              "Boston",
+              "Cambridge"
+            ],
+            "top_values": [
+              {
+                "value": "New York",
+                "count": 2
+              },
+              {
+                "value": "Wilton",
+                "count": 1
+              },
+              {
+                "value": "Westboro",
+                "count": 1
+              },
+              {
+                "value": "Troy",
+                "count": 1
+              },
+              {
+                "value": "Tampa",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "RegionID": {
+            "name": "RegionID",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 7.5,
+            "unique_count": 4,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 19
+              },
+              {
+                "value": "2",
+                "count": 15
+              },
+              {
+                "value": "3",
+                "count": 11
+              },
+              {
+                "value": "4",
+                "count": 8
+              }
+            ],
+            "fk_reference": "Regions.RegionID"
+          }
+        },
+        "relationships": [
+          {
+            "id": "Territories.RegionID->Regions.RegionID",
+            "source": "Territories",
+            "target": "Regions",
+            "source_table": "Territories",
+            "target_table": "Regions",
+            "source_col": "RegionID",
+            "target_col": "RegionID",
+            "source_display": "Territories",
+            "target_display": "Regions",
+            "label": "RegionID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "EmployeeTerritories.TerritoryID->Territories.TerritoryID",
+            "source": "EmployeeTerritories",
+            "target": "Territories",
+            "source_table": "EmployeeTerritories",
+            "target_table": "Territories",
+            "source_col": "TerritoryID",
+            "target_col": "TerritoryID",
+            "source_display": "EmployeeTerritories",
+            "target_display": "Territories",
+            "label": "TerritoryID",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "This table defines unique geographic territories used for regional business segmentation, linking each to a parent region and employee assignments.",
+        "business_domain": "operations",
+        "semantic_aliases": [
+          "regions",
+          "sales areas",
+          "market zones"
+        ],
+        "columns": {
+          "TerritoryID": {
+            "description": "A unique identifier for each territory used to distinguish between different geographic business units.",
+            "semantic_aliases": [
+              "territory code",
+              "region ID",
+              "TerritoryID"
+            ],
+            "business_role": "primary_key"
+          },
+          "TerritoryDescription": {
+            "description": "The human-readable name of the territory, such as a city or neighborhood name, used for reporting and user identification.",
+            "semantic_aliases": [
+              "region name",
+              "area name",
+              "territory label",
+              "TerritoryDescription"
+            ],
+            "business_role": "dimension"
+          },
+          "RegionID": {
+            "description": "A foreign key linking this territory to its parent region in the Regions table to establish hierarchical geographic structure.",
+            "semantic_aliases": [
+              "parent region ID",
+              "zone ID",
+              "hierarchy ID",
+              "RegionID"
+            ],
+            "business_role": "foreign_key"
+          }
+        },
+        "common_questions": [
+          "What are the unique territories defined within the Westboro region?",
+          "Which territories are directly assigned to specific employees?",
+          "How many distinct regions exist that have associated territories?"
+        ],
+        "generated_at": "2026-12-07T15:35:07.319147+00:00",
+        "model": "qwen3.5:4b",
+        "source": "llm"
+      }
+    }
+  },
+  "diagnostics": {
+    "duration_seconds": 260.32,
+    "use_llm": true,
+    "errors": {}
+  }
+}

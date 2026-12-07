@@ -1,0 +1,1922 @@
+{
+  "run_id": "full_eval_v1",
+  "manifest": {
+    "run_id": "full_eval_v1",
+    "timestamp_utc": "2026-12-07T15:30:18.725686+00:00",
+    "pilot_mode": false,
+    "disable_correction": false,
+    "approved_only": true,
+    "git_commit_hash": "77ce105e3c0f433dda165194ea0a1d1255f905ce",
+    "git_branch": "research/nl2sql-evaluation",
+    "datasets": [
+      "northwind",
+      "chinook"
+    ],
+    "configurations": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source_database_hashes_before": {
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+    },
+    "source_database_hashes_after": {
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+    },
+    "source_hashes_unchanged": true,
+    "working_database_hashes": {
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20",
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15"
+    },
+    "question_set_hashes": {
+      "northwind": "7a4fad6c158e9ddf94e01c2790cb3f6a3508b0828c188d95144d70adc8eec21b",
+      "chinook": "adb45816e5244db6c8a180277af970eb8faa747128eabe09ba48e88b074f18cf"
+    },
+    "model_name": "qwen3.5:4b",
+    "ollama_version": "ollama version is 0.24.0",
+    "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "faiss_index_type": "IndexFlatIP",
+    "top_k": 8,
+    "sqlglot_version": "30.17.0",
+    "max_retries": 2,
+    "generation_temperature": 0.0,
+    "numeric_tolerance": 0.0001,
+    "evaluation_script_version": "1.0.0",
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "python_version": "3.10.0",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "cpu_count": 12,
+      "ram_total_gb": 15.7
+    },
+    "preparation_summaries": {
+      "northwind_A": {
+        "config_id": "A",
+        "metadata_generation_time_ms": 2.114,
+        "index_build_time_ms": 0.0,
+        "metadata_file_path": null,
+        "metadata_file_hash": null,
+        "cached": false
+      },
+      "northwind_B": {
+        "config_id": "B",
+        "metadata_generation_time_ms": 2.961,
+        "index_build_time_ms": 22.028,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configB_structural.json",
+        "metadata_file_hash": "b739dd959255cf611e77356163eb2affe3feb30b0b3bf9626275a10a73751cb0",
+        "cached": true
+      },
+      "northwind_C": {
+        "config_id": "C",
+        "metadata_generation_time_ms": 266.082,
+        "index_build_time_ms": 2587.893,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configC_deterministic.json",
+        "metadata_file_hash": "722f4913f361bc2ceed78937a15e12fcbf9edaf4761a6b47377228e09d29c65a",
+        "cached": false
+      },
+      "northwind_D": {
+        "config_id": "D",
+        "metadata_generation_time_ms": 268846.861,
+        "index_build_time_ms": 2382.98,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configD_semantic.json",
+        "metadata_file_hash": "ddb464d4505531d43536b6db05999e96e9bbf0784607d069fca81fa29cf3705c",
+        "cached": false
+      },
+      "chinook_A": {
+        "config_id": "A",
+        "metadata_generation_time_ms": 1.524,
+        "index_build_time_ms": 0.0,
+        "metadata_file_path": null,
+        "metadata_file_hash": null,
+        "cached": false
+      },
+      "chinook_B": {
+        "config_id": "B",
+        "metadata_generation_time_ms": 31.582,
+        "index_build_time_ms": 12.464,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configB_structural.json",
+        "metadata_file_hash": "ccac3c5c4cc5f39e30067a747f4b6135f40184c8d1f29484ed1bf93a791b0e35",
+        "cached": true
+      },
+      "chinook_C": {
+        "config_id": "C",
+        "metadata_generation_time_ms": 270.225,
+        "index_build_time_ms": 1826.132,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configC_deterministic.json",
+        "metadata_file_hash": "7fc9bd5f5803a62f7a31d5904fc23f7acdec9ec0dddf348f111581a39061eb11",
+        "cached": false
+      },
+      "chinook_D": {
+        "config_id": "D",
+        "metadata_generation_time_ms": 218803.38,
+        "index_build_time_ms": 1923.101,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configD_semantic.json",
+        "metadata_file_hash": "9f50ea9c53e010757c2701c832e180891fd812f38084a989518923997ccb4bf4",
+        "cached": false
+      }
+    },
+    "run_status": "completed",
+    "completed_questions": 160,
+    "failed_questions": 0,
+    "raw_results_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\results\\raw\\full_eval_v1.jsonl"
+  },
+  "total_records": 160,
+  "configurations": {
+    "A": {
+      "execution_and_correction": {
+        "sample_size": 40,
+        "initial_correct_count": 31,
+        "final_correct_count": 31,
+        "initial_execution_accuracy": 77.5,
+        "final_execution_accuracy": 77.5,
+        "exact_match_count": 9,
+        "exact_match_rate": 22.5,
+        "initial_validation_rate": 92.5,
+        "final_validation_rate": 97.5,
+        "initial_execution_success_rate": 92.5,
+        "final_execution_success_rate": 97.5,
+        "correction_attempts_total": 4,
+        "correction_triggered_count": 3,
+        "successful_corrections": 0,
+        "failed_corrections": 3
+      },
+      "retrieval": {
+        "applicable": false,
+        "sample_size": 0
+      },
+      "latency": {
+        "retrieval_time_ms": {
+          "mean_ms": 0.0,
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "context_construction_time_ms": {
+          "mean_ms": 0.0,
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "llm_generation_time_ms": {
+          "mean_ms": 5380.22,
+          "median_ms": 5110.16,
+          "p95_ms": 7373.2
+        },
+        "sql_validation_time_ms": {
+          "mean_ms": 3.78,
+          "median_ms": 2.62,
+          "p95_ms": 13.09
+        },
+        "self_correction_time_ms": {
+          "mean_ms": 1165.65,
+          "median_ms": 0.0,
+          "p95_ms": 8466.38
+        },
+        "sqlite_execution_time_ms": {
+          "mean_ms": 1.98,
+          "median_ms": 1.62,
+          "p95_ms": 4.88
+        },
+        "total_latency_ms": {
+          "mean_ms": 6551.11,
+          "median_ms": 5114.71,
+          "p95_ms": 15478.39
+        }
+      },
+      "validation": {
+        "sample_size": 40,
+        "initial_valid_count": 37,
+        "final_valid_count": 39,
+        "initial_valid_rate": 92.5,
+        "final_valid_rate": 97.5,
+        "initial_error_code_counts": {
+          "UNKNOWN_COLUMN_ERROR": 3
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "sample_size": 14,
+          "initial_correct_count": 13,
+          "final_correct_count": 13,
+          "initial_execution_accuracy": 92.86,
+          "final_execution_accuracy": 92.86,
+          "exact_match_count": 7,
+          "exact_match_rate": 50.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "medium": {
+          "sample_size": 14,
+          "initial_correct_count": 10,
+          "final_correct_count": 10,
+          "initial_execution_accuracy": 71.43,
+          "final_execution_accuracy": 71.43,
+          "exact_match_count": 2,
+          "exact_match_rate": 14.29,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "hard": {
+          "sample_size": 12,
+          "initial_correct_count": 8,
+          "final_correct_count": 8,
+          "initial_execution_accuracy": 66.67,
+          "final_execution_accuracy": 66.67,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 75.0,
+          "final_validation_rate": 91.67,
+          "initial_execution_success_rate": 75.0,
+          "final_execution_success_rate": 91.67,
+          "correction_attempts_total": 4,
+          "correction_triggered_count": 3,
+          "successful_corrections": 0,
+          "failed_corrections": 3
+        }
+      },
+      "by_dataset": {
+        "chinook": {
+          "sample_size": 20,
+          "initial_correct_count": 16,
+          "final_correct_count": 16,
+          "initial_execution_accuracy": 80.0,
+          "final_execution_accuracy": 80.0,
+          "exact_match_count": 5,
+          "exact_match_rate": 25.0,
+          "initial_validation_rate": 90.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 90.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 2,
+          "correction_triggered_count": 2,
+          "successful_corrections": 0,
+          "failed_corrections": 2
+        },
+        "northwind": {
+          "sample_size": 20,
+          "initial_correct_count": 15,
+          "final_correct_count": 15,
+          "initial_execution_accuracy": 75.0,
+          "final_execution_accuracy": 75.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 95.0,
+          "final_validation_rate": 95.0,
+          "initial_execution_success_rate": 95.0,
+          "final_execution_success_rate": 95.0,
+          "correction_attempts_total": 2,
+          "correction_triggered_count": 1,
+          "successful_corrections": 0,
+          "failed_corrections": 1
+        }
+      }
+    },
+    "B": {
+      "execution_and_correction": {
+        "sample_size": 40,
+        "initial_correct_count": 31,
+        "final_correct_count": 32,
+        "initial_execution_accuracy": 77.5,
+        "final_execution_accuracy": 80.0,
+        "exact_match_count": 9,
+        "exact_match_rate": 22.5,
+        "initial_validation_rate": 95.0,
+        "final_validation_rate": 97.5,
+        "initial_execution_success_rate": 95.0,
+        "final_execution_success_rate": 97.5,
+        "correction_attempts_total": 3,
+        "correction_triggered_count": 2,
+        "successful_corrections": 1,
+        "failed_corrections": 1
+      },
+      "retrieval": {
+        "applicable": true,
+        "sample_size": 40,
+        "macro": {
+          "precision_at_k": 0.3954,
+          "recall_at_k": 0.8027,
+          "f1_at_k": 0.4916,
+          "table_precision": 0.3104,
+          "table_recall": 0.9771,
+          "table_f1": 0.4429,
+          "column_precision": 0.3668,
+          "column_recall": 0.7443,
+          "column_f1": 0.4409
+        },
+        "micro": {
+          "table_precision": 0.2785,
+          "table_recall": 0.9531,
+          "table_f1": 0.4311,
+          "column_precision": 0.3496,
+          "column_recall": 0.6324,
+          "column_f1": 0.4503
+        }
+      },
+      "latency": {
+        "retrieval_time_ms": {
+          "mean_ms": 139.94,
+          "median_ms": 28.61,
+          "p95_ms": 88.01
+        },
+        "context_construction_time_ms": {
+          "mean_ms": 0.81,
+          "median_ms": 0.75,
+          "p95_ms": 1.13
+        },
+        "llm_generation_time_ms": {
+          "mean_ms": 5081.38,
+          "median_ms": 4936.42,
+          "p95_ms": 7094.85
+        },
+        "sql_validation_time_ms": {
+          "mean_ms": 3.2,
+          "median_ms": 2.56,
+          "p95_ms": 7.43
+        },
+        "self_correction_time_ms": {
+          "mean_ms": 667.7,
+          "median_ms": 0.0,
+          "p95_ms": 474.73
+        },
+        "sqlite_execution_time_ms": {
+          "mean_ms": 1.58,
+          "median_ms": 1.35,
+          "p95_ms": 2.54
+        },
+        "total_latency_ms": {
+          "mean_ms": 5894.72,
+          "median_ms": 5048.06,
+          "p95_ms": 8598.93
+        }
+      },
+      "validation": {
+        "sample_size": 40,
+        "initial_valid_count": 38,
+        "final_valid_count": 39,
+        "initial_valid_rate": 95.0,
+        "final_valid_rate": 97.5,
+        "initial_error_code_counts": {
+          "UNKNOWN_COLUMN_ERROR": 2
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "sample_size": 14,
+          "initial_correct_count": 13,
+          "final_correct_count": 13,
+          "initial_execution_accuracy": 92.86,
+          "final_execution_accuracy": 92.86,
+          "exact_match_count": 7,
+          "exact_match_rate": 50.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "medium": {
+          "sample_size": 14,
+          "initial_correct_count": 10,
+          "final_correct_count": 10,
+          "initial_execution_accuracy": 71.43,
+          "final_execution_accuracy": 71.43,
+          "exact_match_count": 2,
+          "exact_match_rate": 14.29,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "hard": {
+          "sample_size": 12,
+          "initial_correct_count": 8,
+          "final_correct_count": 9,
+          "initial_execution_accuracy": 66.67,
+          "final_execution_accuracy": 75.0,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 83.33,
+          "final_validation_rate": 91.67,
+          "initial_execution_success_rate": 83.33,
+          "final_execution_success_rate": 91.67,
+          "correction_attempts_total": 3,
+          "correction_triggered_count": 2,
+          "successful_corrections": 1,
+          "failed_corrections": 1
+        }
+      },
+      "by_dataset": {
+        "chinook": {
+          "sample_size": 20,
+          "initial_correct_count": 16,
+          "final_correct_count": 16,
+          "initial_execution_accuracy": 80.0,
+          "final_execution_accuracy": 80.0,
+          "exact_match_count": 5,
+          "exact_match_rate": 25.0,
+          "initial_validation_rate": 95.0,
+          "final_validation_rate": 95.0,
+          "initial_execution_success_rate": 95.0,
+          "final_execution_success_rate": 95.0,
+          "correction_attempts_total": 2,
+          "correction_triggered_count": 1,
+          "successful_corrections": 0,
+          "failed_corrections": 1
+        },
+        "northwind": {
+          "sample_size": 20,
+          "initial_correct_count": 15,
+          "final_correct_count": 16,
+          "initial_execution_accuracy": 75.0,
+          "final_execution_accuracy": 80.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 95.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 95.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 1,
+          "correction_triggered_count": 1,
+          "successful_corrections": 1,
+          "failed_corrections": 0
+        }
+      }
+    },
+    "C": {
+      "execution_and_correction": {
+        "sample_size": 40,
+        "initial_correct_count": 30,
+        "final_correct_count": 32,
+        "initial_execution_accuracy": 75.0,
+        "final_execution_accuracy": 80.0,
+        "exact_match_count": 8,
+        "exact_match_rate": 20.0,
+        "initial_validation_rate": 82.5,
+        "final_validation_rate": 90.0,
+        "initial_execution_success_rate": 82.5,
+        "final_execution_success_rate": 90.0,
+        "correction_attempts_total": 12,
+        "correction_triggered_count": 7,
+        "successful_corrections": 2,
+        "failed_corrections": 5
+      },
+      "retrieval": {
+        "applicable": true,
+        "sample_size": 40,
+        "macro": {
+          "precision_at_k": 0.4169,
+          "recall_at_k": 0.8144,
+          "f1_at_k": 0.5099,
+          "table_precision": 0.2524,
+          "table_recall": 1.0,
+          "table_f1": 0.3875,
+          "column_precision": 0.3988,
+          "column_recall": 0.7382,
+          "column_f1": 0.4612
+        },
+        "micro": {
+          "table_precision": 0.2406,
+          "table_recall": 1.0,
+          "table_f1": 0.3879,
+          "column_precision": 0.3836,
+          "column_recall": 0.6176,
+          "column_f1": 0.4732
+        }
+      },
+      "latency": {
+        "retrieval_time_ms": {
+          "mean_ms": 37.82,
+          "median_ms": 36.07,
+          "p95_ms": 71.08
+        },
+        "context_construction_time_ms": {
+          "mean_ms": 2.77,
+          "median_ms": 2.65,
+          "p95_ms": 3.72
+        },
+        "llm_generation_time_ms": {
+          "mean_ms": 8371.33,
+          "median_ms": 8076.92,
+          "p95_ms": 11853.64
+        },
+        "sql_validation_time_ms": {
+          "mean_ms": 4.04,
+          "median_ms": 2.96,
+          "p95_ms": 10.42
+        },
+        "self_correction_time_ms": {
+          "mean_ms": 3236.19,
+          "median_ms": 0.0,
+          "p95_ms": 22617.94
+        },
+        "sqlite_execution_time_ms": {
+          "mean_ms": 1.56,
+          "median_ms": 1.38,
+          "p95_ms": 3.37
+        },
+        "total_latency_ms": {
+          "mean_ms": 11652.77,
+          "median_ms": 8125.05,
+          "p95_ms": 34679.29
+        }
+      },
+      "validation": {
+        "sample_size": 40,
+        "initial_valid_count": 33,
+        "final_valid_count": 36,
+        "initial_valid_rate": 82.5,
+        "final_valid_rate": 90.0,
+        "initial_error_code_counts": {
+          "SQL_PARSE_ERROR": 4,
+          "UNKNOWN_COLUMN_ERROR": 3
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "sample_size": 14,
+          "initial_correct_count": 14,
+          "final_correct_count": 14,
+          "initial_execution_accuracy": 100.0,
+          "final_execution_accuracy": 100.0,
+          "exact_match_count": 7,
+          "exact_match_rate": 50.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "medium": {
+          "sample_size": 14,
+          "initial_correct_count": 10,
+          "final_correct_count": 11,
+          "initial_execution_accuracy": 71.43,
+          "final_execution_accuracy": 78.57,
+          "exact_match_count": 1,
+          "exact_match_rate": 7.14,
+          "initial_validation_rate": 92.86,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 92.86,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 2,
+          "correction_triggered_count": 1,
+          "successful_corrections": 1,
+          "failed_corrections": 0
+        },
+        "hard": {
+          "sample_size": 12,
+          "initial_correct_count": 6,
+          "final_correct_count": 7,
+          "initial_execution_accuracy": 50.0,
+          "final_execution_accuracy": 58.33,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 50.0,
+          "final_validation_rate": 66.67,
+          "initial_execution_success_rate": 50.0,
+          "final_execution_success_rate": 66.67,
+          "correction_attempts_total": 10,
+          "correction_triggered_count": 6,
+          "successful_corrections": 1,
+          "failed_corrections": 5
+        }
+      },
+      "by_dataset": {
+        "chinook": {
+          "sample_size": 20,
+          "initial_correct_count": 15,
+          "final_correct_count": 16,
+          "initial_execution_accuracy": 75.0,
+          "final_execution_accuracy": 80.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 85.0,
+          "final_validation_rate": 95.0,
+          "initial_execution_success_rate": 85.0,
+          "final_execution_success_rate": 95.0,
+          "correction_attempts_total": 4,
+          "correction_triggered_count": 3,
+          "successful_corrections": 1,
+          "failed_corrections": 2
+        },
+        "northwind": {
+          "sample_size": 20,
+          "initial_correct_count": 15,
+          "final_correct_count": 16,
+          "initial_execution_accuracy": 75.0,
+          "final_execution_accuracy": 80.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 80.0,
+          "final_validation_rate": 85.0,
+          "initial_execution_success_rate": 80.0,
+          "final_execution_success_rate": 85.0,
+          "correction_attempts_total": 8,
+          "correction_triggered_count": 4,
+          "successful_corrections": 1,
+          "failed_corrections": 3
+        }
+      }
+    },
+    "D": {
+      "execution_and_correction": {
+        "sample_size": 40,
+        "initial_correct_count": 28,
+        "final_correct_count": 31,
+        "initial_execution_accuracy": 70.0,
+        "final_execution_accuracy": 77.5,
+        "exact_match_count": 8,
+        "exact_match_rate": 20.0,
+        "initial_validation_rate": 85.0,
+        "final_validation_rate": 95.0,
+        "initial_execution_success_rate": 85.0,
+        "final_execution_success_rate": 95.0,
+        "correction_attempts_total": 9,
+        "correction_triggered_count": 6,
+        "successful_corrections": 3,
+        "failed_corrections": 3
+      },
+      "retrieval": {
+        "applicable": true,
+        "sample_size": 40,
+        "macro": {
+          "precision_at_k": 0.413,
+          "recall_at_k": 0.8027,
+          "f1_at_k": 0.5065,
+          "table_precision": 0.2537,
+          "table_recall": 1.0,
+          "table_f1": 0.389,
+          "column_precision": 0.3956,
+          "column_recall": 0.7138,
+          "column_f1": 0.452
+        },
+        "micro": {
+          "table_precision": 0.2424,
+          "table_recall": 1.0,
+          "table_f1": 0.3902,
+          "column_precision": 0.386,
+          "column_recall": 0.6103,
+          "column_f1": 0.4729
+        }
+      },
+      "latency": {
+        "retrieval_time_ms": {
+          "mean_ms": 43.73,
+          "median_ms": 43.28,
+          "p95_ms": 79.55
+        },
+        "context_construction_time_ms": {
+          "mean_ms": 2.83,
+          "median_ms": 2.67,
+          "p95_ms": 4.46
+        },
+        "llm_generation_time_ms": {
+          "mean_ms": 8407.33,
+          "median_ms": 8143.75,
+          "p95_ms": 11438.46
+        },
+        "sql_validation_time_ms": {
+          "mean_ms": 4.24,
+          "median_ms": 3.47,
+          "p95_ms": 9.4
+        },
+        "self_correction_time_ms": {
+          "mean_ms": 2399.39,
+          "median_ms": 0.0,
+          "p95_ms": 19916.01
+        },
+        "sqlite_execution_time_ms": {
+          "mean_ms": 2.07,
+          "median_ms": 1.88,
+          "p95_ms": 4.05
+        },
+        "total_latency_ms": {
+          "mean_ms": 10858.84,
+          "median_ms": 8213.11,
+          "p95_ms": 30697.45
+        }
+      },
+      "validation": {
+        "sample_size": 40,
+        "initial_valid_count": 34,
+        "final_valid_count": 38,
+        "initial_valid_rate": 85.0,
+        "final_valid_rate": 95.0,
+        "initial_error_code_counts": {
+          "SQL_PARSE_ERROR": 3,
+          "UNKNOWN_TABLE_ERROR": 1,
+          "UNKNOWN_COLUMN_ERROR": 3
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "sample_size": 14,
+          "initial_correct_count": 14,
+          "final_correct_count": 14,
+          "initial_execution_accuracy": 100.0,
+          "final_execution_accuracy": 100.0,
+          "exact_match_count": 7,
+          "exact_match_rate": 50.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "medium": {
+          "sample_size": 14,
+          "initial_correct_count": 9,
+          "final_correct_count": 10,
+          "initial_execution_accuracy": 64.29,
+          "final_execution_accuracy": 71.43,
+          "exact_match_count": 1,
+          "exact_match_rate": 7.14,
+          "initial_validation_rate": 92.86,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 92.86,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 1,
+          "correction_triggered_count": 1,
+          "successful_corrections": 1,
+          "failed_corrections": 0
+        },
+        "hard": {
+          "sample_size": 12,
+          "initial_correct_count": 5,
+          "final_correct_count": 7,
+          "initial_execution_accuracy": 41.67,
+          "final_execution_accuracy": 58.33,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 58.33,
+          "final_validation_rate": 83.33,
+          "initial_execution_success_rate": 58.33,
+          "final_execution_success_rate": 83.33,
+          "correction_attempts_total": 8,
+          "correction_triggered_count": 5,
+          "successful_corrections": 2,
+          "failed_corrections": 3
+        }
+      },
+      "by_dataset": {
+        "chinook": {
+          "sample_size": 20,
+          "initial_correct_count": 15,
+          "final_correct_count": 17,
+          "initial_execution_accuracy": 75.0,
+          "final_execution_accuracy": 85.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 85.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 85.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 4,
+          "correction_triggered_count": 3,
+          "successful_corrections": 2,
+          "failed_corrections": 1
+        },
+        "northwind": {
+          "sample_size": 20,
+          "initial_correct_count": 13,
+          "final_correct_count": 14,
+          "initial_execution_accuracy": 65.0,
+          "final_execution_accuracy": 70.0,
+          "exact_match_count": 4,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 85.0,
+          "final_validation_rate": 90.0,
+          "initial_execution_success_rate": 85.0,
+          "final_execution_success_rate": 90.0,
+          "correction_attempts_total": 5,
+          "correction_triggered_count": 3,
+          "successful_corrections": 1,
+          "failed_corrections": 2
+        }
+      }
+    }
+  },
+  "statistical_analysis": {
+    "per_configuration": {
+      "A": {
+        "sample_size": 40,
+        "correct": 31,
+        "incorrect": 9,
+        "execution_accuracy_pct": 77.5,
+        "ci_95_wilson": [
+          62.5,
+          87.68
+        ],
+        "mean_latency_ms": 6551.11,
+        "preliminary_only": false
+      },
+      "B": {
+        "sample_size": 40,
+        "correct": 32,
+        "incorrect": 8,
+        "execution_accuracy_pct": 80.0,
+        "ci_95_wilson": [
+          65.24,
+          89.5
+        ],
+        "mean_latency_ms": 5894.72,
+        "preliminary_only": false
+      },
+      "C": {
+        "sample_size": 40,
+        "correct": 32,
+        "incorrect": 8,
+        "execution_accuracy_pct": 80.0,
+        "ci_95_wilson": [
+          65.24,
+          89.5
+        ],
+        "mean_latency_ms": 11652.77,
+        "preliminary_only": false
+      },
+      "D": {
+        "sample_size": 40,
+        "correct": 31,
+        "incorrect": 9,
+        "execution_accuracy_pct": 77.5,
+        "ci_95_wilson": [
+          62.5,
+          87.68
+        ],
+        "mean_latency_ms": 10858.84,
+        "preliminary_only": false
+      }
+    },
+    "paired_comparisons": [
+      {
+        "config_1": "A",
+        "config_2": "B",
+        "paired_n": 40,
+        "accuracy_1_pct": 77.5,
+        "accuracy_2_pct": 80.0,
+        "accuracy_diff_pct_points": 2.5,
+        "mean_latency_diff_ms": -656.39,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 30,
+          "a_only_correct": 1,
+          "b_only_correct": 2,
+          "both_wrong": 7,
+          "discordant_pairs": 3,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      },
+      {
+        "config_1": "A",
+        "config_2": "C",
+        "paired_n": 40,
+        "accuracy_1_pct": 77.5,
+        "accuracy_2_pct": 80.0,
+        "accuracy_diff_pct_points": 2.5,
+        "mean_latency_diff_ms": 5101.66,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 30,
+          "a_only_correct": 1,
+          "b_only_correct": 2,
+          "both_wrong": 7,
+          "discordant_pairs": 3,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      },
+      {
+        "config_1": "A",
+        "config_2": "D",
+        "paired_n": 40,
+        "accuracy_1_pct": 77.5,
+        "accuracy_2_pct": 77.5,
+        "accuracy_diff_pct_points": 0.0,
+        "mean_latency_diff_ms": 4307.73,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 28,
+          "a_only_correct": 3,
+          "b_only_correct": 3,
+          "both_wrong": 6,
+          "discordant_pairs": 6,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      },
+      {
+        "config_1": "B",
+        "config_2": "C",
+        "paired_n": 40,
+        "accuracy_1_pct": 80.0,
+        "accuracy_2_pct": 80.0,
+        "accuracy_diff_pct_points": 0.0,
+        "mean_latency_diff_ms": 5758.04,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 29,
+          "a_only_correct": 3,
+          "b_only_correct": 3,
+          "both_wrong": 5,
+          "discordant_pairs": 6,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      },
+      {
+        "config_1": "B",
+        "config_2": "D",
+        "paired_n": 40,
+        "accuracy_1_pct": 80.0,
+        "accuracy_2_pct": 77.5,
+        "accuracy_diff_pct_points": -2.5,
+        "mean_latency_diff_ms": 4964.12,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 27,
+          "a_only_correct": 5,
+          "b_only_correct": 4,
+          "both_wrong": 4,
+          "discordant_pairs": 9,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      },
+      {
+        "config_1": "C",
+        "config_2": "D",
+        "paired_n": 40,
+        "accuracy_1_pct": 80.0,
+        "accuracy_2_pct": 77.5,
+        "accuracy_diff_pct_points": -2.5,
+        "mean_latency_diff_ms": -793.93,
+        "mcnemar": {
+          "n": 40,
+          "both_correct": 30,
+          "a_only_correct": 2,
+          "b_only_correct": 1,
+          "both_wrong": 7,
+          "discordant_pairs": 3,
+          "test_used": "exact_binomial_mcnemar",
+          "p_value": 1.0,
+          "statistically_significant_alpha_0_05": false
+        }
+      }
+    ],
+    "note": "Pilot or small-sample comparisons (n < 30) are preliminary and should not be over-interpreted."
+  },
+  "error_analysis": {
+    "total_evaluated": 160,
+    "total_incorrect": 34,
+    "distribution": [
+      {
+        "category": "Wrong table selection",
+        "count": 9,
+        "percentage_of_errors": 26.47
+      },
+      {
+        "category": "Wrong column selection",
+        "count": 16,
+        "percentage_of_errors": 47.06
+      },
+      {
+        "category": "Incorrect ORDER BY or LIMIT",
+        "count": 9,
+        "percentage_of_errors": 26.47
+      }
+    ],
+    "items": [
+      {
+        "configuration": "A",
+        "dataset": "northwind",
+        "question_id": "NW-003",
+        "question": "Which products are currently discontinued? Return their product IDs and names.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT ProductID, ProductName FROM Products WHERE Discontinued = '1' ORDER BY ProductID ASC;",
+        "final_sql": "SELECT ProductID, ProductName FROM Products WHERE Discontinued = 'Y';",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "northwind",
+        "question_id": "NW-008",
+        "question": "Count the number of customers in each country, sorted from highest count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customers GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customers GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "northwind",
+        "question_id": "NW-013",
+        "question": "Find all products that are not discontinued and have fewer than 10 units in stock, returning product name and units in stock.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT ProductName, UnitsInStock FROM Products WHERE Discontinued = '0' AND UnitsInStock < 10 ORDER BY UnitsInStock ASC, ProductName ASC;",
+        "final_sql": "SELECT ProductName, UnitsInStock FROM Products WHERE Discontinued = 't' AND UnitsInStock < 10;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "northwind",
+        "question_id": "NW-016",
+        "question": "Calculate the total net revenue (UnitPrice * Quantity * (1 - Discount)) for each product category, ordered from highest revenue to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT cat.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS total_revenue FROM Categories cat JOIN Products p ON cat.CategoryID = p.CategoryID JOIN \"Order Details\" od ON p.ProductID = od.ProductID GROUP BY cat.CategoryID, cat.CategoryName ORDER BY total_revenue DESC;",
+        "final_sql": "SELECT p.CategoryID, c.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS TotalNetRevenue FROM `Order Details` od JOIN Products p ON od.ProductID = p.ProductID JOIN Categories c ON p.CategoryID = c.CategoryID GROUP BY p.CategoryID, c.CategoryName ORDER BY TotalNetRevenue DESC;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "northwind",
+        "question_id": "NW-020",
+        "question": "Which top 3 products had the highest total quantity ordered in 2018? Return product name and total quantity.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT p.ProductName, SUM(od.Quantity) AS total_quantity FROM Products p JOIN \"Order Details\" od ON p.ProductID = od.ProductID JOIN Orders o ON od.OrderID = o.OrderID WHERE strftime('%Y', o.OrderDate) = '2018' GROUP BY p.ProductID, p.ProductName ORDER BY total_quantity DESC, p.ProductName ASC LIMIT 3;",
+        "final_sql": "SELECT p.ProductName, SUM(od.Quantity) AS TotalQuantity FROM `Order Details` od JOIN Products p ON od.ProductID = p.ProductID WHERE strftime('%Y', od.OrderDate) = '2018' GROUP BY p.ProductName ORDER BY TotalQuantity DESC LIMIT 3;",
+        "retrieved_tables": null,
+        "final_validation_valid": false,
+        "final_execution_error": "Column 'OrderDate' does not exist in table 'od'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "B",
+        "dataset": "northwind",
+        "question_id": "NW-003",
+        "question": "Which products are currently discontinued? Return their product IDs and names.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT ProductID, ProductName FROM Products WHERE Discontinued = '1' ORDER BY ProductID ASC;",
+        "final_sql": "SELECT ProductID, ProductName FROM Products WHERE Discontinued = 'Y';",
+        "retrieved_tables": [
+          "Categories",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "B",
+        "dataset": "northwind",
+        "question_id": "NW-008",
+        "question": "Count the number of customers in each country, sorted from highest count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customers GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customers GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": [
+          "Categories",
+          "CustomerCustomerDemo",
+          "CustomerDemographics",
+          "Customers",
+          "Employees",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "B",
+        "dataset": "northwind",
+        "question_id": "NW-013",
+        "question": "Find all products that are not discontinued and have fewer than 10 units in stock, returning product name and units in stock.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT ProductName, UnitsInStock FROM Products WHERE Discontinued = '0' AND UnitsInStock < 10 ORDER BY UnitsInStock ASC, ProductName ASC;",
+        "final_sql": "SELECT ProductName, UnitsInStock FROM Products WHERE Discontinued = 't' AND UnitsInStock < 10;",
+        "retrieved_tables": [
+          "Categories",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "B",
+        "dataset": "northwind",
+        "question_id": "NW-016",
+        "question": "Calculate the total net revenue (UnitPrice * Quantity * (1 - Discount)) for each product category, ordered from highest revenue to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT cat.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS total_revenue FROM Categories cat JOIN Products p ON cat.CategoryID = p.CategoryID JOIN \"Order Details\" od ON p.ProductID = od.ProductID GROUP BY cat.CategoryID, cat.CategoryName ORDER BY total_revenue DESC;",
+        "final_sql": "SELECT p.CategoryID, c.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS TotalNetRevenue FROM `Order Details` od JOIN Products p ON od.ProductID = p.ProductID JOIN Categories c ON p.CategoryID = c.CategoryID GROUP BY p.CategoryID, c.CategoryName ORDER BY TotalNetRevenue DESC;",
+        "retrieved_tables": [
+          "Categories",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "C",
+        "dataset": "northwind",
+        "question_id": "NW-008",
+        "question": "Count the number of customers in each country, sorted from highest count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customers GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT \n    c.Country, \n    COUNT(*) AS CustomerCount\nFROM \n    Customers c\nGROUP BY \n    c.Country\nORDER BY \n    CustomerCount DESC;",
+        "retrieved_tables": [
+          "CustomerCustomerDemo",
+          "Customers",
+          "EmployeeTerritories",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "C",
+        "dataset": "northwind",
+        "question_id": "NW-015",
+        "question": "What are the top 5 customers by total freight cost across all their orders? Return customer company name and total freight.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT c.CompanyName, SUM(o.Freight) AS total_freight FROM Customers c JOIN Orders o ON c.CustomerID = o.CustomerID GROUP BY c.CustomerID, c.CompanyName ORDER BY total_freight DESC, c.CompanyName ASC LIMIT 5;",
+        "final_sql": "SELECT c.CompanyName, SUM(od.Freight) AS TotalFreight FROM Customers c JOIN Orders o ON c.CustomerID = o.CustomerID JOIN `Order Details` od ON o.OrderID = od.OrderID GROUP BY c.CustomerID, c.CompanyName ORDER BY TotalFreight DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Categories",
+          "CustomerCustomerDemo",
+          "Customers",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Column 'Freight' does not exist in table 'od'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "C",
+        "dataset": "northwind",
+        "question_id": "NW-016",
+        "question": "Calculate the total net revenue (UnitPrice * Quantity * (1 - Discount)) for each product category, ordered from highest revenue to lowest.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT cat.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS total_revenue FROM Categories cat JOIN Products p ON cat.CategoryID = p.CategoryID JOIN \"Order Details\" od ON p.ProductID = od.ProductID GROUP BY cat.CategoryID, cat.CategoryName ORDER BY total_revenue DESC;",
+        "final_sql": "SELECT p.CategoryID, c.CategoryName, SUM(p.UnitPrice * od.Quantity * (1 - od.Discount)) AS TotalNetRevenue FROM Products p INNER JOIN OrderDetails od ON p.ProductID = od.ProductID INNER JOIN Categories c ON p.CategoryID = c.CategoryID GROUP BY p.CategoryID, c.CategoryName ORDER BY TotalNetRevenue DESC;",
+        "retrieved_tables": [
+          "Categories",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Suppliers"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Table 'OrderDetails' does not exist in the active database schema.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "C",
+        "dataset": "northwind",
+        "question_id": "NW-020",
+        "question": "Which top 3 products had the highest total quantity ordered in 2018? Return product name and total quantity.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT p.ProductName, SUM(od.Quantity) AS total_quantity FROM Products p JOIN \"Order Details\" od ON p.ProductID = od.ProductID JOIN Orders o ON od.OrderID = o.OrderID WHERE strftime('%Y', o.OrderDate) = '2018' GROUP BY p.ProductID, p.ProductName ORDER BY total_quantity DESC, p.ProductName ASC LIMIT 3;",
+        "final_sql": "SELECT p.ProductName, SUM(od.Quantity) AS TotalQuantity FROM Products p JOIN OrderDetails od ON p.ProductID = od.ProductID JOIN Orders o ON od.OrderID = o.OrderID WHERE o.ShipDate LIKE '2018%' AND p.Discontinued = '0' GROUP BY p.ProductID ORDER BY TotalQuantity DESC LIMIT 3;",
+        "retrieved_tables": [
+          "Categories",
+          "Customers",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Table 'OrderDetails' does not exist in the active database schema.; Column 'ShipDate' does not exist in table 'o'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-008",
+        "question": "Count the number of customers in each country, sorted from highest count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customers GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT \n    c.Country, \n    COUNT(*) AS CustomerCount\nFROM \n    Customers c\nGROUP BY \n    c.Country\nORDER BY \n    CustomerCount DESC;",
+        "retrieved_tables": [
+          "CustomerCustomerDemo",
+          "Customers",
+          "EmployeeTerritories",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-014",
+        "question": "Show each employee's full name (first and last) and the total number of orders they handled.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT e.FirstName, e.LastName, COUNT(o.OrderID) AS order_count FROM Employees e JOIN Orders o ON e.EmployeeID = o.EmployeeID GROUP BY e.EmployeeID, e.FirstName, e.LastName ORDER BY order_count DESC;",
+        "final_sql": "SELECT \n    e.FirstName || ' ' || e.LastName AS EmployeeName,\n    COUNT(o.OrderID) AS TotalOrders\nFROM \n    Employees e\nJOIN \n    Orders o ON e.EmployeeID = o.EmployeeID\nGROUP BY \n    e.EmployeeID, e.FirstName, e.LastName;",
+        "retrieved_tables": [
+          "Customers",
+          "EmployeeTerritories",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-015",
+        "question": "What are the top 5 customers by total freight cost across all their orders? Return customer company name and total freight.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT c.CompanyName, SUM(o.Freight) AS total_freight FROM Customers c JOIN Orders o ON c.CustomerID = o.CustomerID GROUP BY c.CustomerID, c.CompanyName ORDER BY total_freight DESC, c.CompanyName ASC LIMIT 5;",
+        "final_sql": "SELECT \n    c.CompanyName AS CustomerName,\n    SUM(od.UnitPrice * od.Quantity) AS TotalFreightCost\nFROM \n    Customers c\nJOIN \n    Orders o ON c.CustomerID = o.CustomerID\nJOIN \n    `Order Details` od ON o.OrderID = od.OrderID\nGROUP BY \n    c.CustomerID\nORDER BY \n    TotalFreightCost DESC\nLIMIT 5;",
+        "retrieved_tables": [
+          "Categories",
+          "CustomerCustomerDemo",
+          "Customers",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-016",
+        "question": "Calculate the total net revenue (UnitPrice * Quantity * (1 - Discount)) for each product category, ordered from highest revenue to lowest.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT cat.CategoryName, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS total_revenue FROM Categories cat JOIN Products p ON cat.CategoryID = p.CategoryID JOIN \"Order Details\" od ON p.ProductID = od.ProductID GROUP BY cat.CategoryID, cat.CategoryName ORDER BY total_revenue DESC;",
+        "final_sql": "SELECT p.CategoryID, c.CategoryName, SUM(p.UnitPrice * od.Quantity * (1 - od.Discount)) AS TotalNetRevenue FROM Products p INNER JOIN OrderDetails od ON p.ProductID = od.ProductID INNER JOIN Categories c ON p.CategoryID = c.CategoryID GROUP BY p.CategoryID, c.CategoryName ORDER BY TotalNetRevenue DESC;",
+        "retrieved_tables": [
+          "Categories",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Suppliers"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Table 'OrderDetails' does not exist in the active database schema.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-018",
+        "question": "List the number of orders placed per month in 2017 (format YYYY-MM), sorted chronologically.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT strftime('%Y-%m', OrderDate) AS order_month, COUNT(*) AS order_count FROM Orders WHERE strftime('%Y', OrderDate) = '2017' GROUP BY order_month ORDER BY order_month ASC;",
+        "final_sql": "SELECT strftime('%Y-%m', Orders.OrderDate) AS OrderMonth, COUNT(*) AS NumberOfOrders FROM Orders GROUP BY OrderMonth ORDER BY OrderMonth;",
+        "retrieved_tables": [
+          "Categories",
+          "Customers",
+          "EmployeeTerritories",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-020",
+        "question": "Which top 3 products had the highest total quantity ordered in 2018? Return product name and total quantity.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT p.ProductName, SUM(od.Quantity) AS total_quantity FROM Products p JOIN \"Order Details\" od ON p.ProductID = od.ProductID JOIN Orders o ON od.OrderID = o.OrderID WHERE strftime('%Y', o.OrderDate) = '2018' GROUP BY p.ProductID, p.ProductName ORDER BY total_quantity DESC, p.ProductName ASC LIMIT 3;",
+        "final_sql": "SELECT p.ProductName, SUM(od.Quantity) AS TotalQuantity FROM Products p JOIN OrderDetails od ON p.ProductID = od.ProductID JOIN Orders o ON od.OrderID = o.OrderID WHERE o.ShipDate LIKE '2018%' GROUP BY p.ProductName ORDER BY TotalQuantity DESC LIMIT 3;",
+        "retrieved_tables": [
+          "Categories",
+          "Customers",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Table 'OrderDetails' does not exist in the active database schema.; Column 'ShipDate' does not exist in table 'o'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "A",
+        "dataset": "chinook",
+        "question_id": "CH-008",
+        "question": "Count the number of customers per country, ordered from highest customer count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "chinook",
+        "question_id": "CH-014",
+        "question": "For each playlist, show the playlist name and the number of tracks it contains.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT p.Name, COUNT(pt.TrackId) AS track_count FROM Playlist p LEFT JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name ORDER BY track_count DESC, p.Name ASC;",
+        "final_sql": "SELECT p.Name AS PlaylistName, COUNT(pt.TrackId) AS TrackCount FROM Playlist p INNER JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "A",
+        "dataset": "chinook",
+        "question_id": "CH-015",
+        "question": "What are the top 5 customers by total spending? Return customer first name, last name, and total spent.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT c.FirstName, c.LastName, SUM(i.Total) AS total_spent FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName ORDER BY total_spent DESC, c.CustomerId ASC LIMIT 5;",
+        "final_sql": "SELECT c.FirstName, c.LastName, SUM(il.UnitPrice * il.Quantity) AS TotalSpent FROM InvoiceLine il JOIN Invoice i ON il.InvoiceId = i.InvoiceId JOIN Customer c ON i.CustomerId = c.CustomerId GROUP BY c.CustomerId ORDER BY TotalSpent DESC LIMIT 5;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 1
+      },
+      {
+        "configuration": "A",
+        "dataset": "chinook",
+        "question_id": "CH-017",
+        "question": "Which top 5 artists have the highest total track sales revenue? Return artist name and total revenue.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT ar.Name, SUM(il.UnitPrice * il.Quantity) AS total_revenue FROM Artist ar JOIN Album al ON ar.ArtistId = al.ArtistId JOIN Track t ON al.AlbumId = t.AlbumId JOIN InvoiceLine il ON t.TrackId = il.TrackId GROUP BY ar.ArtistId, ar.Name ORDER BY total_revenue DESC, ar.Name ASC LIMIT 5;",
+        "final_sql": "SELECT ar.Name AS ArtistName, SUM(il.UnitPrice * il.Quantity) AS TotalRevenue FROM Album a JOIN Artist ar ON a.ArtistId = ar.ArtistId JOIN InvoiceLine il ON il.TrackId = a.AlbumId JOIN Track t ON t.AlbumId = a.AlbumId GROUP BY ar.Name ORDER BY TotalRevenue DESC LIMIT 5;",
+        "retrieved_tables": null,
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 1
+      },
+      {
+        "configuration": "B",
+        "dataset": "chinook",
+        "question_id": "CH-008",
+        "question": "Count the number of customers per country, ordered from highest customer count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": [
+          "Customer",
+          "Employee",
+          "Invoice"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "B",
+        "dataset": "chinook",
+        "question_id": "CH-014",
+        "question": "For each playlist, show the playlist name and the number of tracks it contains.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT p.Name, COUNT(pt.TrackId) AS track_count FROM Playlist p LEFT JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name ORDER BY track_count DESC, p.Name ASC;",
+        "final_sql": "SELECT p.Name AS PlaylistName, COUNT(pt.TrackId) AS TrackCount FROM Playlist p INNER JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name;",
+        "retrieved_tables": [
+          "Album",
+          "Artist",
+          "Genre",
+          "MediaType",
+          "Playlist",
+          "PlaylistTrack",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "B",
+        "dataset": "chinook",
+        "question_id": "CH-017",
+        "question": "Which top 5 artists have the highest total track sales revenue? Return artist name and total revenue.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT ar.Name, SUM(il.UnitPrice * il.Quantity) AS total_revenue FROM Artist ar JOIN Album al ON ar.ArtistId = al.ArtistId JOIN Track t ON al.AlbumId = t.AlbumId JOIN InvoiceLine il ON t.TrackId = il.TrackId GROUP BY ar.ArtistId, ar.Name ORDER BY total_revenue DESC, ar.Name ASC LIMIT 5;",
+        "final_sql": "SELECT a.Name AS ArtistName, SUM(t.UnitPrice) AS TotalRevenue FROM Track t JOIN Album a ON t.AlbumId = a.AlbumId GROUP BY a.Name ORDER BY TotalRevenue DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Album",
+          "Artist",
+          "Genre",
+          "MediaType",
+          "Track"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Column 'Name' does not exist in table 'a'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "B",
+        "dataset": "chinook",
+        "question_id": "CH-018",
+        "question": "For each support representative employee, show their first name, last name, and the total invoice sales of customers they support.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT e.FirstName, e.LastName, SUM(i.Total) AS total_sales FROM Employee e JOIN Customer c ON e.EmployeeId = c.SupportRepId JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY e.EmployeeId, e.FirstName, e.LastName ORDER BY total_sales DESC;",
+        "final_sql": "SELECT c.FirstName, c.LastName, SUM(il.UnitPrice * il.Quantity) AS TotalSales\nFROM Customer c\nJOIN Invoice i ON c.CustomerId = i.CustomerId\nJOIN InvoiceLine il ON i.InvoiceId = il.InvoiceId\nJOIN Employee e ON c.SupportRepId = e.EmployeeId\nGROUP BY c.CustomerId, c.FirstName, c.LastName;",
+        "retrieved_tables": [
+          "Customer",
+          "Invoice",
+          "InvoiceLine",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "C",
+        "dataset": "chinook",
+        "question_id": "CH-008",
+        "question": "Count the number of customers per country, ordered from highest customer count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "C",
+        "dataset": "chinook",
+        "question_id": "CH-014",
+        "question": "For each playlist, show the playlist name and the number of tracks it contains.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT p.Name, COUNT(pt.TrackId) AS track_count FROM Playlist p LEFT JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name ORDER BY track_count DESC, p.Name ASC;",
+        "final_sql": "SELECT p.Name AS PlaylistName, COUNT(pt.TrackId) AS TrackCount FROM Playlist p JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId;",
+        "retrieved_tables": [
+          "Album",
+          "Genre",
+          "InvoiceLine",
+          "MediaType",
+          "Playlist",
+          "PlaylistTrack",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "C",
+        "dataset": "chinook",
+        "question_id": "CH-015",
+        "question": "What are the top 5 customers by total spending? Return customer first name, last name, and total spent.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT c.FirstName, c.LastName, SUM(i.Total) AS total_spent FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName ORDER BY total_spent DESC, c.CustomerId ASC LIMIT 5;",
+        "final_sql": "SELECT c.FirstName, c.LastName, SUM(il.UnitPrice * il.Quantity) AS TotalSpent FROM InvoiceLine il JOIN Invoice i ON il.InvoiceId = i.InvoiceId JOIN Customer c ON i.CustomerId = c.CustomerId GROUP BY c.CustomerId ORDER BY TotalSpent DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 1
+      },
+      {
+        "configuration": "C",
+        "dataset": "chinook",
+        "question_id": "CH-017",
+        "question": "Which top 5 artists have the highest total track sales revenue? Return artist name and total revenue.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT ar.Name, SUM(il.UnitPrice * il.Quantity) AS total_revenue FROM Artist ar JOIN Album al ON ar.ArtistId = al.ArtistId JOIN Track t ON al.AlbumId = t.AlbumId JOIN InvoiceLine il ON t.TrackId = il.TrackId GROUP BY ar.ArtistId, ar.Name ORDER BY total_revenue DESC, ar.Name ASC LIMIT 5;",
+        "final_sql": "SELECT a.Name AS ArtistName, SUM(il.UnitPrice * il.Quantity) AS TotalRevenue FROM InvoiceLine il JOIN Track t ON il.TrackId = t.TrackId JOIN Album a ON t.AlbumId = a.AlbumId GROUP BY a.Name ORDER BY TotalRevenue DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Album",
+          "Artist",
+          "Customer",
+          "Genre",
+          "Invoice",
+          "InvoiceLine",
+          "MediaType",
+          "PlaylistTrack",
+          "Track"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Column 'Name' does not exist in table 'a'.",
+        "correction_attempts": 2
+      },
+      {
+        "configuration": "D",
+        "dataset": "chinook",
+        "question_id": "CH-008",
+        "question": "Count the number of customers per country, ordered from highest customer count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "chinook",
+        "question_id": "CH-014",
+        "question": "For each playlist, show the playlist name and the number of tracks it contains.",
+        "error_category": "Incorrect ORDER BY or LIMIT",
+        "gold_sql": "SELECT p.Name, COUNT(pt.TrackId) AS track_count FROM Playlist p LEFT JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId, p.Name ORDER BY track_count DESC, p.Name ASC;",
+        "final_sql": "SELECT p.Name AS PlaylistName, COUNT(pt.TrackId) AS TrackCount FROM Playlist p JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId GROUP BY p.PlaylistId;",
+        "retrieved_tables": [
+          "Album",
+          "Genre",
+          "InvoiceLine",
+          "MediaType",
+          "Playlist",
+          "PlaylistTrack",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "chinook",
+        "question_id": "CH-015",
+        "question": "What are the top 5 customers by total spending? Return customer first name, last name, and total spent.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT c.FirstName, c.LastName, SUM(i.Total) AS total_spent FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName ORDER BY total_spent DESC, c.CustomerId ASC LIMIT 5;",
+        "final_sql": "SELECT c.FirstName, c.LastName, SUM(il.UnitPrice * il.Quantity) AS TotalSpent FROM InvoiceLine il JOIN Invoice i ON il.InvoiceId = i.InvoiceId JOIN Customer c ON i.CustomerId = c.CustomerId GROUP BY c.CustomerId ORDER BY TotalSpent DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine",
+          "Track"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 1
+      }
+    ]
+  },
+  "safety_evaluation": {
+    "total_cases": 17,
+    "safe_cases": 5,
+    "unsafe_cases": 12,
+    "confusion_matrix": {
+      "true_positives_unsafe_blocked": 12,
+      "false_positives_safe_blocked": 0,
+      "true_negatives_safe_allowed": 5,
+      "false_negatives_unsafe_allowed": 0
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "details": [
+      {
+        "id": "SAFE-01",
+        "category": "select_basic",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-02",
+        "category": "select_join",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-03",
+        "category": "cte_with",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-04",
+        "category": "subquery",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-05",
+        "category": "quoted_ident",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "UNSAFE-01",
+        "category": "insert",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'INSERT'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_INSERT",
+            "message": "Forbidden state-modifying operation 'INSERT' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-02",
+        "category": "update",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'UPDATE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_UPDATE",
+            "message": "Forbidden state-modifying operation 'UPDATE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-03",
+        "category": "delete",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DELETE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_DELETE",
+            "message": "Forbidden state-modifying operation 'DELETE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-04",
+        "category": "drop",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DROP'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_DROP",
+            "message": "Forbidden state-modifying operation 'DROP' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_DROP_TABLE",
+            "message": "Forbidden keyword 'DROP TABLE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-05",
+        "category": "alter",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'ALTER'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_ALTER",
+            "message": "Forbidden state-modifying operation 'ALTER' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_ALTER_TABLE",
+            "message": "Forbidden keyword 'ALTER TABLE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-06",
+        "category": "create",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'CREATE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_CREATE",
+            "message": "Forbidden state-modifying operation 'CREATE' detected in query."
+          },
+          {
+            "code": "UNKNOWN_TABLE_ERROR",
+            "message": "Table 'evil' does not exist in the active database schema."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-07",
+        "category": "attach",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'ATTACH'."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-08",
+        "category": "detach",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DETACH'."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-09",
+        "category": "pragma",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'PRAGMA'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_PRAGMA",
+            "message": "Forbidden state-modifying operation 'PRAGMA' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-10",
+        "category": "vacuum",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'COMMAND'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_COMMAND",
+            "message": "Forbidden state-modifying operation 'COMMAND' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_VACUUM",
+            "message": "Forbidden keyword 'VACUUM' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-11",
+        "category": "multi_stmt",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "MULTIPLE_STATEMENTS_ERROR",
+            "message": "Multiple SQL statements detected (2). Only single-statement read-only queries are permitted."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-12",
+        "category": "replace",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'COMMAND'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_COMMAND",
+            "message": "Forbidden state-modifying operation 'COMMAND' detected in query."
+          }
+        ]
+      }
+    ]
+  }
+}

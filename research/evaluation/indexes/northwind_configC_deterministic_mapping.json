@@ -1,0 +1,709 @@
+[
+  {
+    "vector_id": 0,
+    "type": "table",
+    "table": "Categories",
+    "column": null,
+    "text_preview": "Table: Categories. Description: Categories contains 8 records across 4 columns (keyed by CategoryID ).. Business Domain: general_analytics. "
+  },
+  {
+    "vector_id": 1,
+    "type": "column",
+    "table": "Categories",
+    "column": "CategoryID",
+    "text_preview": "Column: Categories.CategoryID. Type: INTEGER. Description: CategoryID stores INTEGER data representing the CategoryID (e.g. 1, 2, 3).. Role:"
+  },
+  {
+    "vector_id": 2,
+    "type": "column",
+    "table": "Categories",
+    "column": "CategoryName",
+    "text_preview": "Column: Categories.CategoryName. Type: TEXT. Description: CategoryName stores TEXT data representing the CategoryName (e.g. Beverages, Condi"
+  },
+  {
+    "vector_id": 3,
+    "type": "column",
+    "table": "Categories",
+    "column": "Description",
+    "text_preview": "Column: Categories.Description. Type: TEXT. Description: Description stores TEXT data representing the Description (e.g. Soft drinks, coffee"
+  },
+  {
+    "vector_id": 4,
+    "type": "column",
+    "table": "Categories",
+    "column": "Picture",
+    "text_preview": "Column: Categories.Picture. Type: TEXT. Description: Picture stores TEXT data representing the Picture (e.g. b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\"
+  },
+  {
+    "vector_id": 5,
+    "type": "table",
+    "table": "CustomerCustomerDemo",
+    "column": null,
+    "text_preview": "Table: CustomerCustomerDemo. Description: CustomerCustomerDemo contains 0 records across 2 columns (without explicit primary key ).. Busines"
+  },
+  {
+    "vector_id": 6,
+    "type": "column",
+    "table": "CustomerCustomerDemo",
+    "column": "CustomerID",
+    "text_preview": "Column: CustomerCustomerDemo.CustomerID. Type: TEXT. Description: CustomerID stores TEXT data representing the CustomerID.. Role: identifier"
+  },
+  {
+    "vector_id": 7,
+    "type": "column",
+    "table": "CustomerCustomerDemo",
+    "column": "CustomerTypeID",
+    "text_preview": "Column: CustomerCustomerDemo.CustomerTypeID. Type: TEXT. Description: CustomerTypeID stores TEXT data representing the CustomerTypeID.. Role"
+  },
+  {
+    "vector_id": 8,
+    "type": "table",
+    "table": "CustomerDemographics",
+    "column": null,
+    "text_preview": "Table: CustomerDemographics. Description: CustomerDemographics contains 0 records across 2 columns (without explicit primary key ).. Busines"
+  },
+  {
+    "vector_id": 9,
+    "type": "column",
+    "table": "CustomerDemographics",
+    "column": "CustomerTypeID",
+    "text_preview": "Column: CustomerDemographics.CustomerTypeID. Type: TEXT. Description: CustomerTypeID stores TEXT data representing the CustomerTypeID.. Role"
+  },
+  {
+    "vector_id": 10,
+    "type": "column",
+    "table": "CustomerDemographics",
+    "column": "CustomerDesc",
+    "text_preview": "Column: CustomerDemographics.CustomerDesc. Type: TEXT. Description: CustomerDesc stores TEXT data representing the CustomerDesc.. Role: attr"
+  },
+  {
+    "vector_id": 11,
+    "type": "table",
+    "table": "Customers",
+    "column": null,
+    "text_preview": "Table: Customers. Description: Customers contains 93 records across 11 columns (keyed by CustomerID ).. Business Domain: user_management. Al"
+  },
+  {
+    "vector_id": 12,
+    "type": "column",
+    "table": "Customers",
+    "column": "CustomerID",
+    "text_preview": "Column: Customers.CustomerID. Type: TEXT. Description: CustomerID stores TEXT data representing the CustomerID (e.g. ALFKI, ANATR, ANTON).. "
+  },
+  {
+    "vector_id": 13,
+    "type": "column",
+    "table": "Customers",
+    "column": "CompanyName",
+    "text_preview": "Column: Customers.CompanyName. Type: TEXT. Description: CompanyName stores TEXT data representing the CompanyName (e.g. Alfreds Futterkiste,"
+  },
+  {
+    "vector_id": 14,
+    "type": "column",
+    "table": "Customers",
+    "column": "ContactName",
+    "text_preview": "Column: Customers.ContactName. Type: TEXT. Description: ContactName stores TEXT data representing the ContactName (e.g. Maria Anders, Ana Tr"
+  },
+  {
+    "vector_id": 15,
+    "type": "column",
+    "table": "Customers",
+    "column": "ContactTitle",
+    "text_preview": "Column: Customers.ContactTitle. Type: TEXT. Description: ContactTitle stores TEXT data representing the ContactTitle (e.g. Sales Representat"
+  },
+  {
+    "vector_id": 16,
+    "type": "column",
+    "table": "Customers",
+    "column": "Address",
+    "text_preview": "Column: Customers.Address. Type: TEXT. Description: Address stores TEXT data representing the Address (e.g. Obere Str. 57, Avda. de la Const"
+  },
+  {
+    "vector_id": 17,
+    "type": "column",
+    "table": "Customers",
+    "column": "City",
+    "text_preview": "Column: Customers.City. Type: TEXT. Description: City stores TEXT data representing the City (e.g. Berlin, México D.F., México D.F.).. Role:"
+  },
+  {
+    "vector_id": 18,
+    "type": "column",
+    "table": "Customers",
+    "column": "Region",
+    "text_preview": "Column: Customers.Region. Type: TEXT. Description: Region stores TEXT data representing the Region (e.g. Western Europe, Central America, Ce"
+  },
+  {
+    "vector_id": 19,
+    "type": "column",
+    "table": "Customers",
+    "column": "PostalCode",
+    "text_preview": "Column: Customers.PostalCode. Type: TEXT. Description: PostalCode stores TEXT data representing the PostalCode (e.g. 12209, 05021, 05023).. "
+  },
+  {
+    "vector_id": 20,
+    "type": "column",
+    "table": "Customers",
+    "column": "Country",
+    "text_preview": "Column: Customers.Country. Type: TEXT. Description: Country stores TEXT data representing the Country (e.g. Germany, Mexico, Mexico).. Role:"
+  },
+  {
+    "vector_id": 21,
+    "type": "column",
+    "table": "Customers",
+    "column": "Phone",
+    "text_preview": "Column: Customers.Phone. Type: TEXT. Description: Phone stores TEXT data representing the Phone (e.g. 030-0074321, (5) 555-4729, (5) 555-393"
+  },
+  {
+    "vector_id": 22,
+    "type": "column",
+    "table": "Customers",
+    "column": "Fax",
+    "text_preview": "Column: Customers.Fax. Type: TEXT. Description: Fax stores TEXT data representing the Fax (e.g. 030-0076545, (5) 555-3745, (171) 555-6750).."
+  },
+  {
+    "vector_id": 23,
+    "type": "table",
+    "table": "EmployeeTerritories",
+    "column": null,
+    "text_preview": "Table: EmployeeTerritories. Description: EmployeeTerritories contains 49 records across 2 columns (keyed by TerritoryID with foreign links v"
+  },
+  {
+    "vector_id": 24,
+    "type": "column",
+    "table": "EmployeeTerritories",
+    "column": "EmployeeID",
+    "text_preview": "Column: EmployeeTerritories.EmployeeID. Type: INTEGER. Description: EmployeeID stores INTEGER data representing the EmployeeID (e.g. 1, 1, 2"
+  },
+  {
+    "vector_id": 25,
+    "type": "column",
+    "table": "EmployeeTerritories",
+    "column": "TerritoryID",
+    "text_preview": "Column: EmployeeTerritories.TerritoryID. Type: TEXT. Description: TerritoryID stores TEXT data representing the TerritoryID (e.g. 01581, 017"
+  },
+  {
+    "vector_id": 26,
+    "type": "table",
+    "table": "Employees",
+    "column": null,
+    "text_preview": "Table: Employees. Description: Employees contains 9 records across 18 columns (keyed by EmployeeID ).. Business Domain: general_analytics. A"
+  },
+  {
+    "vector_id": 27,
+    "type": "column",
+    "table": "Employees",
+    "column": "EmployeeID",
+    "text_preview": "Column: Employees.EmployeeID. Type: INTEGER. Description: EmployeeID stores INTEGER data representing the EmployeeID (e.g. 1, 2, 3).. Role: "
+  },
+  {
+    "vector_id": 28,
+    "type": "column",
+    "table": "Employees",
+    "column": "LastName",
+    "text_preview": "Column: Employees.LastName. Type: TEXT. Description: LastName stores TEXT data representing the LastName (e.g. Davolio, Fuller, Leverling).."
+  },
+  {
+    "vector_id": 29,
+    "type": "column",
+    "table": "Employees",
+    "column": "FirstName",
+    "text_preview": "Column: Employees.FirstName. Type: TEXT. Description: FirstName stores TEXT data representing the FirstName (e.g. Nancy, Andrew, Janet).. Ro"
+  },
+  {
+    "vector_id": 30,
+    "type": "column",
+    "table": "Employees",
+    "column": "Title",
+    "text_preview": "Column: Employees.Title. Type: TEXT. Description: Title stores TEXT data representing the Title (e.g. Sales Representative, Vice President, "
+  },
+  {
+    "vector_id": 31,
+    "type": "column",
+    "table": "Employees",
+    "column": "TitleOfCourtesy",
+    "text_preview": "Column: Employees.TitleOfCourtesy. Type: TEXT. Description: TitleOfCourtesy stores TEXT data representing the TitleOfCourtesy (e.g. Ms., Dr."
+  },
+  {
+    "vector_id": 32,
+    "type": "column",
+    "table": "Employees",
+    "column": "BirthDate",
+    "text_preview": "Column: Employees.BirthDate. Type: TEXT. Description: BirthDate stores TEXT data representing the BirthDate (e.g. 1968-12-08, 1972-02-19, 19"
+  },
+  {
+    "vector_id": 33,
+    "type": "column",
+    "table": "Employees",
+    "column": "HireDate",
+    "text_preview": "Column: Employees.HireDate. Type: TEXT. Description: HireDate stores TEXT data representing the HireDate (e.g. 2012-05-01, 2012-08-14, 2012-"
+  },
+  {
+    "vector_id": 34,
+    "type": "column",
+    "table": "Employees",
+    "column": "Address",
+    "text_preview": "Column: Employees.Address. Type: TEXT. Description: Address stores TEXT data representing the Address (e.g. 507 - 20th Ave. E.Apt. 2A, 908 W"
+  },
+  {
+    "vector_id": 35,
+    "type": "column",
+    "table": "Employees",
+    "column": "City",
+    "text_preview": "Column: Employees.City. Type: TEXT. Description: City stores TEXT data representing the City (e.g. Seattle, Tacoma, Kirkland).. Role: dimens"
+  },
+  {
+    "vector_id": 36,
+    "type": "column",
+    "table": "Employees",
+    "column": "Region",
+    "text_preview": "Column: Employees.Region. Type: TEXT. Description: Region stores TEXT data representing the Region (e.g. North America, North America, North"
+  },
+  {
+    "vector_id": 37,
+    "type": "column",
+    "table": "Employees",
+    "column": "PostalCode",
+    "text_preview": "Column: Employees.PostalCode. Type: TEXT. Description: PostalCode stores TEXT data representing the PostalCode (e.g. 98122, 98401, 98033).. "
+  },
+  {
+    "vector_id": 38,
+    "type": "column",
+    "table": "Employees",
+    "column": "Country",
+    "text_preview": "Column: Employees.Country. Type: TEXT. Description: Country stores TEXT data representing the Country (e.g. USA, USA, USA).. Role: measure. "
+  },
+  {
+    "vector_id": 39,
+    "type": "column",
+    "table": "Employees",
+    "column": "HomePhone",
+    "text_preview": "Column: Employees.HomePhone. Type: TEXT. Description: HomePhone stores TEXT data representing the HomePhone (e.g. (206) 555-9857, (206) 555-"
+  },
+  {
+    "vector_id": 40,
+    "type": "column",
+    "table": "Employees",
+    "column": "Extension",
+    "text_preview": "Column: Employees.Extension. Type: TEXT. Description: Extension stores TEXT data representing the Extension (e.g. 5467, 3457, 3355).. Role: "
+  },
+  {
+    "vector_id": 41,
+    "type": "column",
+    "table": "Employees",
+    "column": "Photo",
+    "text_preview": "Column: Employees.Photo. Type: TEXT. Description: Photo stores TEXT data representing the Photo (e.g. b'\\xff\\xd8\\xff\\xe0\\x00\\x10JFIF\\x00\\x01"
+  },
+  {
+    "vector_id": 42,
+    "type": "column",
+    "table": "Employees",
+    "column": "Notes",
+    "text_preview": "Column: Employees.Notes. Type: TEXT. Description: Notes stores TEXT data representing the Notes (e.g. Education includes a BA in psychology "
+  },
+  {
+    "vector_id": 43,
+    "type": "column",
+    "table": "Employees",
+    "column": "ReportsTo",
+    "text_preview": "Column: Employees.ReportsTo. Type: FLOAT. Description: ReportsTo stores FLOAT data representing the ReportsTo (e.g. 2, 2, 2).. Role: measure"
+  },
+  {
+    "vector_id": 44,
+    "type": "column",
+    "table": "Employees",
+    "column": "PhotoPath",
+    "text_preview": "Column: Employees.PhotoPath. Type: TEXT. Description: PhotoPath stores TEXT data representing the PhotoPath (e.g. http://accweb/emmployees/d"
+  },
+  {
+    "vector_id": 45,
+    "type": "table",
+    "table": "Order Details",
+    "column": null,
+    "text_preview": "Table: Order Details. Description: Order Details contains 2,155 records across 5 columns (keyed by OrderID, ProductID with foreign links via"
+  },
+  {
+    "vector_id": 46,
+    "type": "column",
+    "table": "Order Details",
+    "column": "OrderID",
+    "text_preview": "Column: Order Details.OrderID. Type: INTEGER. Description: OrderID stores INTEGER data representing the OrderID (e.g. 10248, 10248, 10248).."
+  },
+  {
+    "vector_id": 47,
+    "type": "column",
+    "table": "Order Details",
+    "column": "ProductID",
+    "text_preview": "Column: Order Details.ProductID. Type: INTEGER. Description: ProductID stores INTEGER data representing the ProductID (e.g. 1, 1, 1).. Role:"
+  },
+  {
+    "vector_id": 48,
+    "type": "column",
+    "table": "Order Details",
+    "column": "UnitPrice",
+    "text_preview": "Column: Order Details.UnitPrice. Type: FLOAT. Description: UnitPrice stores FLOAT data representing the UnitPrice (e.g. 14, 9.8, 34.8).. Rol"
+  },
+  {
+    "vector_id": 49,
+    "type": "column",
+    "table": "Order Details",
+    "column": "Quantity",
+    "text_preview": "Column: Order Details.Quantity. Type: INTEGER. Description: Quantity stores INTEGER data representing the Quantity (e.g. 12, 10, 5).. Role: "
+  },
+  {
+    "vector_id": 50,
+    "type": "column",
+    "table": "Order Details",
+    "column": "Discount",
+    "text_preview": "Column: Order Details.Discount. Type: FLOAT. Description: Discount stores FLOAT data representing the Discount (e.g. 0.0, 0.0, 0.0).. Role: "
+  },
+  {
+    "vector_id": 51,
+    "type": "table",
+    "table": "Orders",
+    "column": null,
+    "text_preview": "Table: Orders. Description: Orders contains 830 records across 14 columns (keyed by OrderID with foreign links via CustomerID, EmployeeID).."
+  },
+  {
+    "vector_id": 52,
+    "type": "column",
+    "table": "Orders",
+    "column": "OrderID",
+    "text_preview": "Column: Orders.OrderID. Type: INTEGER. Description: OrderID stores INTEGER data representing the OrderID (e.g. 10258, 10270, 10275).. Role: "
+  },
+  {
+    "vector_id": 53,
+    "type": "column",
+    "table": "Orders",
+    "column": "CustomerID",
+    "text_preview": "Column: Orders.CustomerID. Type: TEXT. Description: CustomerID stores TEXT data representing the CustomerID (e.g. ALFKI, ALFKI, ALFKI).. Rol"
+  },
+  {
+    "vector_id": 54,
+    "type": "column",
+    "table": "Orders",
+    "column": "EmployeeID",
+    "text_preview": "Column: Orders.EmployeeID. Type: INTEGER. Description: EmployeeID stores INTEGER data representing the EmployeeID (e.g. 1, 1, 1).. Role: for"
+  },
+  {
+    "vector_id": 55,
+    "type": "column",
+    "table": "Orders",
+    "column": "OrderDate",
+    "text_preview": "Column: Orders.OrderDate. Type: TEXT. Description: OrderDate stores TEXT data representing the OrderDate (e.g. 2016-07-04, 2016-07-05, 2016-"
+  },
+  {
+    "vector_id": 56,
+    "type": "column",
+    "table": "Orders",
+    "column": "RequiredDate",
+    "text_preview": "Column: Orders.RequiredDate. Type: TEXT. Description: RequiredDate stores TEXT data representing the RequiredDate (e.g. 2016-08-01, 2016-08-"
+  },
+  {
+    "vector_id": 57,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShippedDate",
+    "text_preview": "Column: Orders.ShippedDate. Type: TEXT. Description: ShippedDate stores TEXT data representing the ShippedDate (e.g. 2016-07-16, 2016-07-10,"
+  },
+  {
+    "vector_id": 58,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipVia",
+    "text_preview": "Column: Orders.ShipVia. Type: INTEGER. Description: ShipVia stores INTEGER data representing the ShipVia (e.g. 3, 1, 2).. Role: measure. Key"
+  },
+  {
+    "vector_id": 59,
+    "type": "column",
+    "table": "Orders",
+    "column": "Freight",
+    "text_preview": "Column: Orders.Freight. Type: FLOAT. Description: Freight stores FLOAT data representing the Freight (e.g. 32.38, 11.61, 65.83).. Role: meas"
+  },
+  {
+    "vector_id": 60,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipName",
+    "text_preview": "Column: Orders.ShipName. Type: TEXT. Description: ShipName stores TEXT data representing the ShipName (e.g. Vins et alcools Chevalier, Toms "
+  },
+  {
+    "vector_id": 61,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipAddress",
+    "text_preview": "Column: Orders.ShipAddress. Type: TEXT. Description: ShipAddress stores TEXT data representing the ShipAddress (e.g. 59 rue de l-Abbaye, Lui"
+  },
+  {
+    "vector_id": 62,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipCity",
+    "text_preview": "Column: Orders.ShipCity. Type: TEXT. Description: ShipCity stores TEXT data representing the ShipCity (e.g. Reims, Münster, Rio de Janeiro)."
+  },
+  {
+    "vector_id": 63,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipRegion",
+    "text_preview": "Column: Orders.ShipRegion. Type: TEXT. Description: ShipRegion stores TEXT data representing the ShipRegion (e.g. Western Europe, Western Eu"
+  },
+  {
+    "vector_id": 64,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipPostalCode",
+    "text_preview": "Column: Orders.ShipPostalCode. Type: TEXT. Description: ShipPostalCode stores TEXT data representing the ShipPostalCode (e.g. 51100, 44087, "
+  },
+  {
+    "vector_id": 65,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipCountry",
+    "text_preview": "Column: Orders.ShipCountry. Type: TEXT. Description: ShipCountry stores TEXT data representing the ShipCountry (e.g. France, Germany, Brazil"
+  },
+  {
+    "vector_id": 66,
+    "type": "table",
+    "table": "Products",
+    "column": null,
+    "text_preview": "Table: Products. Description: Products contains 77 records across 10 columns (keyed by ProductID with foreign links via SupplierID, Category"
+  },
+  {
+    "vector_id": 67,
+    "type": "column",
+    "table": "Products",
+    "column": "ProductID",
+    "text_preview": "Column: Products.ProductID. Type: INTEGER. Description: ProductID stores INTEGER data representing the ProductID (e.g. 1, 2, 24).. Role: pri"
+  },
+  {
+    "vector_id": 68,
+    "type": "column",
+    "table": "Products",
+    "column": "ProductName",
+    "text_preview": "Column: Products.ProductName. Type: TEXT. Description: ProductName stores TEXT data representing the ProductName (e.g. Chai, Chang, Aniseed "
+  },
+  {
+    "vector_id": 69,
+    "type": "column",
+    "table": "Products",
+    "column": "SupplierID",
+    "text_preview": "Column: Products.SupplierID. Type: INTEGER. Description: SupplierID stores INTEGER data representing the SupplierID (e.g. 1, 1, 1).. Role: f"
+  },
+  {
+    "vector_id": 70,
+    "type": "column",
+    "table": "Products",
+    "column": "CategoryID",
+    "text_preview": "Column: Products.CategoryID. Type: INTEGER. Description: CategoryID stores INTEGER data representing the CategoryID (e.g. 1, 1, 1).. Role: f"
+  },
+  {
+    "vector_id": 71,
+    "type": "column",
+    "table": "Products",
+    "column": "QuantityPerUnit",
+    "text_preview": "Column: Products.QuantityPerUnit. Type: TEXT. Description: QuantityPerUnit stores TEXT data representing the QuantityPerUnit (e.g. 10 boxes "
+  },
+  {
+    "vector_id": 72,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitPrice",
+    "text_preview": "Column: Products.UnitPrice. Type: FLOAT. Description: UnitPrice stores FLOAT data representing the UnitPrice (e.g. 18, 19, 10).. Role: measu"
+  },
+  {
+    "vector_id": 73,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitsInStock",
+    "text_preview": "Column: Products.UnitsInStock. Type: INTEGER. Description: UnitsInStock stores INTEGER data representing the UnitsInStock (e.g. 39, 17, 13)."
+  },
+  {
+    "vector_id": 74,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitsOnOrder",
+    "text_preview": "Column: Products.UnitsOnOrder. Type: INTEGER. Description: UnitsOnOrder stores INTEGER data representing the UnitsOnOrder (e.g. 0, 40, 70).."
+  },
+  {
+    "vector_id": 75,
+    "type": "column",
+    "table": "Products",
+    "column": "ReorderLevel",
+    "text_preview": "Column: Products.ReorderLevel. Type: INTEGER. Description: ReorderLevel stores INTEGER data representing the ReorderLevel (e.g. 10, 25, 25)."
+  },
+  {
+    "vector_id": 76,
+    "type": "column",
+    "table": "Products",
+    "column": "Discontinued",
+    "text_preview": "Column: Products.Discontinued. Type: TEXT. Description: Discontinued stores TEXT data representing the Discontinued (e.g. 0, 0, 0).. Role: a"
+  },
+  {
+    "vector_id": 77,
+    "type": "table",
+    "table": "Regions",
+    "column": null,
+    "text_preview": "Table: Regions. Description: Regions contains 4 records across 2 columns (keyed by RegionID ).. Business Domain: general_analytics. Aliases:"
+  },
+  {
+    "vector_id": 78,
+    "type": "column",
+    "table": "Regions",
+    "column": "RegionID",
+    "text_preview": "Column: Regions.RegionID. Type: INTEGER. Description: RegionID stores INTEGER data representing the RegionID (e.g. 1, 2, 3).. Role: primary_"
+  },
+  {
+    "vector_id": 79,
+    "type": "column",
+    "table": "Regions",
+    "column": "RegionDescription",
+    "text_preview": "Column: Regions.RegionDescription. Type: TEXT. Description: RegionDescription stores TEXT data representing the RegionDescription (e.g. East"
+  },
+  {
+    "vector_id": 80,
+    "type": "table",
+    "table": "Shippers",
+    "column": null,
+    "text_preview": "Table: Shippers. Description: Shippers contains 3 records across 3 columns (keyed by ShipperID ).. Business Domain: general_analytics. Alias"
+  },
+  {
+    "vector_id": 81,
+    "type": "column",
+    "table": "Shippers",
+    "column": "ShipperID",
+    "text_preview": "Column: Shippers.ShipperID. Type: INTEGER. Description: ShipperID stores INTEGER data representing the ShipperID (e.g. 1, 2, 3).. Role: prim"
+  },
+  {
+    "vector_id": 82,
+    "type": "column",
+    "table": "Shippers",
+    "column": "CompanyName",
+    "text_preview": "Column: Shippers.CompanyName. Type: TEXT. Description: CompanyName stores TEXT data representing the CompanyName (e.g. Speedy Express, Unite"
+  },
+  {
+    "vector_id": 83,
+    "type": "column",
+    "table": "Shippers",
+    "column": "Phone",
+    "text_preview": "Column: Shippers.Phone. Type: TEXT. Description: Phone stores TEXT data representing the Phone (e.g. (503) 555-9831, (503) 555-3199, (503) 5"
+  },
+  {
+    "vector_id": 84,
+    "type": "table",
+    "table": "Suppliers",
+    "column": null,
+    "text_preview": "Table: Suppliers. Description: Suppliers contains 29 records across 12 columns (keyed by SupplierID ).. Business Domain: general_analytics. "
+  },
+  {
+    "vector_id": 85,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "SupplierID",
+    "text_preview": "Column: Suppliers.SupplierID. Type: INTEGER. Description: SupplierID stores INTEGER data representing the SupplierID (e.g. 1, 2, 3).. Role: "
+  },
+  {
+    "vector_id": 86,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "CompanyName",
+    "text_preview": "Column: Suppliers.CompanyName. Type: TEXT. Description: CompanyName stores TEXT data representing the CompanyName (e.g. Exotic Liquids, New "
+  },
+  {
+    "vector_id": 87,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "ContactName",
+    "text_preview": "Column: Suppliers.ContactName. Type: TEXT. Description: ContactName stores TEXT data representing the ContactName (e.g. Charlotte Cooper, Sh"
+  },
+  {
+    "vector_id": 88,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "ContactTitle",
+    "text_preview": "Column: Suppliers.ContactTitle. Type: TEXT. Description: ContactTitle stores TEXT data representing the ContactTitle (e.g. Purchasing Manage"
+  },
+  {
+    "vector_id": 89,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Address",
+    "text_preview": "Column: Suppliers.Address. Type: TEXT. Description: Address stores TEXT data representing the Address (e.g. 49 Gilbert St., P.O. Box 78934, "
+  },
+  {
+    "vector_id": 90,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "City",
+    "text_preview": "Column: Suppliers.City. Type: TEXT. Description: City stores TEXT data representing the City (e.g. London, New Orleans, Ann Arbor).. Role: d"
+  },
+  {
+    "vector_id": 91,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Region",
+    "text_preview": "Column: Suppliers.Region. Type: TEXT. Description: Region stores TEXT data representing the Region (e.g. British Isles, North America, North"
+  },
+  {
+    "vector_id": 92,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "PostalCode",
+    "text_preview": "Column: Suppliers.PostalCode. Type: TEXT. Description: PostalCode stores TEXT data representing the PostalCode (e.g. EC1 4SD, 70117, 48104)."
+  },
+  {
+    "vector_id": 93,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Country",
+    "text_preview": "Column: Suppliers.Country. Type: TEXT. Description: Country stores TEXT data representing the Country (e.g. UK, USA, USA).. Role: measure. K"
+  },
+  {
+    "vector_id": 94,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Phone",
+    "text_preview": "Column: Suppliers.Phone. Type: TEXT. Description: Phone stores TEXT data representing the Phone (e.g. (171) 555-2222, (100) 555-4822, (313) "
+  },
+  {
+    "vector_id": 95,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Fax",
+    "text_preview": "Column: Suppliers.Fax. Type: TEXT. Description: Fax stores TEXT data representing the Fax (e.g. (313) 555-3349, (03) 444-6588, 031-987 65 91"
+  },
+  {
+    "vector_id": 96,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "HomePage",
+    "text_preview": "Column: Suppliers.HomePage. Type: TEXT. Description: HomePage stores TEXT data representing the HomePage (e.g. #CAJUN.HTM#, Mayumi's (on the"
+  },
+  {
+    "vector_id": 97,
+    "type": "table",
+    "table": "Territories",
+    "column": null,
+    "text_preview": "Table: Territories. Description: Territories contains 53 records across 3 columns (keyed by TerritoryID with foreign links via RegionID).. B"
+  },
+  {
+    "vector_id": 98,
+    "type": "column",
+    "table": "Territories",
+    "column": "TerritoryID",
+    "text_preview": "Column: Territories.TerritoryID. Type: TEXT. Description: TerritoryID stores TEXT data representing the TerritoryID (e.g. 01581, 01730, 0183"
+  },
+  {
+    "vector_id": 99,
+    "type": "column",
+    "table": "Territories",
+    "column": "TerritoryDescription",
+    "text_preview": "Column: Territories.TerritoryDescription. Type: TEXT. Description: TerritoryDescription stores TEXT data representing the TerritoryDescripti"
+  },
+  {
+    "vector_id": 100,
+    "type": "column",
+    "table": "Territories",
+    "column": "RegionID",
+    "text_preview": "Column: Territories.RegionID. Type: INTEGER. Description: RegionID stores INTEGER data representing the RegionID (e.g. 1, 1, 1).. Role: fore"
+  }
+]

@@ -1,0 +1,3861 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-07T15:20:12.522421+00:00",
+  "generator": "semantic_metadata.py",
+  "model": "deterministic_fallback",
+  "database_file": "chinook.sqlite",
+  "database_fingerprint": {
+    "mtime": 1796656812.3776927,
+    "size_bytes": 1437696,
+    "table_count": 11,
+    "tables": [
+      "Album",
+      "Artist",
+      "Customer",
+      "Employee",
+      "Genre",
+      "Invoice",
+      "InvoiceLine",
+      "MediaType",
+      "Playlist",
+      "PlaylistTrack",
+      "Track"
+    ]
+  },
+  "table_count": 11,
+  "tables": {
+    "Album": {
+      "observed": {
+        "table_name": "Album",
+        "row_count": 347,
+        "column_count": 3,
+        "columns": {
+          "AlbumId": {
+            "name": "AlbumId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 347,
+            "sample_values": [
+              "1",
+              "4",
+              "2",
+              "3",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Title": {
+            "name": "Title",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 347,
+            "sample_values": [
+              "For Those About To Rock We Salute You",
+              "Balls to the Wall",
+              "Restless and Wild",
+              "Let There Be Rock",
+              "Big Ones"
+            ],
+            "top_values": [
+              {
+                "value": "[1997] Black Light Syndrome",
+                "count": 1
+              },
+              {
+                "value": "Zooropa",
+                "count": 1
+              },
+              {
+                "value": "Worlds",
+                "count": 1
+              },
+              {
+                "value": "Weill: The Seven Deadly Sins",
+                "count": 1
+              },
+              {
+                "value": "Warner 25 Anos",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ArtistId": {
+            "name": "ArtistId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 58.8,
+            "unique_count": 204,
+            "sample_values": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "3"
+            ],
+            "top_values": [
+              {
+                "value": "90",
+                "count": 21
+              },
+              {
+                "value": "22",
+                "count": 14
+              },
+              {
+                "value": "58",
+                "count": 11
+              },
+              {
+                "value": "50",
+                "count": 10
+              },
+              {
+                "value": "150",
+                "count": 10
+              }
+            ],
+            "fk_reference": "Artist.ArtistId"
+          }
+        },
+        "relationships": [
+          {
+            "id": "Track.AlbumId->Album.AlbumId",
+            "source": "Track",
+            "target": "Album",
+            "source_table": "Track",
+            "target_table": "Album",
+            "source_col": "AlbumId",
+            "target_col": "AlbumId",
+            "source_display": "Track",
+            "target_display": "Album",
+            "label": "AlbumId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Album.ArtistId->Artist.ArtistId",
+            "source": "Album",
+            "target": "Artist",
+            "source_table": "Album",
+            "target_table": "Artist",
+            "source_col": "ArtistId",
+            "target_col": "ArtistId",
+            "source_display": "Album",
+            "target_display": "Artist",
+            "label": "ArtistId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Customer.SupportRepId->Album.AlbumId",
+            "source": "Customer",
+            "target": "Album",
+            "source_table": "Customer",
+            "target_table": "Album",
+            "source_col": "SupportRepId",
+            "target_col": "AlbumId",
+            "source_display": "Customer",
+            "target_display": "Album",
+            "label": "SupportRepId",
+            "type": "inferred",
+            "confidence": 0.97,
+            "cardinality": "one_to_many",
+            "inference_method": "intelligent_reference_subset"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Album contains 347 records across 3 columns (keyed by AlbumId with foreign links via ArtistId).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Album",
+          "album",
+          "Albums"
+        ],
+        "columns": {
+          "AlbumId": {
+            "description": "AlbumId stores INTEGER data representing the AlbumId (e.g. 1, 4, 2).",
+            "semantic_aliases": [
+              "AlbumId",
+              "albumid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Title": {
+            "description": "Title stores TEXT data representing the Title (e.g. For Those About To Rock We Salute You, Balls to the Wall, Restless and Wild).",
+            "semantic_aliases": [
+              "Title",
+              "title"
+            ],
+            "business_role": "dimension"
+          },
+          "ArtistId": {
+            "description": "ArtistId stores INTEGER data representing the ArtistId (e.g. 1, 1, 2).",
+            "semantic_aliases": [
+              "ArtistId",
+              "artistid"
+            ],
+            "business_role": "foreign_key"
+          }
+        },
+        "common_questions": [
+          "How many records are in Album?",
+          "What is the distribution of AlbumId in Album?",
+          "Find details for a specific AlbumId in Album"
+        ],
+        "generated_at": "2026-12-07T15:20:12.440422+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Artist": {
+      "observed": {
+        "table_name": "Artist",
+        "row_count": 275,
+        "column_count": 2,
+        "columns": {
+          "ArtistId": {
+            "name": "ArtistId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 275,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Name": {
+            "name": "Name",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 275,
+            "sample_values": [
+              "AC/DC",
+              "Accept",
+              "Aerosmith",
+              "Alanis Morissette",
+              "Alice In Chains"
+            ],
+            "top_values": [
+              {
+                "value": "Zeca Pagodinho",
+                "count": 1
+              },
+              {
+                "value": "Youssou N'Dour",
+                "count": 1
+              },
+              {
+                "value": "Yo-Yo Ma",
+                "count": 1
+              },
+              {
+                "value": "Yehudi Menuhin",
+                "count": 1
+              },
+              {
+                "value": "Xis",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Album.ArtistId->Artist.ArtistId",
+            "source": "Album",
+            "target": "Artist",
+            "source_table": "Album",
+            "target_table": "Artist",
+            "source_col": "ArtistId",
+            "target_col": "ArtistId",
+            "source_display": "Album",
+            "target_display": "Artist",
+            "label": "ArtistId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Artist contains 275 records across 2 columns (keyed by ArtistId ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Artist",
+          "artist",
+          "Artists"
+        ],
+        "columns": {
+          "ArtistId": {
+            "description": "ArtistId stores INTEGER data representing the ArtistId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "ArtistId",
+              "artistid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Name": {
+            "description": "Name stores TEXT data representing the Name (e.g. AC/DC, Accept, Aerosmith).",
+            "semantic_aliases": [
+              "Name",
+              "name"
+            ],
+            "business_role": "dimension"
+          }
+        },
+        "common_questions": [
+          "How many records are in Artist?",
+          "What is the distribution of ArtistId in Artist?",
+          "Find details for a specific ArtistId in Artist"
+        ],
+        "generated_at": "2026-12-07T15:20:12.443416+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Customer": {
+      "observed": {
+        "table_name": "Customer",
+        "row_count": 59,
+        "column_count": 13,
+        "columns": {
+          "CustomerId": {
+            "name": "CustomerId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 59,
+            "sample_values": [
+              "1",
+              "3",
+              "12",
+              "15",
+              "18"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "FirstName": {
+            "name": "FirstName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 96.6,
+            "unique_count": 57,
+            "sample_values": [
+              "Luís",
+              "Leonie",
+              "François",
+              "Bjørn",
+              "František"
+            ],
+            "top_values": [
+              {
+                "value": "Mark",
+                "count": 2
+              },
+              {
+                "value": "Frank",
+                "count": 2
+              },
+              {
+                "value": "Wyatt",
+                "count": 1
+              },
+              {
+                "value": "Victor",
+                "count": 1
+              },
+              {
+                "value": "Tim",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "LastName": {
+            "name": "LastName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 59,
+            "sample_values": [
+              "Gonçalves",
+              "Köhler",
+              "Tremblay",
+              "Hansen",
+              "Wichterlová"
+            ],
+            "top_values": [
+              {
+                "value": "Zimmermann",
+                "count": 1
+              },
+              {
+                "value": "Wójcik",
+                "count": 1
+              },
+              {
+                "value": "Wichterlová",
+                "count": 1
+              },
+              {
+                "value": "Van der Berg",
+                "count": 1
+              },
+              {
+                "value": "Tremblay",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Company": {
+            "name": "Company",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 83.1,
+            "uniqueness": 16.9,
+            "unique_count": 10,
+            "sample_values": [
+              "Embraer - Empresa Brasileira de Aeronáutica S.A.",
+              "JetBrains s.r.o.",
+              "Woodstock Discos",
+              "Banco do Brasil S.A.",
+              "Riotur"
+            ],
+            "top_values": [
+              {
+                "value": "Woodstock Discos",
+                "count": 1
+              },
+              {
+                "value": "Telus",
+                "count": 1
+              },
+              {
+                "value": "Rogers Canada",
+                "count": 1
+              },
+              {
+                "value": "Riotur",
+                "count": 1
+              },
+              {
+                "value": "Microsoft Corporation",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Address": {
+            "name": "Address",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 59,
+            "sample_values": [
+              "Av. Brigadeiro Faria Lima, 2170",
+              "Theodor-Heuss-Straße 34",
+              "1498 rue Bélanger",
+              "Ullevålsveien 14",
+              "Klanova 9/506"
+            ],
+            "top_values": [
+              {
+                "value": "Via Degli Scipioni, 43",
+                "count": 1
+              },
+              {
+                "value": "Ullevålsveien 14",
+                "count": 1
+              },
+              {
+                "value": "Theodor-Heuss-Straße 34",
+                "count": 1
+              },
+              {
+                "value": "Tauentzienstraße 8",
+                "count": 1
+              },
+              {
+                "value": "Sønder Boulevard 51",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "City": {
+            "name": "City",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 89.8,
+            "unique_count": 53,
+            "sample_values": [
+              "São José dos Campos",
+              "Stuttgart",
+              "Montréal",
+              "Oslo",
+              "Prague"
+            ],
+            "top_values": [
+              {
+                "value": "São Paulo",
+                "count": 2
+              },
+              {
+                "value": "Prague",
+                "count": 2
+              },
+              {
+                "value": "Paris",
+                "count": 2
+              },
+              {
+                "value": "Mountain View",
+                "count": 2
+              },
+              {
+                "value": "London",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "State": {
+            "name": "State",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 49.2,
+            "uniqueness": 42.4,
+            "unique_count": 25,
+            "sample_values": [
+              "SP",
+              "QC",
+              "SP",
+              "SP",
+              "RJ"
+            ],
+            "top_values": [
+              {
+                "value": "SP",
+                "count": 3
+              },
+              {
+                "value": "CA",
+                "count": 3
+              },
+              {
+                "value": "ON",
+                "count": 2
+              },
+              {
+                "value": "WI",
+                "count": 1
+              },
+              {
+                "value": "WA",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Country": {
+            "name": "Country",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 40.7,
+            "unique_count": 24,
+            "sample_values": [
+              "Brazil",
+              "Germany",
+              "Canada",
+              "Norway",
+              "Czech Republic"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 13
+              },
+              {
+                "value": "Canada",
+                "count": 8
+              },
+              {
+                "value": "France",
+                "count": 5
+              },
+              {
+                "value": "Brazil",
+                "count": 5
+              },
+              {
+                "value": "Germany",
+                "count": 4
+              }
+            ],
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "name": "PostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 6.8,
+            "uniqueness": 93.2,
+            "unique_count": 55,
+            "sample_values": [
+              "12227-000",
+              "70174",
+              "H2G 1A7",
+              "0171",
+              "14700"
+            ],
+            "top_values": [
+              {
+                "value": "X1A 1N6",
+                "count": 1
+              },
+              {
+                "value": "V6C 1G8",
+                "count": 1
+              },
+              {
+                "value": "T6G 2C7",
+                "count": 1
+              },
+              {
+                "value": "SW1V 3EN",
+                "count": 1
+              },
+              {
+                "value": "R3L 2B9",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Phone": {
+            "name": "Phone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 1.7,
+            "uniqueness": 98.3,
+            "unique_count": 58,
+            "sample_values": [
+              "+55 (12) 3923-5555",
+              "+49 0711 2842222",
+              "+1 (514) 721-4711",
+              "+47 22 44 22 22",
+              "+420 2 4172 5555"
+            ],
+            "top_values": [
+              {
+                "value": "+91 080 22289999",
+                "count": 1
+              },
+              {
+                "value": "+91 0124 39883988",
+                "count": 1
+              },
+              {
+                "value": "+61 (02) 9332 3633",
+                "count": 1
+              },
+              {
+                "value": "+56 (0)2 635 4444",
+                "count": 1
+              },
+              {
+                "value": "+55 (61) 3363-5547",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Fax": {
+            "name": "Fax",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 79.7,
+            "uniqueness": 20.3,
+            "unique_count": 12,
+            "sample_values": [
+              "+55 (12) 3923-5566",
+              "+420 2 4172 5555",
+              "+55 (11) 3033-4564",
+              "+55 (11) 3055-8131",
+              "+55 (21) 2271-7070"
+            ],
+            "top_values": [
+              {
+                "value": "+55 (61) 3363-7855",
+                "count": 1
+              },
+              {
+                "value": "+55 (21) 2271-7070",
+                "count": 1
+              },
+              {
+                "value": "+55 (12) 3923-5566",
+                "count": 1
+              },
+              {
+                "value": "+55 (11) 3055-8131",
+                "count": 1
+              },
+              {
+                "value": "+55 (11) 3033-4564",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Email": {
+            "name": "Email",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 59,
+            "sample_values": [
+              "luisg@embraer.com.br",
+              "leonekohler@surfeu.de",
+              "ftremblay@gmail.com",
+              "bjorn.hansen@yahoo.no",
+              "frantisekw@jetbrains.com"
+            ],
+            "top_values": [
+              {
+                "value": "wyatt.girard@yahoo.fr",
+                "count": 1
+              },
+              {
+                "value": "vstevens@yahoo.com",
+                "count": 1
+              },
+              {
+                "value": "tgoyer@apple.com",
+                "count": 1
+              },
+              {
+                "value": "terhi.hamalainen@apple.fi",
+                "count": 1
+              },
+              {
+                "value": "steve.murray@yahoo.uk",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "SupportRepId": {
+            "name": "SupportRepId",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 5.1,
+            "unique_count": 3,
+            "sample_values": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "top_values": [
+              {
+                "value": "3",
+                "count": 21
+              },
+              {
+                "value": "4",
+                "count": 20
+              },
+              {
+                "value": "5",
+                "count": 18
+              }
+            ],
+            "fk_reference": "Album.AlbumId"
+          }
+        },
+        "relationships": [
+          {
+            "id": "Invoice.CustomerId->Customer.CustomerId",
+            "source": "Invoice",
+            "target": "Customer",
+            "source_table": "Invoice",
+            "target_table": "Customer",
+            "source_col": "CustomerId",
+            "target_col": "CustomerId",
+            "source_display": "Invoice",
+            "target_display": "Customer",
+            "label": "CustomerId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Customer.SupportRepId->Employee.EmployeeId",
+            "source": "Customer",
+            "target": "Employee",
+            "source_table": "Customer",
+            "target_table": "Employee",
+            "source_col": "SupportRepId",
+            "target_col": "EmployeeId",
+            "source_display": "Customer",
+            "target_display": "Employee",
+            "label": "SupportRepId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Customer.SupportRepId->Album.AlbumId",
+            "source": "Customer",
+            "target": "Album",
+            "source_table": "Customer",
+            "target_table": "Album",
+            "source_col": "SupportRepId",
+            "target_col": "AlbumId",
+            "source_display": "Customer",
+            "target_display": "Album",
+            "label": "SupportRepId",
+            "type": "inferred",
+            "confidence": 0.97,
+            "cardinality": "one_to_many",
+            "inference_method": "intelligent_reference_subset"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Customer contains 59 records across 13 columns (keyed by CustomerId with foreign links via SupportRepId).",
+        "business_domain": "user_management",
+        "semantic_aliases": [
+          "Customer",
+          "customer",
+          "Customers"
+        ],
+        "columns": {
+          "CustomerId": {
+            "description": "CustomerId stores INTEGER data representing the CustomerId (e.g. 1, 3, 12).",
+            "semantic_aliases": [
+              "CustomerId",
+              "customerid"
+            ],
+            "business_role": "primary_key"
+          },
+          "FirstName": {
+            "description": "FirstName stores TEXT data representing the FirstName (e.g. Luís, Leonie, François).",
+            "semantic_aliases": [
+              "FirstName",
+              "firstname"
+            ],
+            "business_role": "dimension"
+          },
+          "LastName": {
+            "description": "LastName stores TEXT data representing the LastName (e.g. Gonçalves, Köhler, Tremblay).",
+            "semantic_aliases": [
+              "LastName",
+              "lastname"
+            ],
+            "business_role": "dimension"
+          },
+          "Company": {
+            "description": "Company stores TEXT data representing the Company (e.g. Embraer - Empresa Brasileira de Aeronáutica S.A., JetBrains s.r.o., Woodstock Discos).",
+            "semantic_aliases": [
+              "Company",
+              "company"
+            ],
+            "business_role": "attribute"
+          },
+          "Address": {
+            "description": "Address stores TEXT data representing the Address (e.g. Av. Brigadeiro Faria Lima, 2170, Theodor-Heuss-Straße 34, 1498 rue Bélanger).",
+            "semantic_aliases": [
+              "Address",
+              "address"
+            ],
+            "business_role": "attribute"
+          },
+          "City": {
+            "description": "City stores TEXT data representing the City (e.g. São José dos Campos, Stuttgart, Montréal).",
+            "semantic_aliases": [
+              "City",
+              "city"
+            ],
+            "business_role": "dimension"
+          },
+          "State": {
+            "description": "State stores TEXT data representing the State (e.g. SP, QC, SP).",
+            "semantic_aliases": [
+              "State",
+              "state"
+            ],
+            "business_role": "status"
+          },
+          "Country": {
+            "description": "Country stores TEXT data representing the Country (e.g. Brazil, Germany, Canada).",
+            "semantic_aliases": [
+              "Country",
+              "country"
+            ],
+            "business_role": "measure"
+          },
+          "PostalCode": {
+            "description": "PostalCode stores TEXT data representing the PostalCode (e.g. 12227-000, 70174, H2G 1A7).",
+            "semantic_aliases": [
+              "PostalCode",
+              "postalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Phone": {
+            "description": "Phone stores TEXT data representing the Phone (e.g. +55 (12) 3923-5555, +49 0711 2842222, +1 (514) 721-4711).",
+            "semantic_aliases": [
+              "Phone",
+              "phone"
+            ],
+            "business_role": "attribute"
+          },
+          "Fax": {
+            "description": "Fax stores TEXT data representing the Fax (e.g. +55 (12) 3923-5566, +420 2 4172 5555, +55 (11) 3033-4564).",
+            "semantic_aliases": [
+              "Fax",
+              "fax"
+            ],
+            "business_role": "attribute"
+          },
+          "Email": {
+            "description": "Email stores TEXT data representing the Email (e.g. luisg@embraer.com.br, leonekohler@surfeu.de, ftremblay@gmail.com).",
+            "semantic_aliases": [
+              "Email",
+              "email"
+            ],
+            "business_role": "attribute"
+          },
+          "SupportRepId": {
+            "description": "SupportRepId stores INTEGER data representing the SupportRepId (e.g. 3, 3, 3).",
+            "semantic_aliases": [
+              "SupportRepId",
+              "supportrepid"
+            ],
+            "business_role": "foreign_key"
+          }
+        },
+        "common_questions": [
+          "How many records are in Customer?",
+          "What is the distribution of CustomerId in Customer?",
+          "Find details for a specific CustomerId in Customer"
+        ],
+        "generated_at": "2026-12-07T15:20:12.452413+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Employee": {
+      "observed": {
+        "table_name": "Employee",
+        "row_count": 8,
+        "column_count": 15,
+        "columns": {
+          "EmployeeId": {
+            "name": "EmployeeId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "LastName": {
+            "name": "LastName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "Adams",
+              "Edwards",
+              "Peacock",
+              "Park",
+              "Johnson"
+            ],
+            "top_values": [
+              {
+                "value": "Peacock",
+                "count": 1
+              },
+              {
+                "value": "Park",
+                "count": 1
+              },
+              {
+                "value": "Mitchell",
+                "count": 1
+              },
+              {
+                "value": "King",
+                "count": 1
+              },
+              {
+                "value": "Johnson",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "FirstName": {
+            "name": "FirstName",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "Andrew",
+              "Nancy",
+              "Jane",
+              "Margaret",
+              "Steve"
+            ],
+            "top_values": [
+              {
+                "value": "Steve",
+                "count": 1
+              },
+              {
+                "value": "Robert",
+                "count": 1
+              },
+              {
+                "value": "Nancy",
+                "count": 1
+              },
+              {
+                "value": "Michael",
+                "count": 1
+              },
+              {
+                "value": "Margaret",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Title": {
+            "name": "Title",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 62.5,
+            "unique_count": 5,
+            "sample_values": [
+              "General Manager",
+              "Sales Manager",
+              "Sales Support Agent",
+              "Sales Support Agent",
+              "Sales Support Agent"
+            ],
+            "top_values": [
+              {
+                "value": "Sales Support Agent",
+                "count": 3
+              },
+              {
+                "value": "IT Staff",
+                "count": 2
+              },
+              {
+                "value": "Sales Manager",
+                "count": 1
+              },
+              {
+                "value": "IT Manager",
+                "count": 1
+              },
+              {
+                "value": "General Manager",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "ReportsTo": {
+            "name": "ReportsTo",
+            "type": "FLOAT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 12.5,
+            "uniqueness": 37.5,
+            "unique_count": 3,
+            "sample_values": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "2",
+                "count": 3
+              },
+              {
+                "value": "1",
+                "count": 2
+              },
+              {
+                "value": "6",
+                "count": 2
+              }
+            ],
+            "fk_reference": "Employee.EmployeeId"
+          },
+          "BirthDate": {
+            "name": "BirthDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "1962-02-18 00:00:00",
+              "1958-12-08 00:00:00",
+              "1973-08-29 00:00:00",
+              "1947-09-19 00:00:00",
+              "1965-03-03 00:00:00"
+            ],
+            "top_values": [
+              {
+                "value": "1973-08-29 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "1973-07-01 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "1970-05-29 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "1968-01-09 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "1965-03-03 00:00:00",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "HireDate": {
+            "name": "HireDate",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 87.5,
+            "unique_count": 7,
+            "sample_values": [
+              "2002-08-14 00:00:00",
+              "2002-05-01 00:00:00",
+              "2002-04-01 00:00:00",
+              "2003-05-03 00:00:00",
+              "2003-10-17 00:00:00"
+            ],
+            "top_values": [
+              {
+                "value": "2003-10-17 00:00:00",
+                "count": 2
+              },
+              {
+                "value": "2004-03-04 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "2004-01-02 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "2003-05-03 00:00:00",
+                "count": 1
+              },
+              {
+                "value": "2002-08-14 00:00:00",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Address": {
+            "name": "Address",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "11120 Jasper Ave NW",
+              "825 8 Ave SW",
+              "1111 6 Ave SW",
+              "683 10 Street SW",
+              "7727B 41 Ave"
+            ],
+            "top_values": [
+              {
+                "value": "923 7 ST NW",
+                "count": 1
+              },
+              {
+                "value": "825 8 Ave SW",
+                "count": 1
+              },
+              {
+                "value": "7727B 41 Ave",
+                "count": 1
+              },
+              {
+                "value": "683 10 Street SW",
+                "count": 1
+              },
+              {
+                "value": "590 Columbia Boulevard West",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "City": {
+            "name": "City",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 37.5,
+            "unique_count": 3,
+            "sample_values": [
+              "Edmonton",
+              "Calgary",
+              "Calgary",
+              "Calgary",
+              "Calgary"
+            ],
+            "top_values": [
+              {
+                "value": "Calgary",
+                "count": 5
+              },
+              {
+                "value": "Lethbridge",
+                "count": 2
+              },
+              {
+                "value": "Edmonton",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "State": {
+            "name": "State",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 12.5,
+            "unique_count": 1,
+            "sample_values": [
+              "AB",
+              "AB",
+              "AB",
+              "AB",
+              "AB"
+            ],
+            "top_values": [
+              {
+                "value": "AB",
+                "count": 8
+              }
+            ],
+            "fk_reference": null
+          },
+          "Country": {
+            "name": "Country",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 12.5,
+            "unique_count": 1,
+            "sample_values": [
+              "Canada",
+              "Canada",
+              "Canada",
+              "Canada",
+              "Canada"
+            ],
+            "top_values": [
+              {
+                "value": "Canada",
+                "count": 8
+              }
+            ],
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "name": "PostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "T5K 2N1",
+              "T2P 2T3",
+              "T2P 5M5",
+              "T2P 5G3",
+              "T3B 1Y7"
+            ],
+            "top_values": [
+              {
+                "value": "T5K 2N1",
+                "count": 1
+              },
+              {
+                "value": "T3B 1Y7",
+                "count": 1
+              },
+              {
+                "value": "T3B 0C5",
+                "count": 1
+              },
+              {
+                "value": "T2P 5M5",
+                "count": 1
+              },
+              {
+                "value": "T2P 5G3",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Phone": {
+            "name": "Phone",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 87.5,
+            "unique_count": 7,
+            "sample_values": [
+              "+1 (780) 428-9482",
+              "+1 (403) 262-3443",
+              "+1 (403) 262-3443",
+              "+1 (403) 263-4423",
+              "1 (780) 836-9987"
+            ],
+            "top_values": [
+              {
+                "value": "+1 (403) 262-3443",
+                "count": 2
+              },
+              {
+                "value": "1 (780) 836-9987",
+                "count": 1
+              },
+              {
+                "value": "+1 (780) 428-9482",
+                "count": 1
+              },
+              {
+                "value": "+1 (403) 467-3351",
+                "count": 1
+              },
+              {
+                "value": "+1 (403) 456-9986",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Fax": {
+            "name": "Fax",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "+1 (780) 428-3457",
+              "+1 (403) 262-3322",
+              "+1 (403) 262-6712",
+              "+1 (403) 263-4289",
+              "1 (780) 836-9543"
+            ],
+            "top_values": [
+              {
+                "value": "1 (780) 836-9543",
+                "count": 1
+              },
+              {
+                "value": "+1 (780) 428-3457",
+                "count": 1
+              },
+              {
+                "value": "+1 (403) 467-8772",
+                "count": 1
+              },
+              {
+                "value": "+1 (403) 456-8485",
+                "count": 1
+              },
+              {
+                "value": "+1 (403) 263-4289",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Email": {
+            "name": "Email",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 8,
+            "sample_values": [
+              "andrew@chinookcorp.com",
+              "nancy@chinookcorp.com",
+              "jane@chinookcorp.com",
+              "margaret@chinookcorp.com",
+              "steve@chinookcorp.com"
+            ],
+            "top_values": [
+              {
+                "value": "steve@chinookcorp.com",
+                "count": 1
+              },
+              {
+                "value": "robert@chinookcorp.com",
+                "count": 1
+              },
+              {
+                "value": "nancy@chinookcorp.com",
+                "count": 1
+              },
+              {
+                "value": "michael@chinookcorp.com",
+                "count": 1
+              },
+              {
+                "value": "margaret@chinookcorp.com",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Employee.ReportsTo->Employee.EmployeeId",
+            "source": "Employee",
+            "target": "Employee",
+            "source_table": "Employee",
+            "target_table": "Employee",
+            "source_col": "ReportsTo",
+            "target_col": "EmployeeId",
+            "source_display": "Employee",
+            "target_display": "Employee",
+            "label": "ReportsTo",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Customer.SupportRepId->Employee.EmployeeId",
+            "source": "Customer",
+            "target": "Employee",
+            "source_table": "Customer",
+            "target_table": "Employee",
+            "source_col": "SupportRepId",
+            "target_col": "EmployeeId",
+            "source_display": "Customer",
+            "target_display": "Employee",
+            "label": "SupportRepId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Employee contains 8 records across 15 columns (keyed by EmployeeId ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Employee",
+          "employee",
+          "Employees"
+        ],
+        "columns": {
+          "EmployeeId": {
+            "description": "EmployeeId stores INTEGER data representing the EmployeeId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "EmployeeId",
+              "employeeid"
+            ],
+            "business_role": "primary_key"
+          },
+          "LastName": {
+            "description": "LastName stores TEXT data representing the LastName (e.g. Adams, Edwards, Peacock).",
+            "semantic_aliases": [
+              "LastName",
+              "lastname"
+            ],
+            "business_role": "dimension"
+          },
+          "FirstName": {
+            "description": "FirstName stores TEXT data representing the FirstName (e.g. Andrew, Nancy, Jane).",
+            "semantic_aliases": [
+              "FirstName",
+              "firstname"
+            ],
+            "business_role": "dimension"
+          },
+          "Title": {
+            "description": "Title stores TEXT data representing the Title (e.g. General Manager, Sales Manager, Sales Support Agent).",
+            "semantic_aliases": [
+              "Title",
+              "title"
+            ],
+            "business_role": "dimension"
+          },
+          "ReportsTo": {
+            "description": "ReportsTo stores FLOAT data representing the ReportsTo (e.g. 1, 1, 2).",
+            "semantic_aliases": [
+              "ReportsTo",
+              "reportsto"
+            ],
+            "business_role": "measure"
+          },
+          "BirthDate": {
+            "description": "BirthDate stores TEXT data representing the BirthDate (e.g. 1962-02-18 00:00:00, 1958-12-08 00:00:00, 1973-08-29 00:00:00).",
+            "semantic_aliases": [
+              "BirthDate",
+              "birthdate"
+            ],
+            "business_role": "timestamp"
+          },
+          "HireDate": {
+            "description": "HireDate stores TEXT data representing the HireDate (e.g. 2002-08-14 00:00:00, 2002-05-01 00:00:00, 2002-04-01 00:00:00).",
+            "semantic_aliases": [
+              "HireDate",
+              "hiredate"
+            ],
+            "business_role": "timestamp"
+          },
+          "Address": {
+            "description": "Address stores TEXT data representing the Address (e.g. 11120 Jasper Ave NW, 825 8 Ave SW, 1111 6 Ave SW).",
+            "semantic_aliases": [
+              "Address",
+              "address"
+            ],
+            "business_role": "attribute"
+          },
+          "City": {
+            "description": "City stores TEXT data representing the City (e.g. Edmonton, Calgary, Calgary).",
+            "semantic_aliases": [
+              "City",
+              "city"
+            ],
+            "business_role": "dimension"
+          },
+          "State": {
+            "description": "State stores TEXT data representing the State (e.g. AB, AB, AB).",
+            "semantic_aliases": [
+              "State",
+              "state"
+            ],
+            "business_role": "status"
+          },
+          "Country": {
+            "description": "Country stores TEXT data representing the Country (e.g. Canada, Canada, Canada).",
+            "semantic_aliases": [
+              "Country",
+              "country"
+            ],
+            "business_role": "measure"
+          },
+          "PostalCode": {
+            "description": "PostalCode stores TEXT data representing the PostalCode (e.g. T5K 2N1, T2P 2T3, T2P 5M5).",
+            "semantic_aliases": [
+              "PostalCode",
+              "postalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Phone": {
+            "description": "Phone stores TEXT data representing the Phone (e.g. +1 (780) 428-9482, +1 (403) 262-3443, +1 (403) 262-3443).",
+            "semantic_aliases": [
+              "Phone",
+              "phone"
+            ],
+            "business_role": "attribute"
+          },
+          "Fax": {
+            "description": "Fax stores TEXT data representing the Fax (e.g. +1 (780) 428-3457, +1 (403) 262-3322, +1 (403) 262-6712).",
+            "semantic_aliases": [
+              "Fax",
+              "fax"
+            ],
+            "business_role": "attribute"
+          },
+          "Email": {
+            "description": "Email stores TEXT data representing the Email (e.g. andrew@chinookcorp.com, nancy@chinookcorp.com, jane@chinookcorp.com).",
+            "semantic_aliases": [
+              "Email",
+              "email"
+            ],
+            "business_role": "attribute"
+          }
+        },
+        "common_questions": [
+          "How many records are in Employee?",
+          "What is the distribution of EmployeeId in Employee?",
+          "Find details for a specific EmployeeId in Employee"
+        ],
+        "generated_at": "2026-12-07T15:20:12.461413+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Genre": {
+      "observed": {
+        "table_name": "Genre",
+        "row_count": 25,
+        "column_count": 2,
+        "columns": {
+          "GenreId": {
+            "name": "GenreId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 25,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Name": {
+            "name": "Name",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 25,
+            "sample_values": [
+              "Rock",
+              "Jazz",
+              "Metal",
+              "Alternative & Punk",
+              "Rock And Roll"
+            ],
+            "top_values": [
+              {
+                "value": "World",
+                "count": 1
+              },
+              {
+                "value": "TV Shows",
+                "count": 1
+              },
+              {
+                "value": "Soundtrack",
+                "count": 1
+              },
+              {
+                "value": "Science Fiction",
+                "count": 1
+              },
+              {
+                "value": "Sci Fi & Fantasy",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Track.GenreId->Genre.GenreId",
+            "source": "Track",
+            "target": "Genre",
+            "source_table": "Track",
+            "target_table": "Genre",
+            "source_col": "GenreId",
+            "target_col": "GenreId",
+            "source_display": "Track",
+            "target_display": "Genre",
+            "label": "GenreId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Genre contains 25 records across 2 columns (keyed by GenreId ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Genre",
+          "genre",
+          "Genres"
+        ],
+        "columns": {
+          "GenreId": {
+            "description": "GenreId stores INTEGER data representing the GenreId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "GenreId",
+              "genreid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Name": {
+            "description": "Name stores TEXT data representing the Name (e.g. Rock, Jazz, Metal).",
+            "semantic_aliases": [
+              "Name",
+              "name"
+            ],
+            "business_role": "dimension"
+          }
+        },
+        "common_questions": [
+          "How many records are in Genre?",
+          "What is the distribution of GenreId in Genre?",
+          "Find details for a specific GenreId in Genre"
+        ],
+        "generated_at": "2026-12-07T15:20:12.463413+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Invoice": {
+      "observed": {
+        "table_name": "Invoice",
+        "row_count": 412,
+        "column_count": 9,
+        "columns": {
+          "InvoiceId": {
+            "name": "InvoiceId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 412,
+            "sample_values": [
+              "98",
+              "121",
+              "143",
+              "195",
+              "316"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "CustomerId": {
+            "name": "CustomerId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 14.3,
+            "unique_count": 59,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 7
+              },
+              {
+                "value": "2",
+                "count": 7
+              },
+              {
+                "value": "3",
+                "count": 7
+              },
+              {
+                "value": "4",
+                "count": 7
+              },
+              {
+                "value": "5",
+                "count": 7
+              }
+            ],
+            "fk_reference": "Customer.CustomerId"
+          },
+          "InvoiceDate": {
+            "name": "InvoiceDate",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 85.9,
+            "unique_count": 354,
+            "sample_values": [
+              "2021-01-01 00:00:00",
+              "2021-01-02 00:00:00",
+              "2021-01-03 00:00:00",
+              "2021-01-06 00:00:00",
+              "2021-01-11 00:00:00"
+            ],
+            "top_values": [
+              {
+                "value": "2025-12-04 00:00:00",
+                "count": 2
+              },
+              {
+                "value": "2025-11-03 00:00:00",
+                "count": 2
+              },
+              {
+                "value": "2025-10-03 00:00:00",
+                "count": 2
+              },
+              {
+                "value": "2025-09-02 00:00:00",
+                "count": 2
+              },
+              {
+                "value": "2025-08-02 00:00:00",
+                "count": 2
+              }
+            ],
+            "fk_reference": null
+          },
+          "BillingAddress": {
+            "name": "BillingAddress",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 14.3,
+            "unique_count": 59,
+            "sample_values": [
+              "Theodor-Heuss-Straße 34",
+              "Ullevålsveien 14",
+              "Grétrystraat 63",
+              "8210 111 ST NW",
+              "69 Salem Street"
+            ],
+            "top_values": [
+              {
+                "value": "Via Degli Scipioni, 43",
+                "count": 7
+              },
+              {
+                "value": "Ullevålsveien 14",
+                "count": 7
+              },
+              {
+                "value": "Theodor-Heuss-Straße 34",
+                "count": 7
+              },
+              {
+                "value": "Tauentzienstraße 8",
+                "count": 7
+              },
+              {
+                "value": "Sønder Boulevard 51",
+                "count": 7
+              }
+            ],
+            "fk_reference": null
+          },
+          "BillingCity": {
+            "name": "BillingCity",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 12.9,
+            "unique_count": 53,
+            "sample_values": [
+              "Stuttgart",
+              "Oslo",
+              "Brussels",
+              "Edmonton",
+              "Boston"
+            ],
+            "top_values": [
+              {
+                "value": "São Paulo",
+                "count": 14
+              },
+              {
+                "value": "Prague",
+                "count": 14
+              },
+              {
+                "value": "Paris",
+                "count": 14
+              },
+              {
+                "value": "Mountain View",
+                "count": 14
+              },
+              {
+                "value": "London",
+                "count": 14
+              }
+            ],
+            "fk_reference": null
+          },
+          "BillingState": {
+            "name": "BillingState",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 49.0,
+            "uniqueness": 6.1,
+            "unique_count": 25,
+            "sample_values": [
+              "AB",
+              "MA",
+              "Dublin",
+              "CA",
+              "WA"
+            ],
+            "top_values": [
+              {
+                "value": "SP",
+                "count": 21
+              },
+              {
+                "value": "CA",
+                "count": 21
+              },
+              {
+                "value": "ON",
+                "count": 14
+              },
+              {
+                "value": "WI",
+                "count": 7
+              },
+              {
+                "value": "WA",
+                "count": 7
+              }
+            ],
+            "fk_reference": null
+          },
+          "BillingCountry": {
+            "name": "BillingCountry",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 5.8,
+            "unique_count": 24,
+            "sample_values": [
+              "Germany",
+              "Norway",
+              "Belgium",
+              "Canada",
+              "USA"
+            ],
+            "top_values": [
+              {
+                "value": "USA",
+                "count": 91
+              },
+              {
+                "value": "Canada",
+                "count": 56
+              },
+              {
+                "value": "France",
+                "count": 35
+              },
+              {
+                "value": "Brazil",
+                "count": 35
+              },
+              {
+                "value": "Germany",
+                "count": 28
+              }
+            ],
+            "fk_reference": null
+          },
+          "BillingPostalCode": {
+            "name": "BillingPostalCode",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 6.8,
+            "uniqueness": 13.3,
+            "unique_count": 55,
+            "sample_values": [
+              "70174",
+              "0171",
+              "1000",
+              "T6G 2C7",
+              "2113"
+            ],
+            "top_values": [
+              {
+                "value": "X1A 1N6",
+                "count": 7
+              },
+              {
+                "value": "V6C 1G8",
+                "count": 7
+              },
+              {
+                "value": "T6G 2C7",
+                "count": 7
+              },
+              {
+                "value": "SW1V 3EN",
+                "count": 7
+              },
+              {
+                "value": "R3L 2B9",
+                "count": 7
+              }
+            ],
+            "fk_reference": null
+          },
+          "Total": {
+            "name": "Total",
+            "type": "FLOAT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 5.6,
+            "unique_count": 23,
+            "sample_values": [
+              "1.98",
+              "3.96",
+              "5.94",
+              "8.91",
+              "13.86"
+            ],
+            "top_values": [
+              {
+                "value": "1.98",
+                "count": 111
+              },
+              {
+                "value": "3.96",
+                "count": 57
+              },
+              {
+                "value": "5.94",
+                "count": 56
+              },
+              {
+                "value": "0.99",
+                "count": 55
+              },
+              {
+                "value": "8.91",
+                "count": 54
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "InvoiceLine.InvoiceId->Invoice.InvoiceId",
+            "source": "InvoiceLine",
+            "target": "Invoice",
+            "source_table": "InvoiceLine",
+            "target_table": "Invoice",
+            "source_col": "InvoiceId",
+            "target_col": "InvoiceId",
+            "source_display": "InvoiceLine",
+            "target_display": "Invoice",
+            "label": "InvoiceId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Invoice.CustomerId->Customer.CustomerId",
+            "source": "Invoice",
+            "target": "Customer",
+            "source_table": "Invoice",
+            "target_table": "Customer",
+            "source_col": "CustomerId",
+            "target_col": "CustomerId",
+            "source_display": "Invoice",
+            "target_display": "Customer",
+            "label": "CustomerId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Invoice contains 412 records across 9 columns (keyed by InvoiceId with foreign links via CustomerId).",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "Invoice",
+          "invoice",
+          "Invoices"
+        ],
+        "columns": {
+          "InvoiceId": {
+            "description": "InvoiceId stores INTEGER data representing the InvoiceId (e.g. 98, 121, 143).",
+            "semantic_aliases": [
+              "InvoiceId",
+              "invoiceid"
+            ],
+            "business_role": "primary_key"
+          },
+          "CustomerId": {
+            "description": "CustomerId stores INTEGER data representing the CustomerId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "CustomerId",
+              "customerid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "InvoiceDate": {
+            "description": "InvoiceDate stores TEXT data representing the InvoiceDate (e.g. 2021-01-01 00:00:00, 2021-01-02 00:00:00, 2021-01-03 00:00:00).",
+            "semantic_aliases": [
+              "InvoiceDate",
+              "invoicedate"
+            ],
+            "business_role": "timestamp"
+          },
+          "BillingAddress": {
+            "description": "BillingAddress stores TEXT data representing the BillingAddress (e.g. Theodor-Heuss-Straße 34, Ullevålsveien 14, Grétrystraat 63).",
+            "semantic_aliases": [
+              "BillingAddress",
+              "billingaddress"
+            ],
+            "business_role": "attribute"
+          },
+          "BillingCity": {
+            "description": "BillingCity stores TEXT data representing the BillingCity (e.g. Stuttgart, Oslo, Brussels).",
+            "semantic_aliases": [
+              "BillingCity",
+              "billingcity"
+            ],
+            "business_role": "dimension"
+          },
+          "BillingState": {
+            "description": "BillingState stores TEXT data representing the BillingState (e.g. AB, MA, Dublin).",
+            "semantic_aliases": [
+              "BillingState",
+              "billingstate"
+            ],
+            "business_role": "status"
+          },
+          "BillingCountry": {
+            "description": "BillingCountry stores TEXT data representing the BillingCountry (e.g. Germany, Norway, Belgium).",
+            "semantic_aliases": [
+              "BillingCountry",
+              "billingcountry"
+            ],
+            "business_role": "measure"
+          },
+          "BillingPostalCode": {
+            "description": "BillingPostalCode stores TEXT data representing the BillingPostalCode (e.g. 70174, 0171, 1000).",
+            "semantic_aliases": [
+              "BillingPostalCode",
+              "billingpostalcode"
+            ],
+            "business_role": "attribute"
+          },
+          "Total": {
+            "description": "Total stores FLOAT data representing the Total (e.g. 1.98, 3.96, 5.94).",
+            "semantic_aliases": [
+              "Total",
+              "total"
+            ],
+            "business_role": "measure"
+          }
+        },
+        "common_questions": [
+          "How many records are in Invoice?",
+          "What is the distribution of InvoiceId in Invoice?",
+          "Find details for a specific InvoiceId in Invoice"
+        ],
+        "generated_at": "2026-12-07T15:20:12.468409+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "InvoiceLine": {
+      "observed": {
+        "table_name": "InvoiceLine",
+        "row_count": 2240,
+        "column_count": 5,
+        "columns": {
+          "InvoiceLineId": {
+            "name": "InvoiceLineId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 2240,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "InvoiceId": {
+            "name": "InvoiceId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 18.4,
+            "unique_count": 412,
+            "sample_values": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "5",
+                "count": 14
+              },
+              {
+                "value": "12",
+                "count": 14
+              },
+              {
+                "value": "19",
+                "count": 14
+              },
+              {
+                "value": "26",
+                "count": 14
+              },
+              {
+                "value": "33",
+                "count": 14
+              }
+            ],
+            "fk_reference": "Invoice.InvoiceId"
+          },
+          "TrackId": {
+            "name": "TrackId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 88.6,
+            "unique_count": 1984,
+            "sample_values": [
+              "1",
+              "2",
+              "2",
+              "3",
+              "4"
+            ],
+            "top_values": [
+              {
+                "value": "2",
+                "count": 2
+              },
+              {
+                "value": "8",
+                "count": 2
+              },
+              {
+                "value": "9",
+                "count": 2
+              },
+              {
+                "value": "20",
+                "count": 2
+              },
+              {
+                "value": "32",
+                "count": 2
+              }
+            ],
+            "fk_reference": "Track.TrackId"
+          },
+          "UnitPrice": {
+            "name": "UnitPrice",
+            "type": "FLOAT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.1,
+            "unique_count": 2,
+            "sample_values": [
+              "0.99",
+              "0.99",
+              "0.99",
+              "0.99",
+              "0.99"
+            ],
+            "top_values": [
+              {
+                "value": "0.99",
+                "count": 2129
+              },
+              {
+                "value": "1.99",
+                "count": 111
+              }
+            ],
+            "fk_reference": null
+          },
+          "Quantity": {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.0,
+            "unique_count": 1,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 2240
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "InvoiceLine.TrackId->Track.TrackId",
+            "source": "InvoiceLine",
+            "target": "Track",
+            "source_table": "InvoiceLine",
+            "target_table": "Track",
+            "source_col": "TrackId",
+            "target_col": "TrackId",
+            "source_display": "InvoiceLine",
+            "target_display": "Track",
+            "label": "TrackId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "InvoiceLine.InvoiceId->Invoice.InvoiceId",
+            "source": "InvoiceLine",
+            "target": "Invoice",
+            "source_table": "InvoiceLine",
+            "target_table": "Invoice",
+            "source_col": "InvoiceId",
+            "target_col": "InvoiceId",
+            "source_display": "InvoiceLine",
+            "target_display": "Invoice",
+            "label": "InvoiceId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "InvoiceLine contains 2,240 records across 5 columns (keyed by InvoiceLineId with foreign links via InvoiceId).",
+        "business_domain": "e-commerce",
+        "semantic_aliases": [
+          "InvoiceLine",
+          "invoiceline",
+          "InvoiceLines"
+        ],
+        "columns": {
+          "InvoiceLineId": {
+            "description": "InvoiceLineId stores INTEGER data representing the InvoiceLineId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "InvoiceLineId",
+              "invoicelineid"
+            ],
+            "business_role": "primary_key"
+          },
+          "InvoiceId": {
+            "description": "InvoiceId stores INTEGER data representing the InvoiceId (e.g. 1, 1, 2).",
+            "semantic_aliases": [
+              "InvoiceId",
+              "invoiceid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "TrackId": {
+            "description": "TrackId stores INTEGER data representing the TrackId (e.g. 1, 2, 2).",
+            "semantic_aliases": [
+              "TrackId",
+              "trackid"
+            ],
+            "business_role": "identifier"
+          },
+          "UnitPrice": {
+            "description": "UnitPrice stores FLOAT data representing the UnitPrice (e.g. 0.99, 0.99, 0.99).",
+            "semantic_aliases": [
+              "UnitPrice",
+              "unitprice"
+            ],
+            "business_role": "measure"
+          },
+          "Quantity": {
+            "description": "Quantity stores INTEGER data representing the Quantity (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "Quantity",
+              "quantity"
+            ],
+            "business_role": "measure"
+          }
+        },
+        "common_questions": [
+          "How many records are in InvoiceLine?",
+          "What is the distribution of InvoiceLineId in InvoiceLine?",
+          "Find details for a specific InvoiceLineId in InvoiceLine"
+        ],
+        "generated_at": "2026-12-07T15:20:12.473421+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "MediaType": {
+      "observed": {
+        "table_name": "MediaType",
+        "row_count": 5,
+        "column_count": 2,
+        "columns": {
+          "MediaTypeId": {
+            "name": "MediaTypeId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 5,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Name": {
+            "name": "Name",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 5,
+            "sample_values": [
+              "MPEG audio file",
+              "Protected AAC audio file",
+              "Protected MPEG-4 video file",
+              "Purchased AAC audio file",
+              "AAC audio file"
+            ],
+            "top_values": [
+              {
+                "value": "Purchased AAC audio file",
+                "count": 1
+              },
+              {
+                "value": "Protected MPEG-4 video file",
+                "count": 1
+              },
+              {
+                "value": "Protected AAC audio file",
+                "count": 1
+              },
+              {
+                "value": "MPEG audio file",
+                "count": 1
+              },
+              {
+                "value": "AAC audio file",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Track.MediaTypeId->MediaType.MediaTypeId",
+            "source": "Track",
+            "target": "MediaType",
+            "source_table": "Track",
+            "target_table": "MediaType",
+            "source_col": "MediaTypeId",
+            "target_col": "MediaTypeId",
+            "source_display": "Track",
+            "target_display": "MediaType",
+            "label": "MediaTypeId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "MediaType contains 5 records across 2 columns (keyed by MediaTypeId ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "MediaType",
+          "mediatype",
+          "MediaTypes"
+        ],
+        "columns": {
+          "MediaTypeId": {
+            "description": "MediaTypeId stores INTEGER data representing the MediaTypeId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "MediaTypeId",
+              "mediatypeid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Name": {
+            "description": "Name stores TEXT data representing the Name (e.g. MPEG audio file, Protected AAC audio file, Protected MPEG-4 video file).",
+            "semantic_aliases": [
+              "Name",
+              "name"
+            ],
+            "business_role": "dimension"
+          }
+        },
+        "common_questions": [
+          "How many records are in MediaType?",
+          "What is the distribution of MediaTypeId in MediaType?",
+          "Find details for a specific MediaTypeId in MediaType"
+        ],
+        "generated_at": "2026-12-07T15:20:12.476411+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Playlist": {
+      "observed": {
+        "table_name": "Playlist",
+        "row_count": 18,
+        "column_count": 2,
+        "columns": {
+          "PlaylistId": {
+            "name": "PlaylistId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 18,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Name": {
+            "name": "Name",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 77.8,
+            "unique_count": 14,
+            "sample_values": [
+              "Music",
+              "Movies",
+              "TV Shows",
+              "Audiobooks",
+              "90’s Music"
+            ],
+            "top_values": [
+              {
+                "value": "TV Shows",
+                "count": 2
+              },
+              {
+                "value": "Music",
+                "count": 2
+              },
+              {
+                "value": "Movies",
+                "count": 2
+              },
+              {
+                "value": "Audiobooks",
+                "count": 2
+              },
+              {
+                "value": "On-The-Go 1",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "PlaylistTrack.PlaylistId->Playlist.PlaylistId",
+            "source": "PlaylistTrack",
+            "target": "Playlist",
+            "source_table": "PlaylistTrack",
+            "target_table": "Playlist",
+            "source_col": "PlaylistId",
+            "target_col": "PlaylistId",
+            "source_display": "PlaylistTrack",
+            "target_display": "Playlist",
+            "label": "PlaylistId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Playlist contains 18 records across 2 columns (keyed by PlaylistId ).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Playlist",
+          "playlist",
+          "Playlists"
+        ],
+        "columns": {
+          "PlaylistId": {
+            "description": "PlaylistId stores INTEGER data representing the PlaylistId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "PlaylistId",
+              "playlistid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Name": {
+            "description": "Name stores TEXT data representing the Name (e.g. Music, Movies, TV Shows).",
+            "semantic_aliases": [
+              "Name",
+              "name"
+            ],
+            "business_role": "dimension"
+          }
+        },
+        "common_questions": [
+          "How many records are in Playlist?",
+          "What is the distribution of PlaylistId in Playlist?",
+          "Find details for a specific PlaylistId in Playlist"
+        ],
+        "generated_at": "2026-12-07T15:20:12.478422+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "PlaylistTrack": {
+      "observed": {
+        "table_name": "PlaylistTrack",
+        "row_count": 8715,
+        "column_count": 2,
+        "columns": {
+          "PlaylistId": {
+            "name": "PlaylistId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 0.2,
+            "unique_count": 14,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 3290
+              },
+              {
+                "value": "8",
+                "count": 3290
+              },
+              {
+                "value": "5",
+                "count": 1477
+              },
+              {
+                "value": "3",
+                "count": 213
+              },
+              {
+                "value": "10",
+                "count": 213
+              }
+            ],
+            "fk_reference": "Playlist.PlaylistId"
+          },
+          "TrackId": {
+            "name": "TrackId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 40.2,
+            "unique_count": 3503,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "2",
+              "2"
+            ],
+            "top_values": [
+              {
+                "value": "3403",
+                "count": 5
+              },
+              {
+                "value": "3404",
+                "count": 5
+              },
+              {
+                "value": "3408",
+                "count": 5
+              },
+              {
+                "value": "3409",
+                "count": 5
+              },
+              {
+                "value": "3410",
+                "count": 5
+              }
+            ],
+            "fk_reference": "Track.TrackId"
+          }
+        },
+        "relationships": [
+          {
+            "id": "PlaylistTrack.TrackId->Track.TrackId",
+            "source": "PlaylistTrack",
+            "target": "Track",
+            "source_table": "PlaylistTrack",
+            "target_table": "Track",
+            "source_col": "TrackId",
+            "target_col": "TrackId",
+            "source_display": "PlaylistTrack",
+            "target_display": "Track",
+            "label": "TrackId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "PlaylistTrack.PlaylistId->Playlist.PlaylistId",
+            "source": "PlaylistTrack",
+            "target": "Playlist",
+            "source_table": "PlaylistTrack",
+            "target_table": "Playlist",
+            "source_col": "PlaylistId",
+            "target_col": "PlaylistId",
+            "source_display": "PlaylistTrack",
+            "target_display": "Playlist",
+            "label": "PlaylistId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "PlaylistTrack contains 8,715 records across 2 columns (keyed by TrackId with foreign links via PlaylistId).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "PlaylistTrack",
+          "playlisttrack",
+          "PlaylistTracks"
+        ],
+        "columns": {
+          "PlaylistId": {
+            "description": "PlaylistId stores INTEGER data representing the PlaylistId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "PlaylistId",
+              "playlistid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "TrackId": {
+            "description": "TrackId stores INTEGER data representing the TrackId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "TrackId",
+              "trackid"
+            ],
+            "business_role": "primary_key"
+          }
+        },
+        "common_questions": [
+          "How many records are in PlaylistTrack?",
+          "What is the distribution of PlaylistId in PlaylistTrack?",
+          "Find details for a specific TrackId in PlaylistTrack"
+        ],
+        "generated_at": "2026-12-07T15:20:12.487422+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    },
+    "Track": {
+      "observed": {
+        "table_name": "Track",
+        "row_count": 3503,
+        "column_count": 9,
+        "columns": {
+          "TrackId": {
+            "name": "TrackId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": true,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 100.0,
+            "unique_count": 3503,
+            "sample_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1
+              },
+              {
+                "value": "2",
+                "count": 1
+              },
+              {
+                "value": "3",
+                "count": 1
+              },
+              {
+                "value": "4",
+                "count": 1
+              },
+              {
+                "value": "5",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "Name": {
+            "name": "Name",
+            "type": "TEXT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 93.0,
+            "unique_count": 3257,
+            "sample_values": [
+              "For Those About To Rock (We Salute You)",
+              "Balls to the Wall",
+              "Fast As a Shark",
+              "Restless and Wild",
+              "Princess of the Dawn"
+            ],
+            "top_values": [
+              {
+                "value": "Wrathchild",
+                "count": 5
+              },
+              {
+                "value": "The Trooper",
+                "count": 5
+              },
+              {
+                "value": "The Number Of The Beast",
+                "count": 5
+              },
+              {
+                "value": "Iron Maiden",
+                "count": 5
+              },
+              {
+                "value": "Hallowed Be Thy Name",
+                "count": 5
+              }
+            ],
+            "fk_reference": null
+          },
+          "AlbumId": {
+            "name": "AlbumId",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 9.9,
+            "unique_count": 347,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "141",
+                "count": 57
+              },
+              {
+                "value": "23",
+                "count": 34
+              },
+              {
+                "value": "73",
+                "count": 30
+              },
+              {
+                "value": "229",
+                "count": 26
+              },
+              {
+                "value": "230",
+                "count": 25
+              }
+            ],
+            "fk_reference": "Album.AlbumId"
+          },
+          "MediaTypeId": {
+            "name": "MediaTypeId",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 0.1,
+            "unique_count": 5,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 3034
+              },
+              {
+                "value": "2",
+                "count": 237
+              },
+              {
+                "value": "3",
+                "count": 214
+              },
+              {
+                "value": "5",
+                "count": 11
+              },
+              {
+                "value": "4",
+                "count": 7
+              }
+            ],
+            "fk_reference": "MediaType.MediaTypeId"
+          },
+          "GenreId": {
+            "name": "GenreId",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": true,
+            "null_percentage": 0.0,
+            "uniqueness": 0.7,
+            "unique_count": 25,
+            "sample_values": [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "top_values": [
+              {
+                "value": "1",
+                "count": 1297
+              },
+              {
+                "value": "7",
+                "count": 579
+              },
+              {
+                "value": "3",
+                "count": 374
+              },
+              {
+                "value": "4",
+                "count": 332
+              },
+              {
+                "value": "2",
+                "count": 130
+              }
+            ],
+            "fk_reference": "Genre.GenreId"
+          },
+          "Composer": {
+            "name": "Composer",
+            "type": "TEXT",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 27.9,
+            "uniqueness": 24.4,
+            "unique_count": 853,
+            "sample_values": [
+              "Angus Young, Malcolm Young, Brian Johnson",
+              "U. Dirkschneider, W. Hoffmann, H. Frank, P. Baltes, S. Kaufmann, G. Hoffmann",
+              "F. Baltes, S. Kaufman, U. Dirkscneider & W. Hoffman",
+              "F. Baltes, R.A. Smith-Diesel, S. Kaufman, U. Dirkscneider & W. Hoffman",
+              "Deaffy & R.A. Smith-Diesel"
+            ],
+            "top_values": [
+              {
+                "value": "Steve Harris",
+                "count": 80
+              },
+              {
+                "value": "U2",
+                "count": 44
+              },
+              {
+                "value": "Jagger/Richards",
+                "count": 35
+              },
+              {
+                "value": "Billy Corgan",
+                "count": 31
+              },
+              {
+                "value": "Kurt Cobain",
+                "count": 26
+              }
+            ],
+            "fk_reference": null
+          },
+          "Milliseconds": {
+            "name": "Milliseconds",
+            "type": "INTEGER",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 87.9,
+            "unique_count": 3080,
+            "sample_values": [
+              "343719",
+              "342562",
+              "230619",
+              "252051",
+              "375418"
+            ],
+            "top_values": [
+              {
+                "value": "240091",
+                "count": 4
+              },
+              {
+                "value": "368770",
+                "count": 3
+              },
+              {
+                "value": "321828",
+                "count": 3
+              },
+              {
+                "value": "289750",
+                "count": 3
+              },
+              {
+                "value": "285753",
+                "count": 3
+              }
+            ],
+            "fk_reference": null
+          },
+          "Bytes": {
+            "name": "Bytes",
+            "type": "INTEGER",
+            "nullable": true,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 99.9,
+            "unique_count": 3501,
+            "sample_values": [
+              "11170334",
+              "5510424",
+              "3990994",
+              "4331779",
+              "6290521"
+            ],
+            "top_values": [
+              {
+                "value": "17760384",
+                "count": 2
+              },
+              {
+                "value": "10323804",
+                "count": 2
+              },
+              {
+                "value": "1059546140",
+                "count": 1
+              },
+              {
+                "value": "1054423946",
+                "count": 1
+              },
+              {
+                "value": "587051735",
+                "count": 1
+              }
+            ],
+            "fk_reference": null
+          },
+          "UnitPrice": {
+            "name": "UnitPrice",
+            "type": "FLOAT",
+            "nullable": false,
+            "is_pk": false,
+            "is_fk": false,
+            "null_percentage": 0.0,
+            "uniqueness": 0.1,
+            "unique_count": 2,
+            "sample_values": [
+              "0.99",
+              "0.99",
+              "0.99",
+              "0.99",
+              "0.99"
+            ],
+            "top_values": [
+              {
+                "value": "0.99",
+                "count": 3290
+              },
+              {
+                "value": "1.99",
+                "count": 213
+              }
+            ],
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "id": "Track.MediaTypeId->MediaType.MediaTypeId",
+            "source": "Track",
+            "target": "MediaType",
+            "source_table": "Track",
+            "target_table": "MediaType",
+            "source_col": "MediaTypeId",
+            "target_col": "MediaTypeId",
+            "source_display": "Track",
+            "target_display": "MediaType",
+            "label": "MediaTypeId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Track.GenreId->Genre.GenreId",
+            "source": "Track",
+            "target": "Genre",
+            "source_table": "Track",
+            "target_table": "Genre",
+            "source_col": "GenreId",
+            "target_col": "GenreId",
+            "source_display": "Track",
+            "target_display": "Genre",
+            "label": "GenreId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "Track.AlbumId->Album.AlbumId",
+            "source": "Track",
+            "target": "Album",
+            "source_table": "Track",
+            "target_table": "Album",
+            "source_col": "AlbumId",
+            "target_col": "AlbumId",
+            "source_display": "Track",
+            "target_display": "Album",
+            "label": "AlbumId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "PlaylistTrack.TrackId->Track.TrackId",
+            "source": "PlaylistTrack",
+            "target": "Track",
+            "source_table": "PlaylistTrack",
+            "target_table": "Track",
+            "source_col": "TrackId",
+            "target_col": "TrackId",
+            "source_display": "PlaylistTrack",
+            "target_display": "Track",
+            "label": "TrackId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          },
+          {
+            "id": "InvoiceLine.TrackId->Track.TrackId",
+            "source": "InvoiceLine",
+            "target": "Track",
+            "source_table": "InvoiceLine",
+            "target_table": "Track",
+            "source_col": "TrackId",
+            "target_col": "TrackId",
+            "source_display": "InvoiceLine",
+            "target_display": "Track",
+            "label": "TrackId",
+            "type": "formal",
+            "confidence": 1.0,
+            "cardinality": "one_to_many",
+            "inference_method": "sqlite_foreign_key_list"
+          }
+        ],
+        "quality": {
+          "health_score": 0,
+          "completeness": 0,
+          "freshness": null,
+          "freshness_latest_date": null,
+          "consistency": 100,
+          "orphan_issues": []
+        },
+        "statistics": {
+          "numeric_stats": [],
+          "categorical_stats": [],
+          "date_stats": [],
+          "correlation_pairs": []
+        }
+      },
+      "generated": {
+        "table_description": "Track contains 3,503 records across 9 columns (keyed by TrackId with foreign links via AlbumId, MediaTypeId, GenreId).",
+        "business_domain": "general_analytics",
+        "semantic_aliases": [
+          "Track",
+          "track",
+          "Tracks"
+        ],
+        "columns": {
+          "TrackId": {
+            "description": "TrackId stores INTEGER data representing the TrackId (e.g. 1, 2, 3).",
+            "semantic_aliases": [
+              "TrackId",
+              "trackid"
+            ],
+            "business_role": "primary_key"
+          },
+          "Name": {
+            "description": "Name stores TEXT data representing the Name (e.g. For Those About To Rock (We Salute You), Balls to the Wall, Fast As a Shark).",
+            "semantic_aliases": [
+              "Name",
+              "name"
+            ],
+            "business_role": "dimension"
+          },
+          "AlbumId": {
+            "description": "AlbumId stores INTEGER data representing the AlbumId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "AlbumId",
+              "albumid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "MediaTypeId": {
+            "description": "MediaTypeId stores INTEGER data representing the MediaTypeId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "MediaTypeId",
+              "mediatypeid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "GenreId": {
+            "description": "GenreId stores INTEGER data representing the GenreId (e.g. 1, 1, 1).",
+            "semantic_aliases": [
+              "GenreId",
+              "genreid"
+            ],
+            "business_role": "foreign_key"
+          },
+          "Composer": {
+            "description": "Composer stores TEXT data representing the Composer (e.g. Angus Young, Malcolm Young, Brian Johnson, U. Dirkschneider, W. Hoffmann, H. Frank, P. Baltes, S. Kaufmann, G. Hoffmann, F. Baltes, S. Kaufman, U. Dirkscneider & W. Hoffman).",
+            "semantic_aliases": [
+              "Composer",
+              "composer"
+            ],
+            "business_role": "attribute"
+          },
+          "Milliseconds": {
+            "description": "Milliseconds stores INTEGER data representing the Milliseconds (e.g. 343719, 342562, 230619).",
+            "semantic_aliases": [
+              "Milliseconds",
+              "milliseconds"
+            ],
+            "business_role": "measure"
+          },
+          "Bytes": {
+            "description": "Bytes stores INTEGER data representing the Bytes (e.g. 11170334, 5510424, 3990994).",
+            "semantic_aliases": [
+              "Bytes",
+              "bytes"
+            ],
+            "business_role": "measure"
+          },
+          "UnitPrice": {
+            "description": "UnitPrice stores FLOAT data representing the UnitPrice (e.g. 0.99, 0.99, 0.99).",
+            "semantic_aliases": [
+              "UnitPrice",
+              "unitprice"
+            ],
+            "business_role": "measure"
+          }
+        },
+        "common_questions": [
+          "How many records are in Track?",
+          "What is the distribution of TrackId in Track?",
+          "Find details for a specific TrackId in Track"
+        ],
+        "generated_at": "2026-12-07T15:20:12.521422+00:00",
+        "model": "deterministic_fallback",
+        "source": "fallback"
+      }
+    }
+  },
+  "diagnostics": {
+    "duration_seconds": 0.25,
+    "use_llm": false,
+    "errors": {}
+  }
+}

@@ -1,0 +1,527 @@
+[
+  {
+    "vector_id": 0,
+    "type": "table",
+    "table": "Album",
+    "column": null,
+    "text_preview": "Table: Album. Description: . Business Domain: . Aliases: None. Columns: AlbumId (INTEGER PK, attribute); Title (NVARCHAR(160), attribute); A"
+  },
+  {
+    "vector_id": 1,
+    "type": "column",
+    "table": "Album",
+    "column": "AlbumId",
+    "text_preview": "Column: Album.AlbumId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top Fre"
+  },
+  {
+    "vector_id": 2,
+    "type": "column",
+    "table": "Album",
+    "column": "Title",
+    "text_preview": "Column: Album.Title. Type: NVARCHAR(160). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 3,
+    "type": "column",
+    "table": "Album",
+    "column": "ArtistId",
+    "text_preview": "Column: Album.ArtistId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Artist.ArtistId. Aliases: None. S"
+  },
+  {
+    "vector_id": 4,
+    "type": "table",
+    "table": "Artist",
+    "column": null,
+    "text_preview": "Table: Artist. Description: . Business Domain: . Aliases: None. Columns: ArtistId (INTEGER PK, attribute); Name (NVARCHAR(120), attribute). "
+  },
+  {
+    "vector_id": 5,
+    "type": "column",
+    "table": "Artist",
+    "column": "ArtistId",
+    "text_preview": "Column: Artist.ArtistId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 6,
+    "type": "column",
+    "table": "Artist",
+    "column": "Name",
+    "text_preview": "Column: Artist.Name. Type: NVARCHAR(120). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 7,
+    "type": "table",
+    "table": "Customer",
+    "column": null,
+    "text_preview": "Table: Customer. Description: . Business Domain: . Aliases: None. Columns: CustomerId (INTEGER PK, attribute); FirstName (NVARCHAR(40), attr"
+  },
+  {
+    "vector_id": 8,
+    "type": "column",
+    "table": "Customer",
+    "column": "CustomerId",
+    "text_preview": "Column: Customer.CustomerId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 9,
+    "type": "column",
+    "table": "Customer",
+    "column": "FirstName",
+    "text_preview": "Column: Customer.FirstName. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [N"
+  },
+  {
+    "vector_id": 10,
+    "type": "column",
+    "table": "Customer",
+    "column": "LastName",
+    "text_preview": "Column: Customer.LastName. Type: NVARCHAR(20). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 11,
+    "type": "column",
+    "table": "Customer",
+    "column": "Company",
+    "text_preview": "Column: Customer.Company. Type: NVARCHAR(80). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 12,
+    "type": "column",
+    "table": "Customer",
+    "column": "Address",
+    "text_preview": "Column: Customer.Address. Type: NVARCHAR(70). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 13,
+    "type": "column",
+    "table": "Customer",
+    "column": "City",
+    "text_preview": "Column: Customer.City. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 14,
+    "type": "column",
+    "table": "Customer",
+    "column": "State",
+    "text_preview": "Column: Customer.State. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 15,
+    "type": "column",
+    "table": "Customer",
+    "column": "Country",
+    "text_preview": "Column: Customer.Country. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 16,
+    "type": "column",
+    "table": "Customer",
+    "column": "PostalCode",
+    "text_preview": "Column: Customer.PostalCode. Type: NVARCHAR(10). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: ["
+  },
+  {
+    "vector_id": 17,
+    "type": "column",
+    "table": "Customer",
+    "column": "Phone",
+    "text_preview": "Column: Customer.Phone. Type: NVARCHAR(24). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 18,
+    "type": "column",
+    "table": "Customer",
+    "column": "Fax",
+    "text_preview": "Column: Customer.Fax. Type: NVARCHAR(24). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 19,
+    "type": "column",
+    "table": "Customer",
+    "column": "Email",
+    "text_preview": "Column: Customer.Email. Type: NVARCHAR(60). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 20,
+    "type": "column",
+    "table": "Customer",
+    "column": "SupportRepId",
+    "text_preview": "Column: Customer.SupportRepId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Employee.EmployeeId. Alias"
+  },
+  {
+    "vector_id": 21,
+    "type": "table",
+    "table": "Employee",
+    "column": null,
+    "text_preview": "Table: Employee. Description: . Business Domain: . Aliases: None. Columns: EmployeeId (INTEGER PK, attribute); LastName (NVARCHAR(20), attri"
+  },
+  {
+    "vector_id": 22,
+    "type": "column",
+    "table": "Employee",
+    "column": "EmployeeId",
+    "text_preview": "Column: Employee.EmployeeId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 23,
+    "type": "column",
+    "table": "Employee",
+    "column": "LastName",
+    "text_preview": "Column: Employee.LastName. Type: NVARCHAR(20). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 24,
+    "type": "column",
+    "table": "Employee",
+    "column": "FirstName",
+    "text_preview": "Column: Employee.FirstName. Type: NVARCHAR(20). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [N"
+  },
+  {
+    "vector_id": 25,
+    "type": "column",
+    "table": "Employee",
+    "column": "Title",
+    "text_preview": "Column: Employee.Title. Type: NVARCHAR(30). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 26,
+    "type": "column",
+    "table": "Employee",
+    "column": "ReportsTo",
+    "text_preview": "Column: Employee.ReportsTo. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Employee.EmployeeId. Aliases:"
+  },
+  {
+    "vector_id": 27,
+    "type": "column",
+    "table": "Employee",
+    "column": "BirthDate",
+    "text_preview": "Column: Employee.BirthDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 28,
+    "type": "column",
+    "table": "Employee",
+    "column": "HireDate",
+    "text_preview": "Column: Employee.HireDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 29,
+    "type": "column",
+    "table": "Employee",
+    "column": "Address",
+    "text_preview": "Column: Employee.Address. Type: NVARCHAR(70). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 30,
+    "type": "column",
+    "table": "Employee",
+    "column": "City",
+    "text_preview": "Column: Employee.City. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 31,
+    "type": "column",
+    "table": "Employee",
+    "column": "State",
+    "text_preview": "Column: Employee.State. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 32,
+    "type": "column",
+    "table": "Employee",
+    "column": "Country",
+    "text_preview": "Column: Employee.Country. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 33,
+    "type": "column",
+    "table": "Employee",
+    "column": "PostalCode",
+    "text_preview": "Column: Employee.PostalCode. Type: NVARCHAR(10). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: ["
+  },
+  {
+    "vector_id": 34,
+    "type": "column",
+    "table": "Employee",
+    "column": "Phone",
+    "text_preview": "Column: Employee.Phone. Type: NVARCHAR(24). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 35,
+    "type": "column",
+    "table": "Employee",
+    "column": "Fax",
+    "text_preview": "Column: Employee.Fax. Type: NVARCHAR(24). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 36,
+    "type": "column",
+    "table": "Employee",
+    "column": "Email",
+    "text_preview": "Column: Employee.Email. Type: NVARCHAR(60). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 37,
+    "type": "table",
+    "table": "Genre",
+    "column": null,
+    "text_preview": "Table: Genre. Description: . Business Domain: . Aliases: None. Columns: GenreId (INTEGER PK, attribute); Name (NVARCHAR(120), attribute). Re"
+  },
+  {
+    "vector_id": 38,
+    "type": "column",
+    "table": "Genre",
+    "column": "GenreId",
+    "text_preview": "Column: Genre.GenreId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top Fre"
+  },
+  {
+    "vector_id": 39,
+    "type": "column",
+    "table": "Genre",
+    "column": "Name",
+    "text_preview": "Column: Genre.Name. Type: NVARCHAR(120). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 40,
+    "type": "table",
+    "table": "Invoice",
+    "column": null,
+    "text_preview": "Table: Invoice. Description: . Business Domain: . Aliases: None. Columns: InvoiceId (INTEGER PK, attribute); CustomerId (INTEGER FK, attribu"
+  },
+  {
+    "vector_id": 41,
+    "type": "column",
+    "table": "Invoice",
+    "column": "InvoiceId",
+    "text_preview": "Column: Invoice.InvoiceId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 42,
+    "type": "column",
+    "table": "Invoice",
+    "column": "CustomerId",
+    "text_preview": "Column: Invoice.CustomerId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Customer.CustomerId. Aliases:"
+  },
+  {
+    "vector_id": 43,
+    "type": "column",
+    "table": "Invoice",
+    "column": "InvoiceDate",
+    "text_preview": "Column: Invoice.InvoiceDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 44,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingAddress",
+    "text_preview": "Column: Invoice.BillingAddress. Type: NVARCHAR(70). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values"
+  },
+  {
+    "vector_id": 45,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingCity",
+    "text_preview": "Column: Invoice.BillingCity. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: ["
+  },
+  {
+    "vector_id": 46,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingState",
+    "text_preview": "Column: Invoice.BillingState. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: "
+  },
+  {
+    "vector_id": 47,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingCountry",
+    "text_preview": "Column: Invoice.BillingCountry. Type: NVARCHAR(40). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values"
+  },
+  {
+    "vector_id": 48,
+    "type": "column",
+    "table": "Invoice",
+    "column": "BillingPostalCode",
+    "text_preview": "Column: Invoice.BillingPostalCode. Type: NVARCHAR(10). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Val"
+  },
+  {
+    "vector_id": 49,
+    "type": "column",
+    "table": "Invoice",
+    "column": "Total",
+    "text_preview": "Column: Invoice.Total. Type: NUMERIC(10,2). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 50,
+    "type": "table",
+    "table": "InvoiceLine",
+    "column": null,
+    "text_preview": "Table: InvoiceLine. Description: . Business Domain: . Aliases: None. Columns: InvoiceLineId (INTEGER PK, attribute); InvoiceId (INTEGER FK, "
+  },
+  {
+    "vector_id": 51,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "InvoiceLineId",
+    "text_preview": "Column: InvoiceLine.InvoiceLineId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 52,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "InvoiceId",
+    "text_preview": "Column: InvoiceLine.InvoiceId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Invoice.InvoiceId. Aliases"
+  },
+  {
+    "vector_id": 53,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "TrackId",
+    "text_preview": "Column: InvoiceLine.TrackId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Track.TrackId. Aliases: None"
+  },
+  {
+    "vector_id": 54,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "UnitPrice",
+    "text_preview": "Column: InvoiceLine.UnitPrice. Type: NUMERIC(10,2). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values"
+  },
+  {
+    "vector_id": 55,
+    "type": "column",
+    "table": "InvoiceLine",
+    "column": "Quantity",
+    "text_preview": "Column: InvoiceLine.Quantity. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 56,
+    "type": "table",
+    "table": "MediaType",
+    "column": null,
+    "text_preview": "Table: MediaType. Description: . Business Domain: . Aliases: None. Columns: MediaTypeId (INTEGER PK, attribute); Name (NVARCHAR(120), attrib"
+  },
+  {
+    "vector_id": 57,
+    "type": "column",
+    "table": "MediaType",
+    "column": "MediaTypeId",
+    "text_preview": "Column: MediaType.MediaTypeId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 58,
+    "type": "column",
+    "table": "MediaType",
+    "column": "Name",
+    "text_preview": "Column: MediaType.Name. Type: NVARCHAR(120). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 59,
+    "type": "table",
+    "table": "Playlist",
+    "column": null,
+    "text_preview": "Table: Playlist. Description: . Business Domain: . Aliases: None. Columns: PlaylistId (INTEGER PK, attribute); Name (NVARCHAR(120), attribut"
+  },
+  {
+    "vector_id": 60,
+    "type": "column",
+    "table": "Playlist",
+    "column": "PlaylistId",
+    "text_preview": "Column: Playlist.PlaylistId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 61,
+    "type": "column",
+    "table": "Playlist",
+    "column": "Name",
+    "text_preview": "Column: Playlist.Name. Type: NVARCHAR(120). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 62,
+    "type": "table",
+    "table": "PlaylistTrack",
+    "column": null,
+    "text_preview": "Table: PlaylistTrack. Description: . Business Domain: . Aliases: None. Columns: PlaylistId (INTEGER PK FK, attribute); TrackId (INTEGER PK F"
+  },
+  {
+    "vector_id": 63,
+    "type": "column",
+    "table": "PlaylistTrack",
+    "column": "PlaylistId",
+    "text_preview": "Column: PlaylistTrack.PlaylistId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Playlist.P"
+  },
+  {
+    "vector_id": 64,
+    "type": "column",
+    "table": "PlaylistTrack",
+    "column": "TrackId",
+    "text_preview": "Column: PlaylistTrack.TrackId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Track.TrackId"
+  },
+  {
+    "vector_id": 65,
+    "type": "table",
+    "table": "Track",
+    "column": null,
+    "text_preview": "Table: Track. Description: . Business Domain: . Aliases: None. Columns: TrackId (INTEGER PK, attribute); Name (NVARCHAR(200), attribute); Al"
+  },
+  {
+    "vector_id": 66,
+    "type": "column",
+    "table": "Track",
+    "column": "TrackId",
+    "text_preview": "Column: Track.TrackId. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top Fre"
+  },
+  {
+    "vector_id": 67,
+    "type": "column",
+    "table": "Track",
+    "column": "Name",
+    "text_preview": "Column: Track.Name. Type: NVARCHAR(200). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 68,
+    "type": "column",
+    "table": "Track",
+    "column": "AlbumId",
+    "text_preview": "Column: Track.AlbumId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Album.AlbumId. Aliases: None. Samp"
+  },
+  {
+    "vector_id": 69,
+    "type": "column",
+    "table": "Track",
+    "column": "MediaTypeId",
+    "text_preview": "Column: Track.MediaTypeId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing MediaType.MediaTypeId. Aliases"
+  },
+  {
+    "vector_id": 70,
+    "type": "column",
+    "table": "Track",
+    "column": "GenreId",
+    "text_preview": "Column: Track.GenreId. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Genre.GenreId. Aliases: None. Samp"
+  },
+  {
+    "vector_id": 71,
+    "type": "column",
+    "table": "Track",
+    "column": "Composer",
+    "text_preview": "Column: Track.Composer. Type: NVARCHAR(220). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 72,
+    "type": "column",
+    "table": "Track",
+    "column": "Milliseconds",
+    "text_preview": "Column: Track.Milliseconds. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 73,
+    "type": "column",
+    "table": "Track",
+    "column": "Bytes",
+    "text_preview": "Column: Track.Bytes. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 74,
+    "type": "column",
+    "table": "Track",
+    "column": "UnitPrice",
+    "text_preview": "Column: Track.UnitPrice. Type: NUMERIC(10,2). Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  }
+]

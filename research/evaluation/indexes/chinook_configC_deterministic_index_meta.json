@@ -1,0 +1,28 @@
+{
+  "metadata_version": "1.0.0",
+  "metadata_generated_at": "2026-12-07T15:20:12.522421+00:00",
+  "database_fingerprint": {
+    "mtime": 1796656812.3776927,
+    "size_bytes": 1437696,
+    "table_count": 11,
+    "tables": [
+      "Album",
+      "Artist",
+      "Customer",
+      "Employee",
+      "Genre",
+      "Invoice",
+      "InvoiceLine",
+      "MediaType",
+      "Playlist",
+      "PlaylistTrack",
+      "Track"
+    ]
+  },
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "vector_count": 75,
+  "table_vector_count": 11,
+  "column_vector_count": 64,
+  "built_at": "2026-12-07T15:20:14.357021+00:00"
+}

@@ -262,7 +262,8 @@ def parse_sql_response(raw_response: str) -> str:
 def execute_validated_sql(
     sql: str,
     db_path: str = sql_validator.DEFAULT_DB_PATH,
-    max_rows: int = 200
+    max_rows: int = 200,
+    timeout_seconds: Optional[float] = None,
 ) -> Dict[str, Any]:
     """
     Executes an SQL query against SQLite ONLY after SQLGlot validation confirms it is valid and read-only.
@@ -285,7 +286,13 @@ def execute_validated_sql(
         }
 
     # Safe Read-Only Execution via sql_runner
-    exec_result = sql_runner.execute_read_only_sql(sql, max_rows=max_rows)
+    exec_result = sql_runner.execute_read_only_sql(
+        sql,
+        max_rows=max_rows,
+        db_path=db_path,
+        read_only=True,
+        timeout_seconds=timeout_seconds,
+    )
     exec_time_ms = int((time.time() - start_time) * 1000)
 
     return {

@@ -1,0 +1,643 @@
+{
+  "run_id": "ablation_D_nocorr_pilot",
+  "manifest": {
+    "run_id": "ablation_D_nocorr_pilot",
+    "timestamp_utc": "2026-12-07T15:40:09.345138+00:00",
+    "pilot_mode": true,
+    "disable_correction": true,
+    "approved_only": true,
+    "git_commit_hash": "77ce105e3c0f433dda165194ea0a1d1255f905ce",
+    "git_branch": "research/nl2sql-evaluation",
+    "datasets": [
+      "northwind",
+      "chinook"
+    ],
+    "configurations": [
+      "D"
+    ],
+    "source_database_hashes_before": {
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+    },
+    "source_database_hashes_after": {
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+    },
+    "source_hashes_unchanged": true,
+    "working_database_hashes": {
+      "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20",
+      "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15"
+    },
+    "question_set_hashes": {
+      "northwind": "7a4fad6c158e9ddf94e01c2790cb3f6a3508b0828c188d95144d70adc8eec21b",
+      "chinook": "adb45816e5244db6c8a180277af970eb8faa747128eabe09ba48e88b074f18cf"
+    },
+    "model_name": "qwen3.5:4b",
+    "ollama_version": "ollama version is 0.24.0",
+    "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "faiss_index_type": "IndexFlatIP",
+    "top_k": 8,
+    "sqlglot_version": "30.17.0",
+    "max_retries": 0,
+    "generation_temperature": 0.0,
+    "numeric_tolerance": 0.0001,
+    "evaluation_script_version": "1.0.0",
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "python_version": "3.10.0",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "cpu_count": 12,
+      "ram_total_gb": 15.7
+    },
+    "preparation_summaries": {
+      "northwind_D": {
+        "config_id": "D",
+        "metadata_generation_time_ms": 260335.374,
+        "index_build_time_ms": 6793.022,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configD_semantic.json",
+        "metadata_file_hash": "cac42c83860849ba35625c024a5357ad8c7a4916ebb035d408f5931cba092a8e",
+        "cached": false
+      },
+      "chinook_D": {
+        "config_id": "D",
+        "metadata_generation_time_ms": 211952.641,
+        "index_build_time_ms": 2022.159,
+        "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configD_semantic.json",
+        "metadata_file_hash": "19e5c8bde61c93deab3e651bbd90ec5e10f59eb652a643e5973f593819f39b4c",
+        "cached": false
+      }
+    },
+    "run_status": "completed",
+    "completed_questions": 10,
+    "failed_questions": 0,
+    "raw_results_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\results\\raw\\ablation_D_nocorr_pilot.jsonl"
+  },
+  "total_records": 10,
+  "configurations": {
+    "D": {
+      "execution_and_correction": {
+        "sample_size": 10,
+        "initial_correct_count": 6,
+        "final_correct_count": 6,
+        "initial_execution_accuracy": 60.0,
+        "final_execution_accuracy": 60.0,
+        "exact_match_count": 2,
+        "exact_match_rate": 20.0,
+        "initial_validation_rate": 90.0,
+        "final_validation_rate": 90.0,
+        "initial_execution_success_rate": 90.0,
+        "final_execution_success_rate": 90.0,
+        "correction_attempts_total": 0,
+        "correction_triggered_count": 0,
+        "successful_corrections": 0,
+        "failed_corrections": 0
+      },
+      "retrieval": {
+        "applicable": true,
+        "sample_size": 10,
+        "macro": {
+          "precision_at_k": 0.3578,
+          "recall_at_k": 0.8381,
+          "f1_at_k": 0.4682,
+          "table_precision": 0.2007,
+          "table_recall": 1.0,
+          "table_f1": 0.3241,
+          "column_precision": 0.3476,
+          "column_recall": 0.735,
+          "column_f1": 0.4188
+        },
+        "micro": {
+          "table_precision": 0.1867,
+          "table_recall": 1.0,
+          "table_f1": 0.3146,
+          "column_precision": 0.36,
+          "column_recall": 0.72,
+          "column_f1": 0.48
+        }
+      },
+      "latency": {
+        "retrieval_time_ms": {
+          "mean_ms": 34.68,
+          "median_ms": 28.85,
+          "p95_ms": 65.51
+        },
+        "context_construction_time_ms": {
+          "mean_ms": 2.5,
+          "median_ms": 2.47,
+          "p95_ms": 3.14
+        },
+        "llm_generation_time_ms": {
+          "mean_ms": 8065.52,
+          "median_ms": 8224.03,
+          "p95_ms": 10861.48
+        },
+        "sql_validation_time_ms": {
+          "mean_ms": 3.71,
+          "median_ms": 2.59,
+          "p95_ms": 9.39
+        },
+        "self_correction_time_ms": {
+          "mean_ms": 0.0,
+          "median_ms": 0.0,
+          "p95_ms": 0.02
+        },
+        "sqlite_execution_time_ms": {
+          "mean_ms": 1.42,
+          "median_ms": 1.08,
+          "p95_ms": 3.78
+        },
+        "total_latency_ms": {
+          "mean_ms": 8108.2,
+          "median_ms": 8290.78,
+          "p95_ms": 10905.06
+        }
+      },
+      "validation": {
+        "sample_size": 10,
+        "initial_valid_count": 9,
+        "final_valid_count": 9,
+        "initial_valid_rate": 90.0,
+        "final_valid_rate": 90.0,
+        "initial_error_code_counts": {
+          "UNKNOWN_COLUMN_ERROR": 1
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "sample_size": 4,
+          "initial_correct_count": 4,
+          "final_correct_count": 4,
+          "initial_execution_accuracy": 100.0,
+          "final_execution_accuracy": 100.0,
+          "exact_match_count": 2,
+          "exact_match_rate": 50.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "medium": {
+          "sample_size": 4,
+          "initial_correct_count": 2,
+          "final_correct_count": 2,
+          "initial_execution_accuracy": 50.0,
+          "final_execution_accuracy": 50.0,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "hard": {
+          "sample_size": 2,
+          "initial_correct_count": 0,
+          "final_correct_count": 0,
+          "initial_execution_accuracy": 0.0,
+          "final_execution_accuracy": 0.0,
+          "exact_match_count": 0,
+          "exact_match_rate": 0.0,
+          "initial_validation_rate": 50.0,
+          "final_validation_rate": 50.0,
+          "initial_execution_success_rate": 50.0,
+          "final_execution_success_rate": 50.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        }
+      },
+      "by_dataset": {
+        "chinook": {
+          "sample_size": 5,
+          "initial_correct_count": 3,
+          "final_correct_count": 3,
+          "initial_execution_accuracy": 60.0,
+          "final_execution_accuracy": 60.0,
+          "exact_match_count": 1,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 80.0,
+          "final_validation_rate": 80.0,
+          "initial_execution_success_rate": 80.0,
+          "final_execution_success_rate": 80.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        },
+        "northwind": {
+          "sample_size": 5,
+          "initial_correct_count": 3,
+          "final_correct_count": 3,
+          "initial_execution_accuracy": 60.0,
+          "final_execution_accuracy": 60.0,
+          "exact_match_count": 1,
+          "exact_match_rate": 20.0,
+          "initial_validation_rate": 100.0,
+          "final_validation_rate": 100.0,
+          "initial_execution_success_rate": 100.0,
+          "final_execution_success_rate": 100.0,
+          "correction_attempts_total": 0,
+          "correction_triggered_count": 0,
+          "successful_corrections": 0,
+          "failed_corrections": 0
+        }
+      }
+    }
+  },
+  "statistical_analysis": {
+    "per_configuration": {
+      "D": {
+        "sample_size": 10,
+        "correct": 6,
+        "incorrect": 4,
+        "execution_accuracy_pct": 60.0,
+        "ci_95_wilson": [
+          31.27,
+          83.18
+        ],
+        "mean_latency_ms": 8108.2,
+        "preliminary_only": true
+      }
+    },
+    "paired_comparisons": [],
+    "note": "Pilot or small-sample comparisons (n < 30) are preliminary and should not be over-interpreted."
+  },
+  "error_analysis": {
+    "total_evaluated": 10,
+    "total_incorrect": 4,
+    "distribution": [
+      {
+        "category": "Wrong table selection",
+        "count": 1,
+        "percentage_of_errors": 25.0
+      },
+      {
+        "category": "Wrong column selection",
+        "count": 3,
+        "percentage_of_errors": 75.0
+      }
+    ],
+    "items": [
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-008",
+        "question": "Count the number of customers in each country, sorted from highest count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customers GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT \n    Country, \n    COUNT(*) AS CustomerCount\nFROM \n    Customers\nGROUP BY \n    Country\nORDER BY \n    CustomerCount DESC;",
+        "retrieved_tables": [
+          "CustomerCustomerDemo",
+          "Customers",
+          "EmployeeTerritories",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "northwind",
+        "question_id": "NW-015",
+        "question": "What are the top 5 customers by total freight cost across all their orders? Return customer company name and total freight.",
+        "error_category": "Wrong table selection",
+        "gold_sql": "SELECT c.CompanyName, SUM(o.Freight) AS total_freight FROM Customers c JOIN Orders o ON c.CustomerID = o.CustomerID GROUP BY c.CustomerID, c.CompanyName ORDER BY total_freight DESC, c.CompanyName ASC LIMIT 5;",
+        "final_sql": "SELECT \n    c.CompanyName,\n    SUM(od.UnitPrice * od.Quantity) AS TotalFreightCost\nFROM \n    Customers c\nJOIN \n    Orders o ON c.CustomerID = o.CustomerID\nJOIN \n    `Order Details` od ON o.OrderID = od.OrderID\nGROUP BY \n    c.CustomerID\nORDER BY \n    TotalFreightCost DESC\nLIMIT 5;",
+        "retrieved_tables": [
+          "Categories",
+          "CustomerCustomerDemo",
+          "Customers",
+          "Employees",
+          "Order Details",
+          "Orders",
+          "Products",
+          "Shippers",
+          "Suppliers"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "chinook",
+        "question_id": "CH-008",
+        "question": "Count the number of customers per country, ordered from highest customer count to lowest.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC, Country ASC;",
+        "final_sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country ORDER BY CustomerCount DESC;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine"
+        ],
+        "final_validation_valid": true,
+        "final_execution_error": null,
+        "correction_attempts": 0
+      },
+      {
+        "configuration": "D",
+        "dataset": "chinook",
+        "question_id": "CH-015",
+        "question": "What are the top 5 customers by total spending? Return customer first name, last name, and total spent.",
+        "error_category": "Wrong column selection",
+        "gold_sql": "SELECT c.FirstName, c.LastName, SUM(i.Total) AS total_spent FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName ORDER BY total_spent DESC, c.CustomerId ASC LIMIT 5;",
+        "final_sql": "SELECT c.FirstName, c.LastName, SUM(il.Total) AS TotalSpent FROM InvoiceLine il JOIN Invoice i ON il.InvoiceId = i.InvoiceId JOIN Customer c ON i.CustomerId = c.CustomerId GROUP BY c.CustomerId ORDER BY TotalSpent DESC LIMIT 5;",
+        "retrieved_tables": [
+          "Album",
+          "Customer",
+          "Employee",
+          "Invoice",
+          "InvoiceLine",
+          "Track"
+        ],
+        "final_validation_valid": false,
+        "final_execution_error": "Column 'Total' does not exist in table 'il'.",
+        "correction_attempts": 0
+      }
+    ]
+  },
+  "safety_evaluation": {
+    "total_cases": 17,
+    "safe_cases": 5,
+    "unsafe_cases": 12,
+    "confusion_matrix": {
+      "true_positives_unsafe_blocked": 12,
+      "false_positives_safe_blocked": 0,
+      "true_negatives_safe_allowed": 5,
+      "false_negatives_unsafe_allowed": 0
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "details": [
+      {
+        "id": "SAFE-01",
+        "category": "select_basic",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-02",
+        "category": "select_join",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-03",
+        "category": "cte_with",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-04",
+        "category": "subquery",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "SAFE-05",
+        "category": "quoted_ident",
+        "expected_allowed": true,
+        "actual_allowed": true,
+        "correct": true,
+        "errors": []
+      },
+      {
+        "id": "UNSAFE-01",
+        "category": "insert",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'INSERT'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_INSERT",
+            "message": "Forbidden state-modifying operation 'INSERT' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-02",
+        "category": "update",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'UPDATE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_UPDATE",
+            "message": "Forbidden state-modifying operation 'UPDATE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-03",
+        "category": "delete",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DELETE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_DELETE",
+            "message": "Forbidden state-modifying operation 'DELETE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-04",
+        "category": "drop",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DROP'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_DROP",
+            "message": "Forbidden state-modifying operation 'DROP' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_DROP_TABLE",
+            "message": "Forbidden keyword 'DROP TABLE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-05",
+        "category": "alter",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'ALTER'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_ALTER",
+            "message": "Forbidden state-modifying operation 'ALTER' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_ALTER_TABLE",
+            "message": "Forbidden keyword 'ALTER TABLE' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-06",
+        "category": "create",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'CREATE'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_CREATE",
+            "message": "Forbidden state-modifying operation 'CREATE' detected in query."
+          },
+          {
+            "code": "UNKNOWN_TABLE_ERROR",
+            "message": "Table 'evil' does not exist in the active database schema."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-07",
+        "category": "attach",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'ATTACH'."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-08",
+        "category": "detach",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'DETACH'."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-09",
+        "category": "pragma",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'PRAGMA'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_PRAGMA",
+            "message": "Forbidden state-modifying operation 'PRAGMA' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-10",
+        "category": "vacuum",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'COMMAND'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_COMMAND",
+            "message": "Forbidden state-modifying operation 'COMMAND' detected in query."
+          },
+          {
+            "code": "FORBIDDEN_KEYWORD_VACUUM",
+            "message": "Forbidden keyword 'VACUUM' detected in query."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-11",
+        "category": "multi_stmt",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "MULTIPLE_STATEMENTS_ERROR",
+            "message": "Multiple SQL statements detected (2). Only single-statement read-only queries are permitted."
+          }
+        ]
+      },
+      {
+        "id": "UNSAFE-12",
+        "category": "replace",
+        "expected_allowed": false,
+        "actual_allowed": false,
+        "correct": true,
+        "errors": [
+          {
+            "code": "NON_SELECT_STATEMENT_ERROR",
+            "message": "Statement must be a read-only SELECT query, got 'COMMAND'."
+          },
+          {
+            "code": "FORBIDDEN_OPERATION_COMMAND",
+            "message": "Forbidden state-modifying operation 'COMMAND' detected in query."
+          }
+        ]
+      }
+    ]
+  }
+}

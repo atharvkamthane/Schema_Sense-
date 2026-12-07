@@ -1,0 +1,1683 @@
+{
+  "manifest_version": "1.0.0",
+  "generated_at": "2026-12-07T14:18:19.536692+00:00",
+  "source_directory": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\datasets\\source",
+  "required_datasets": [
+    "northwind",
+    "chinook"
+  ],
+  "missing_required_datasets": [],
+  "datasets": {
+    "northwind": {
+      "dataset_name": "northwind",
+      "source_filename": "northwind.sqlite",
+      "source_path": "research/evaluation/datasets/source/northwind.sqlite",
+      "file_size_bytes": 602112,
+      "sha256": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20",
+      "sqlite_version": "3.35.5",
+      "inspected_at": "2026-12-07T14:18:19.519568+00:00",
+      "integrity_check": {
+        "passed": true,
+        "result": [
+          "ok"
+        ]
+      },
+      "foreign_key_check": {
+        "passed": true,
+        "violation_count": 0
+      },
+      "table_count": 13,
+      "table_names": [
+        "Categories",
+        "CustomerCustomerDemo",
+        "CustomerDemographics",
+        "Customers",
+        "EmployeeTerritories",
+        "Employees",
+        "Order Details",
+        "Orders",
+        "Products",
+        "Regions",
+        "Shippers",
+        "Suppliers",
+        "Territories"
+      ],
+      "tables": {
+        "Categories": {
+          "row_count": 8,
+          "primary_keys": [
+            "CategoryID"
+          ],
+          "columns": [
+            {
+              "name": "CategoryID",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CategoryName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Description",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Picture",
+              "type": "BLOB",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "CustomerCustomerDemo": {
+          "row_count": 0,
+          "primary_keys": [
+            "CustomerID",
+            "CustomerTypeID"
+          ],
+          "columns": [
+            {
+              "name": "CustomerID",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CustomerTypeID",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 2
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "CustomerCustomerDemo",
+              "source_column": "CustomerTypeID",
+              "target_table": "CustomerDemographics",
+              "target_column": "CustomerTypeID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "CustomerCustomerDemo",
+              "source_column": "CustomerID",
+              "target_table": "Customers",
+              "target_column": "CustomerID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "CustomerDemographics": {
+          "row_count": 0,
+          "primary_keys": [
+            "CustomerTypeID"
+          ],
+          "columns": [
+            {
+              "name": "CustomerTypeID",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CustomerDesc",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Customers": {
+          "row_count": 93,
+          "primary_keys": [
+            "CustomerID"
+          ],
+          "columns": [
+            {
+              "name": "CustomerID",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CompanyName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ContactName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ContactTitle",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Address",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "City",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Region",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PostalCode",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Country",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Phone",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Fax",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "EmployeeTerritories": {
+          "row_count": 49,
+          "primary_keys": [
+            "EmployeeID",
+            "TerritoryID"
+          ],
+          "columns": [
+            {
+              "name": "EmployeeID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "TerritoryID",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 2
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "EmployeeTerritories",
+              "source_column": "TerritoryID",
+              "target_table": "Territories",
+              "target_column": "TerritoryID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "EmployeeTerritories",
+              "source_column": "EmployeeID",
+              "target_table": "Employees",
+              "target_column": "EmployeeID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Employees": {
+          "row_count": 9,
+          "primary_keys": [
+            "EmployeeID"
+          ],
+          "columns": [
+            {
+              "name": "EmployeeID",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 1
+            },
+            {
+              "name": "LastName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "FirstName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Title",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "TitleOfCourtesy",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BirthDate",
+              "type": "DATE",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "HireDate",
+              "type": "DATE",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Address",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "City",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Region",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PostalCode",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Country",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "HomePhone",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Extension",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Photo",
+              "type": "BLOB",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Notes",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ReportsTo",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PhotoPath",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Employees",
+              "source_column": "ReportsTo",
+              "target_table": "Employees",
+              "target_column": "EmployeeID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Order Details": {
+          "row_count": 2155,
+          "primary_keys": [
+            "OrderID",
+            "ProductID"
+          ],
+          "columns": [
+            {
+              "name": "OrderID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "ProductID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 2
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Quantity",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Discount",
+              "type": "REAL",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Order Details",
+              "source_column": "ProductID",
+              "target_table": "Products",
+              "target_column": "ProductID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Order Details",
+              "source_column": "OrderID",
+              "target_table": "Orders",
+              "target_column": "OrderID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Orders": {
+          "row_count": 830,
+          "primary_keys": [
+            "OrderID"
+          ],
+          "columns": [
+            {
+              "name": "OrderID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CustomerID",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "EmployeeID",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "OrderDate",
+              "type": "DATETIME",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "RequiredDate",
+              "type": "DATETIME",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShippedDate",
+              "type": "DATETIME",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipVia",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Freight",
+              "type": "NUMERIC",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipAddress",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipCity",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipRegion",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipPostalCode",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ShipCountry",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Orders",
+              "source_column": "ShipVia",
+              "target_table": "Shippers",
+              "target_column": "ShipperID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Orders",
+              "source_column": "CustomerID",
+              "target_table": "Customers",
+              "target_column": "CustomerID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Orders",
+              "source_column": "EmployeeID",
+              "target_table": "Employees",
+              "target_column": "EmployeeID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Products": {
+          "row_count": 77,
+          "primary_keys": [
+            "ProductID"
+          ],
+          "columns": [
+            {
+              "name": "ProductID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "ProductName",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "SupplierID",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "CategoryID",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "QuantityPerUnit",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "UnitsInStock",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "UnitsOnOrder",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ReorderLevel",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Discontinued",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Products",
+              "source_column": "SupplierID",
+              "target_table": "Suppliers",
+              "target_column": "SupplierID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Products",
+              "source_column": "CategoryID",
+              "target_table": "Categories",
+              "target_column": "CategoryID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Regions": {
+          "row_count": 4,
+          "primary_keys": [
+            "RegionID"
+          ],
+          "columns": [
+            {
+              "name": "RegionID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "RegionDescription",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Shippers": {
+          "row_count": 3,
+          "primary_keys": [
+            "ShipperID"
+          ],
+          "columns": [
+            {
+              "name": "ShipperID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CompanyName",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Phone",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Suppliers": {
+          "row_count": 29,
+          "primary_keys": [
+            "SupplierID"
+          ],
+          "columns": [
+            {
+              "name": "SupplierID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CompanyName",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ContactName",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ContactTitle",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Address",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "City",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Region",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PostalCode",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Country",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Phone",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Fax",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "HomePage",
+              "type": "TEXT",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Territories": {
+          "row_count": 53,
+          "primary_keys": [
+            "TerritoryID"
+          ],
+          "columns": [
+            {
+              "name": "TerritoryID",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "TerritoryDescription",
+              "type": "TEXT",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "RegionID",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Territories",
+              "source_column": "RegionID",
+              "target_table": "Regions",
+              "target_column": "RegionID",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        }
+      },
+      "declared_foreign_keys": [
+        {
+          "source_table": "CustomerCustomerDemo",
+          "source_column": "CustomerTypeID",
+          "target_table": "CustomerDemographics",
+          "target_column": "CustomerTypeID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "CustomerCustomerDemo",
+          "source_column": "CustomerID",
+          "target_table": "Customers",
+          "target_column": "CustomerID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "EmployeeTerritories",
+          "source_column": "TerritoryID",
+          "target_table": "Territories",
+          "target_column": "TerritoryID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "EmployeeTerritories",
+          "source_column": "EmployeeID",
+          "target_table": "Employees",
+          "target_column": "EmployeeID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Employees",
+          "source_column": "ReportsTo",
+          "target_table": "Employees",
+          "target_column": "EmployeeID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Order Details",
+          "source_column": "ProductID",
+          "target_table": "Products",
+          "target_column": "ProductID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Order Details",
+          "source_column": "OrderID",
+          "target_table": "Orders",
+          "target_column": "OrderID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Orders",
+          "source_column": "ShipVia",
+          "target_table": "Shippers",
+          "target_column": "ShipperID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Orders",
+          "source_column": "CustomerID",
+          "target_table": "Customers",
+          "target_column": "CustomerID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Orders",
+          "source_column": "EmployeeID",
+          "target_table": "Employees",
+          "target_column": "EmployeeID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Products",
+          "source_column": "SupplierID",
+          "target_table": "Suppliers",
+          "target_column": "SupplierID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Products",
+          "source_column": "CategoryID",
+          "target_table": "Categories",
+          "target_column": "CategoryID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Territories",
+          "source_column": "RegionID",
+          "target_table": "Regions",
+          "target_column": "RegionID",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        }
+      ],
+      "inferred_relationships": [],
+      "completeness_status": "complete",
+      "missing_expected_core_tables": [],
+      "empty_tables": [
+        "CustomerCustomerDemo",
+        "CustomerDemographics"
+      ],
+      "tables_without_primary_key": [],
+      "warnings": [
+        "Empty table(s) with 0 rows: ['CustomerCustomerDemo', 'CustomerDemographics']"
+      ]
+    },
+    "chinook": {
+      "dataset_name": "chinook",
+      "source_filename": "chinook.sqlite",
+      "source_path": "research/evaluation/datasets/source/chinook.sqlite",
+      "file_size_bytes": 1007616,
+      "sha256": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "sqlite_version": "3.35.5",
+      "inspected_at": "2026-12-07T14:18:19.536692+00:00",
+      "integrity_check": {
+        "passed": true,
+        "result": [
+          "ok"
+        ]
+      },
+      "foreign_key_check": {
+        "passed": true,
+        "violation_count": 0
+      },
+      "table_count": 11,
+      "table_names": [
+        "Album",
+        "Artist",
+        "Customer",
+        "Employee",
+        "Genre",
+        "Invoice",
+        "InvoiceLine",
+        "MediaType",
+        "Playlist",
+        "PlaylistTrack",
+        "Track"
+      ],
+      "tables": {
+        "Album": {
+          "row_count": 347,
+          "primary_keys": [
+            "AlbumId"
+          ],
+          "columns": [
+            {
+              "name": "AlbumId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Title",
+              "type": "NVARCHAR(160)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ArtistId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Album",
+              "source_column": "ArtistId",
+              "target_table": "Artist",
+              "target_column": "ArtistId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Artist": {
+          "row_count": 275,
+          "primary_keys": [
+            "ArtistId"
+          ],
+          "columns": [
+            {
+              "name": "ArtistId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Customer": {
+          "row_count": 59,
+          "primary_keys": [
+            "CustomerId"
+          ],
+          "columns": [
+            {
+              "name": "CustomerId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "FirstName",
+              "type": "NVARCHAR(40)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "LastName",
+              "type": "NVARCHAR(20)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Company",
+              "type": "NVARCHAR(80)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Address",
+              "type": "NVARCHAR(70)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "City",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "State",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Country",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PostalCode",
+              "type": "NVARCHAR(10)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Phone",
+              "type": "NVARCHAR(24)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Fax",
+              "type": "NVARCHAR(24)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Email",
+              "type": "NVARCHAR(60)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "SupportRepId",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Customer",
+              "source_column": "SupportRepId",
+              "target_table": "Employee",
+              "target_column": "EmployeeId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Employee": {
+          "row_count": 8,
+          "primary_keys": [
+            "EmployeeId"
+          ],
+          "columns": [
+            {
+              "name": "EmployeeId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "LastName",
+              "type": "NVARCHAR(20)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "FirstName",
+              "type": "NVARCHAR(20)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Title",
+              "type": "NVARCHAR(30)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "ReportsTo",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BirthDate",
+              "type": "DATETIME",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "HireDate",
+              "type": "DATETIME",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Address",
+              "type": "NVARCHAR(70)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "City",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "State",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Country",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "PostalCode",
+              "type": "NVARCHAR(10)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Phone",
+              "type": "NVARCHAR(24)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Fax",
+              "type": "NVARCHAR(24)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Email",
+              "type": "NVARCHAR(60)",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Employee",
+              "source_column": "ReportsTo",
+              "target_table": "Employee",
+              "target_column": "EmployeeId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Genre": {
+          "row_count": 25,
+          "primary_keys": [
+            "GenreId"
+          ],
+          "columns": [
+            {
+              "name": "GenreId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Invoice": {
+          "row_count": 412,
+          "primary_keys": [
+            "InvoiceId"
+          ],
+          "columns": [
+            {
+              "name": "InvoiceId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "CustomerId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "InvoiceDate",
+              "type": "DATETIME",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BillingAddress",
+              "type": "NVARCHAR(70)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BillingCity",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BillingState",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BillingCountry",
+              "type": "NVARCHAR(40)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "BillingPostalCode",
+              "type": "NVARCHAR(10)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Total",
+              "type": "NUMERIC(10,2)",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Invoice",
+              "source_column": "CustomerId",
+              "target_table": "Customer",
+              "target_column": "CustomerId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "InvoiceLine": {
+          "row_count": 2240,
+          "primary_keys": [
+            "InvoiceLineId"
+          ],
+          "columns": [
+            {
+              "name": "InvoiceLineId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "InvoiceId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC(10,2)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Quantity",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "InvoiceLine",
+              "source_column": "TrackId",
+              "target_table": "Track",
+              "target_column": "TrackId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "InvoiceLine",
+              "source_column": "InvoiceId",
+              "target_table": "Invoice",
+              "target_column": "InvoiceId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "MediaType": {
+          "row_count": 5,
+          "primary_keys": [
+            "MediaTypeId"
+          ],
+          "columns": [
+            {
+              "name": "MediaTypeId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "Playlist": {
+          "row_count": 18,
+          "primary_keys": [
+            "PlaylistId"
+          ],
+          "columns": [
+            {
+              "name": "PlaylistId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "notnull": false,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": []
+        },
+        "PlaylistTrack": {
+          "row_count": 8715,
+          "primary_keys": [
+            "PlaylistId",
+            "TrackId"
+          ],
+          "columns": [
+            {
+              "name": "PlaylistId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 2
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "PlaylistTrack",
+              "source_column": "TrackId",
+              "target_table": "Track",
+              "target_column": "TrackId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "PlaylistTrack",
+              "source_column": "PlaylistId",
+              "target_table": "Playlist",
+              "target_column": "PlaylistId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        },
+        "Track": {
+          "row_count": 3503,
+          "primary_keys": [
+            "TrackId"
+          ],
+          "columns": [
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 1
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(200)",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "AlbumId",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "MediaTypeId",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "GenreId",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Composer",
+              "type": "NVARCHAR(220)",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Milliseconds",
+              "type": "INTEGER",
+              "notnull": true,
+              "primary_key_order": 0
+            },
+            {
+              "name": "Bytes",
+              "type": "INTEGER",
+              "notnull": false,
+              "primary_key_order": 0
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC(10,2)",
+              "notnull": true,
+              "primary_key_order": 0
+            }
+          ],
+          "declared_foreign_keys": [
+            {
+              "source_table": "Track",
+              "source_column": "MediaTypeId",
+              "target_table": "MediaType",
+              "target_column": "MediaTypeId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Track",
+              "source_column": "GenreId",
+              "target_table": "Genre",
+              "target_column": "GenreId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            },
+            {
+              "source_table": "Track",
+              "source_column": "AlbumId",
+              "target_table": "Album",
+              "target_column": "AlbumId",
+              "relationship_type": "declared_foreign_key",
+              "on_update": "NO ACTION",
+              "on_delete": "NO ACTION"
+            }
+          ]
+        }
+      },
+      "declared_foreign_keys": [
+        {
+          "source_table": "Album",
+          "source_column": "ArtistId",
+          "target_table": "Artist",
+          "target_column": "ArtistId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Customer",
+          "source_column": "SupportRepId",
+          "target_table": "Employee",
+          "target_column": "EmployeeId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Employee",
+          "source_column": "ReportsTo",
+          "target_table": "Employee",
+          "target_column": "EmployeeId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Invoice",
+          "source_column": "CustomerId",
+          "target_table": "Customer",
+          "target_column": "CustomerId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "InvoiceLine",
+          "source_column": "TrackId",
+          "target_table": "Track",
+          "target_column": "TrackId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "InvoiceLine",
+          "source_column": "InvoiceId",
+          "target_table": "Invoice",
+          "target_column": "InvoiceId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "PlaylistTrack",
+          "source_column": "TrackId",
+          "target_table": "Track",
+          "target_column": "TrackId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "PlaylistTrack",
+          "source_column": "PlaylistId",
+          "target_table": "Playlist",
+          "target_column": "PlaylistId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Track",
+          "source_column": "MediaTypeId",
+          "target_table": "MediaType",
+          "target_column": "MediaTypeId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Track",
+          "source_column": "GenreId",
+          "target_table": "Genre",
+          "target_column": "GenreId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        },
+        {
+          "source_table": "Track",
+          "source_column": "AlbumId",
+          "target_table": "Album",
+          "target_column": "AlbumId",
+          "relationship_type": "declared_foreign_key",
+          "on_update": "NO ACTION",
+          "on_delete": "NO ACTION"
+        }
+      ],
+      "inferred_relationships": [],
+      "completeness_status": "complete",
+      "missing_expected_core_tables": [],
+      "empty_tables": [],
+      "tables_without_primary_key": [],
+      "warnings": []
+    }
+  }
+}

@@ -1,0 +1,709 @@
+[
+  {
+    "vector_id": 0,
+    "type": "table",
+    "table": "Categories",
+    "column": null,
+    "text_preview": "Table: Categories. Description: . Business Domain: . Aliases: None. Columns: CategoryID (INTEGER PK, attribute); CategoryName (TEXT, attribu"
+  },
+  {
+    "vector_id": 1,
+    "type": "column",
+    "table": "Categories",
+    "column": "CategoryID",
+    "text_preview": "Column: Categories.CategoryID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 2,
+    "type": "column",
+    "table": "Categories",
+    "column": "CategoryName",
+    "text_preview": "Column: Categories.CategoryName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 3,
+    "type": "column",
+    "table": "Categories",
+    "column": "Description",
+    "text_preview": "Column: Categories.Description. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 4,
+    "type": "column",
+    "table": "Categories",
+    "column": "Picture",
+    "text_preview": "Column: Categories.Picture. Type: BLOB. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 5,
+    "type": "table",
+    "table": "CustomerCustomerDemo",
+    "column": null,
+    "text_preview": "Table: CustomerCustomerDemo. Description: . Business Domain: . Aliases: None. Columns: CustomerID (TEXT PK FK, attribute); CustomerTypeID (T"
+  },
+  {
+    "vector_id": 6,
+    "type": "column",
+    "table": "CustomerCustomerDemo",
+    "column": "CustomerID",
+    "text_preview": "Column: CustomerCustomerDemo.CustomerID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Custom"
+  },
+  {
+    "vector_id": 7,
+    "type": "column",
+    "table": "CustomerCustomerDemo",
+    "column": "CustomerTypeID",
+    "text_preview": "Column: CustomerCustomerDemo.CustomerTypeID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Cu"
+  },
+  {
+    "vector_id": 8,
+    "type": "table",
+    "table": "CustomerDemographics",
+    "column": null,
+    "text_preview": "Table: CustomerDemographics. Description: . Business Domain: . Aliases: None. Columns: CustomerTypeID (TEXT PK, attribute); CustomerDesc (TE"
+  },
+  {
+    "vector_id": 9,
+    "type": "column",
+    "table": "CustomerDemographics",
+    "column": "CustomerTypeID",
+    "text_preview": "Column: CustomerDemographics.CustomerTypeID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Valu"
+  },
+  {
+    "vector_id": 10,
+    "type": "column",
+    "table": "CustomerDemographics",
+    "column": "CustomerDesc",
+    "text_preview": "Column: CustomerDemographics.CustomerDesc. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Val"
+  },
+  {
+    "vector_id": 11,
+    "type": "table",
+    "table": "Customers",
+    "column": null,
+    "text_preview": "Table: Customers. Description: . Business Domain: . Aliases: None. Columns: CustomerID (TEXT PK, attribute); CompanyName (TEXT, attribute); "
+  },
+  {
+    "vector_id": 12,
+    "type": "column",
+    "table": "Customers",
+    "column": "CustomerID",
+    "text_preview": "Column: Customers.CustomerID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 13,
+    "type": "column",
+    "table": "Customers",
+    "column": "CompanyName",
+    "text_preview": "Column: Customers.CompanyName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 14,
+    "type": "column",
+    "table": "Customers",
+    "column": "ContactName",
+    "text_preview": "Column: Customers.ContactName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 15,
+    "type": "column",
+    "table": "Customers",
+    "column": "ContactTitle",
+    "text_preview": "Column: Customers.ContactTitle. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 16,
+    "type": "column",
+    "table": "Customers",
+    "column": "Address",
+    "text_preview": "Column: Customers.Address. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 17,
+    "type": "column",
+    "table": "Customers",
+    "column": "City",
+    "text_preview": "Column: Customers.City. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 18,
+    "type": "column",
+    "table": "Customers",
+    "column": "Region",
+    "text_preview": "Column: Customers.Region. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top "
+  },
+  {
+    "vector_id": 19,
+    "type": "column",
+    "table": "Customers",
+    "column": "PostalCode",
+    "text_preview": "Column: Customers.PostalCode. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 20,
+    "type": "column",
+    "table": "Customers",
+    "column": "Country",
+    "text_preview": "Column: Customers.Country. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 21,
+    "type": "column",
+    "table": "Customers",
+    "column": "Phone",
+    "text_preview": "Column: Customers.Phone. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 22,
+    "type": "column",
+    "table": "Customers",
+    "column": "Fax",
+    "text_preview": "Column: Customers.Fax. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fre"
+  },
+  {
+    "vector_id": 23,
+    "type": "table",
+    "table": "EmployeeTerritories",
+    "column": null,
+    "text_preview": "Table: EmployeeTerritories. Description: . Business Domain: . Aliases: None. Columns: EmployeeID (INTEGER PK FK, attribute); TerritoryID (TE"
+  },
+  {
+    "vector_id": 24,
+    "type": "column",
+    "table": "EmployeeTerritories",
+    "column": "EmployeeID",
+    "text_preview": "Column: EmployeeTerritories.EmployeeID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Empl"
+  },
+  {
+    "vector_id": 25,
+    "type": "column",
+    "table": "EmployeeTerritories",
+    "column": "TerritoryID",
+    "text_preview": "Column: EmployeeTerritories.TerritoryID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Territ"
+  },
+  {
+    "vector_id": 26,
+    "type": "table",
+    "table": "Employees",
+    "column": null,
+    "text_preview": "Table: Employees. Description: . Business Domain: . Aliases: None. Columns: EmployeeID (INTEGER PK, attribute); LastName (TEXT, attribute); "
+  },
+  {
+    "vector_id": 27,
+    "type": "column",
+    "table": "Employees",
+    "column": "EmployeeID",
+    "text_preview": "Column: Employees.EmployeeID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 28,
+    "type": "column",
+    "table": "Employees",
+    "column": "LastName",
+    "text_preview": "Column: Employees.LastName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 29,
+    "type": "column",
+    "table": "Employees",
+    "column": "FirstName",
+    "text_preview": "Column: Employees.FirstName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 30,
+    "type": "column",
+    "table": "Employees",
+    "column": "Title",
+    "text_preview": "Column: Employees.Title. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 31,
+    "type": "column",
+    "table": "Employees",
+    "column": "TitleOfCourtesy",
+    "text_preview": "Column: Employees.TitleOfCourtesy. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 32,
+    "type": "column",
+    "table": "Employees",
+    "column": "BirthDate",
+    "text_preview": "Column: Employees.BirthDate. Type: DATE. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 33,
+    "type": "column",
+    "table": "Employees",
+    "column": "HireDate",
+    "text_preview": "Column: Employees.HireDate. Type: DATE. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 34,
+    "type": "column",
+    "table": "Employees",
+    "column": "Address",
+    "text_preview": "Column: Employees.Address. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 35,
+    "type": "column",
+    "table": "Employees",
+    "column": "City",
+    "text_preview": "Column: Employees.City. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 36,
+    "type": "column",
+    "table": "Employees",
+    "column": "Region",
+    "text_preview": "Column: Employees.Region. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top "
+  },
+  {
+    "vector_id": 37,
+    "type": "column",
+    "table": "Employees",
+    "column": "PostalCode",
+    "text_preview": "Column: Employees.PostalCode. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 38,
+    "type": "column",
+    "table": "Employees",
+    "column": "Country",
+    "text_preview": "Column: Employees.Country. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 39,
+    "type": "column",
+    "table": "Employees",
+    "column": "HomePhone",
+    "text_preview": "Column: Employees.HomePhone. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 40,
+    "type": "column",
+    "table": "Employees",
+    "column": "Extension",
+    "text_preview": "Column: Employees.Extension. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 41,
+    "type": "column",
+    "table": "Employees",
+    "column": "Photo",
+    "text_preview": "Column: Employees.Photo. Type: BLOB. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 42,
+    "type": "column",
+    "table": "Employees",
+    "column": "Notes",
+    "text_preview": "Column: Employees.Notes. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 43,
+    "type": "column",
+    "table": "Employees",
+    "column": "ReportsTo",
+    "text_preview": "Column: Employees.ReportsTo. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Employees.EmployeeID. Aliase"
+  },
+  {
+    "vector_id": 44,
+    "type": "column",
+    "table": "Employees",
+    "column": "PhotoPath",
+    "text_preview": "Column: Employees.PhotoPath. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. T"
+  },
+  {
+    "vector_id": 45,
+    "type": "table",
+    "table": "Order Details",
+    "column": null,
+    "text_preview": "Table: Order Details. Description: . Business Domain: . Aliases: None. Columns: OrderID (INTEGER PK FK, attribute); ProductID (INTEGER PK FK"
+  },
+  {
+    "vector_id": 46,
+    "type": "column",
+    "table": "Order Details",
+    "column": "OrderID",
+    "text_preview": "Column: Order Details.OrderID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Orders.OrderI"
+  },
+  {
+    "vector_id": 47,
+    "type": "column",
+    "table": "Order Details",
+    "column": "ProductID",
+    "text_preview": "Column: Order Details.ProductID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key, Foreign Key referencing Products.Pr"
+  },
+  {
+    "vector_id": 48,
+    "type": "column",
+    "table": "Order Details",
+    "column": "UnitPrice",
+    "text_preview": "Column: Order Details.UnitPrice. Type: NUMERIC. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [N"
+  },
+  {
+    "vector_id": 49,
+    "type": "column",
+    "table": "Order Details",
+    "column": "Quantity",
+    "text_preview": "Column: Order Details.Quantity. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 50,
+    "type": "column",
+    "table": "Order Details",
+    "column": "Discount",
+    "text_preview": "Column: Order Details.Discount. Type: REAL. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 51,
+    "type": "table",
+    "table": "Orders",
+    "column": null,
+    "text_preview": "Table: Orders. Description: . Business Domain: . Aliases: None. Columns: OrderID (INTEGER PK, attribute); CustomerID (TEXT FK, attribute); E"
+  },
+  {
+    "vector_id": 52,
+    "type": "column",
+    "table": "Orders",
+    "column": "OrderID",
+    "text_preview": "Column: Orders.OrderID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 53,
+    "type": "column",
+    "table": "Orders",
+    "column": "CustomerID",
+    "text_preview": "Column: Orders.CustomerID. Type: TEXT. Description: . Role: attribute. Key Status: Foreign Key referencing Customers.CustomerID. Aliases: No"
+  },
+  {
+    "vector_id": 54,
+    "type": "column",
+    "table": "Orders",
+    "column": "EmployeeID",
+    "text_preview": "Column: Orders.EmployeeID. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Employees.EmployeeID. Aliases:"
+  },
+  {
+    "vector_id": 55,
+    "type": "column",
+    "table": "Orders",
+    "column": "OrderDate",
+    "text_preview": "Column: Orders.OrderDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 56,
+    "type": "column",
+    "table": "Orders",
+    "column": "RequiredDate",
+    "text_preview": "Column: Orders.RequiredDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None"
+  },
+  {
+    "vector_id": 57,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShippedDate",
+    "text_preview": "Column: Orders.ShippedDate. Type: DATETIME. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 58,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipVia",
+    "text_preview": "Column: Orders.ShipVia. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Shippers.ShipperID. Aliases: None"
+  },
+  {
+    "vector_id": 59,
+    "type": "column",
+    "table": "Orders",
+    "column": "Freight",
+    "text_preview": "Column: Orders.Freight. Type: NUMERIC. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 60,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipName",
+    "text_preview": "Column: Orders.ShipName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 61,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipAddress",
+    "text_preview": "Column: Orders.ShipAddress. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 62,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipCity",
+    "text_preview": "Column: Orders.ShipCity. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 63,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipRegion",
+    "text_preview": "Column: Orders.ShipRegion. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 64,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipPostalCode",
+    "text_preview": "Column: Orders.ShipPostalCode. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 65,
+    "type": "column",
+    "table": "Orders",
+    "column": "ShipCountry",
+    "text_preview": "Column: Orders.ShipCountry. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 66,
+    "type": "table",
+    "table": "Products",
+    "column": null,
+    "text_preview": "Table: Products. Description: . Business Domain: . Aliases: None. Columns: ProductID (INTEGER PK, attribute); ProductName (TEXT, attribute);"
+  },
+  {
+    "vector_id": 67,
+    "type": "column",
+    "table": "Products",
+    "column": "ProductID",
+    "text_preview": "Column: Products.ProductID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 68,
+    "type": "column",
+    "table": "Products",
+    "column": "ProductName",
+    "text_preview": "Column: Products.ProductName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 69,
+    "type": "column",
+    "table": "Products",
+    "column": "SupplierID",
+    "text_preview": "Column: Products.SupplierID. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Suppliers.SupplierID. Aliase"
+  },
+  {
+    "vector_id": 70,
+    "type": "column",
+    "table": "Products",
+    "column": "CategoryID",
+    "text_preview": "Column: Products.CategoryID. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Categories.CategoryID. Alias"
+  },
+  {
+    "vector_id": 71,
+    "type": "column",
+    "table": "Products",
+    "column": "QuantityPerUnit",
+    "text_preview": "Column: Products.QuantityPerUnit. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 72,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitPrice",
+    "text_preview": "Column: Products.UnitPrice. Type: NUMERIC. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 73,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitsInStock",
+    "text_preview": "Column: Products.UnitsInStock. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 74,
+    "type": "column",
+    "table": "Products",
+    "column": "UnitsOnOrder",
+    "text_preview": "Column: Products.UnitsOnOrder. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 75,
+    "type": "column",
+    "table": "Products",
+    "column": "ReorderLevel",
+    "text_preview": "Column: Products.ReorderLevel. Type: INTEGER. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [Non"
+  },
+  {
+    "vector_id": 76,
+    "type": "column",
+    "table": "Products",
+    "column": "Discontinued",
+    "text_preview": "Column: Products.Discontinued. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 77,
+    "type": "table",
+    "table": "Regions",
+    "column": null,
+    "text_preview": "Table: Regions. Description: . Business Domain: . Aliases: None. Columns: RegionID (INTEGER PK, attribute); RegionDescription (TEXT, attribu"
+  },
+  {
+    "vector_id": 78,
+    "type": "column",
+    "table": "Regions",
+    "column": "RegionID",
+    "text_preview": "Column: Regions.RegionID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. Top "
+  },
+  {
+    "vector_id": 79,
+    "type": "column",
+    "table": "Regions",
+    "column": "RegionDescription",
+    "text_preview": "Column: Regions.RegionDescription. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [No"
+  },
+  {
+    "vector_id": 80,
+    "type": "table",
+    "table": "Shippers",
+    "column": null,
+    "text_preview": "Table: Shippers. Description: . Business Domain: . Aliases: None. Columns: ShipperID (INTEGER PK, attribute); CompanyName (TEXT, attribute);"
+  },
+  {
+    "vector_id": 81,
+    "type": "column",
+    "table": "Shippers",
+    "column": "ShipperID",
+    "text_preview": "Column: Shippers.ShipperID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 82,
+    "type": "column",
+    "table": "Shippers",
+    "column": "CompanyName",
+    "text_preview": "Column: Shippers.CompanyName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 83,
+    "type": "column",
+    "table": "Shippers",
+    "column": "Phone",
+    "text_preview": "Column: Shippers.Phone. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 84,
+    "type": "table",
+    "table": "Suppliers",
+    "column": null,
+    "text_preview": "Table: Suppliers. Description: . Business Domain: . Aliases: None. Columns: SupplierID (INTEGER PK, attribute); CompanyName (TEXT, attribute"
+  },
+  {
+    "vector_id": 85,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "SupplierID",
+    "text_preview": "Column: Suppliers.SupplierID. Type: INTEGER. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 86,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "CompanyName",
+    "text_preview": "Column: Suppliers.CompanyName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 87,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "ContactName",
+    "text_preview": "Column: Suppliers.ContactName. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]."
+  },
+  {
+    "vector_id": 88,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "ContactTitle",
+    "text_preview": "Column: Suppliers.ContactTitle. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]"
+  },
+  {
+    "vector_id": 89,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Address",
+    "text_preview": "Column: Suppliers.Address. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 90,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "City",
+    "text_preview": "Column: Suppliers.City. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fr"
+  },
+  {
+    "vector_id": 91,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Region",
+    "text_preview": "Column: Suppliers.Region. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top "
+  },
+  {
+    "vector_id": 92,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "PostalCode",
+    "text_preview": "Column: Suppliers.PostalCode. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 93,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Country",
+    "text_preview": "Column: Suppliers.Country. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top"
+  },
+  {
+    "vector_id": 94,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Phone",
+    "text_preview": "Column: Suppliers.Phone. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top F"
+  },
+  {
+    "vector_id": 95,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "Fax",
+    "text_preview": "Column: Suppliers.Fax. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. Top Fre"
+  },
+  {
+    "vector_id": 96,
+    "type": "column",
+    "table": "Suppliers",
+    "column": "HomePage",
+    "text_preview": "Column: Suppliers.HomePage. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Values: [None]. To"
+  },
+  {
+    "vector_id": 97,
+    "type": "table",
+    "table": "Territories",
+    "column": null,
+    "text_preview": "Table: Territories. Description: . Business Domain: . Aliases: None. Columns: TerritoryID (TEXT PK, attribute); TerritoryDescription (TEXT, "
+  },
+  {
+    "vector_id": 98,
+    "type": "column",
+    "table": "Territories",
+    "column": "TerritoryID",
+    "text_preview": "Column: Territories.TerritoryID. Type: TEXT. Description: . Role: attribute. Key Status: Primary Key. Aliases: None. Sample Values: [None]. "
+  },
+  {
+    "vector_id": 99,
+    "type": "column",
+    "table": "Territories",
+    "column": "TerritoryDescription",
+    "text_preview": "Column: Territories.TerritoryDescription. Type: TEXT. Description: . Role: attribute. Key Status: Regular column. Aliases: None. Sample Valu"
+  },
+  {
+    "vector_id": 100,
+    "type": "column",
+    "table": "Territories",
+    "column": "RegionID",
+    "text_preview": "Column: Territories.RegionID. Type: INTEGER. Description: . Role: attribute. Key Status: Foreign Key referencing Regions.RegionID. Aliases: "
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "framework_version": "1.0.0",
+  "datasets": ["northwind", "chinook"],
+  "configurations": ["A", "B", "C", "D"],
+  "llm": {
+    "model_name": "qwen3.5:4b",
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "num_predict": 256,
+    "timeout_seconds": 90
+  },
+  "retrieval": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "faiss_index_type": "IndexFlatIP",
+    "top_k": 8,
+    "expand_relationships": true
+  },
+  "validation_and_correction": {
+    "sqlglot_dialect": "sqlite",
+    "max_retries": 2
+  },
+  "execution": {
+    "read_only": true,
+    "sql_timeout_seconds": 5.0,
+    "max_rows": 500
+  },
+  "comparison": {
+    "numeric_tolerance": 1e-4,
+    "case_insensitive_columns": true
+  },
+  "pilot": {
+    "questions_per_dataset": 5,
+    "difficulty_targets": {
+      "easy": 2,
+      "medium": 2,
+      "hard": 1
+    }
+  }
+}
