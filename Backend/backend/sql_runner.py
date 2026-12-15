@@ -1,14 +1,34 @@
 import re
 import sqlite3
-from typing import Any, Dict, List
+import time
+from pathlib import Path
+from typing import Any, Dict, List, Optional
 
 DB_PATH = "database.sqlite"
 FORBIDDEN = ("INSERT", "UPDATE", "DELETE", "DROP", "ALTER", "TRUNCATE", "CREATE", "ATTACH")
 
 
-def _get_db_tables() -> List[str]:
+def _open_sqlite_connection(db_path: str, read_only: bool = True, timeout_seconds: Optional[float] = None) -> sqlite3.Connection:
+    if read_only:
+        resolved = Path(db_path).resolve()
+        conn = sqlite3.connect(f"file:{resolved.as_posix()}?mode=ro", uri=True)
+        conn.execute("PRAGMA query_only = ON;")
+    else:
+        conn = sqlite3.connect(db_path)
+    if timeout_seconds is not None and timeout_seconds > 0:
+        deadline = time.monotonic() + timeout_seconds
+
+        def _progress_handler() -> int:
+            return 1 if time.monotonic() > deadline else 0
+
+        conn.set_progress_handler(_progress_handler, 10000)
+    return conn
+
+
+def _get_db_tables(db_path: Optional[str] = None) -> List[str]:
+    target_db = db_path or DB_PATH
     try:
-        conn = sqlite3.connect(DB_PATH)
+        conn = _open_sqlite_connection(target_db, read_only=True)
         cur = conn.cursor()
         cur.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%';")
         names = [row[0] for row in cur.fetchall()]
@@ -18,7 +38,7 @@ def _get_db_tables() -> List[str]:
         return []
 
 
-def extract_queried_tables(sql: str) -> List[str]:
+def extract_queried_tables(sql: str, db_path: Optional[str] = None) -> List[str]:
     """Extract table names referenced by FROM/JOIN and validate against actual DB tables."""
     normalized_sql = _normalize_sql(sql)
     if not normalized_sql:
@@ -39,7 +59,7 @@ def extract_queried_tables(sql: str) -> List[str]:
     if not candidates:
         return []
 
-    existing_tables = {name.lower(): name for name in _get_db_tables()}
+    existing_tables = {name.lower(): name for name in _get_db_tables(db_path=db_path)}
     deduped = []
     seen = set()
     for token in candidates:
@@ -72,9 +92,16 @@ def _is_read_only_sql(sql: str) -> bool:
     return not any(keyword in upper_sql for keyword in FORBIDDEN)
 
 
-def execute_read_only_sql(sql: str, max_rows: int = 200) -> Dict[str, Any]:
+def execute_read_only_sql(
+    sql: str,
+    max_rows: int = 200,
+    db_path: Optional[str] = None,
+    read_only: bool = True,
+    timeout_seconds: Optional[float] = None,
+) -> Dict[str, Any]:
+    target_db = db_path or DB_PATH
     normalized_sql = _normalize_sql(sql)
-    queried_tables = extract_queried_tables(normalized_sql)
+    queried_tables = extract_queried_tables(normalized_sql, db_path=target_db)
 
     if not normalized_sql:
         return {
@@ -101,7 +128,7 @@ def execute_read_only_sql(sql: str, max_rows: int = 200) -> Dict[str, Any]:
         }
 
     try:
-        conn = sqlite3.connect(DB_PATH)
+        conn = _open_sqlite_connection(target_db, read_only=read_only, timeout_seconds=timeout_seconds)
         conn.row_factory = sqlite3.Row
         cur = conn.cursor()
         cur.execute(normalized_sql)

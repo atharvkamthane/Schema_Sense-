@@ -1,0 +1,30 @@
+{
+  "metadata_version": "1.0.0",
+  "metadata_generated_at": "2026-12-07T15:03:02.713515+00:00",
+  "database_fingerprint": {
+    "mtime": 1796655782.6155179,
+    "size_bytes": 757760,
+    "table_count": 13,
+    "tables": [
+      "Categories",
+      "CustomerCustomerDemo",
+      "CustomerDemographics",
+      "Customers",
+      "EmployeeTerritories",
+      "Employees",
+      "Order Details",
+      "Orders",
+      "Products",
+      "Regions",
+      "Shippers",
+      "Suppliers",
+      "Territories"
+    ]
+  },
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "vector_count": 101,
+  "table_vector_count": 13,
+  "column_vector_count": 88,
+  "built_at": "2026-12-07T15:03:05.304369+00:00"
+}

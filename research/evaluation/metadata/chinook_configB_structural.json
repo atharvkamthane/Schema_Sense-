@@ -1,0 +1,650 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-07T14:36:50.501312+00:00",
+  "generator": "structural_retrieval.py",
+  "model": "structural_only",
+  "database_file": "chinook.sqlite",
+  "database_fingerprint": {
+    "mtime": 1796652471.2412703,
+    "size_bytes": 1007616,
+    "table_count": 11,
+    "tables": [
+      "Album",
+      "Artist",
+      "Customer",
+      "Employee",
+      "Genre",
+      "Invoice",
+      "InvoiceLine",
+      "MediaType",
+      "Playlist",
+      "PlaylistTrack",
+      "Track"
+    ]
+  },
+  "table_count": 11,
+  "tables": {
+    "Album": {
+      "observed": {
+        "row_count": 347,
+        "columns": {
+          "AlbumId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Title": {
+            "type": "NVARCHAR(160)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ArtistId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Artist.ArtistId"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Album",
+            "source_col": "ArtistId",
+            "target_table": "Artist",
+            "target_col": "ArtistId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Artist": {
+      "observed": {
+        "row_count": 275,
+        "columns": {
+          "ArtistId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Name": {
+            "type": "NVARCHAR(120)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Customer": {
+      "observed": {
+        "row_count": 59,
+        "columns": {
+          "CustomerId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "FirstName": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "LastName": {
+            "type": "NVARCHAR(20)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Company": {
+            "type": "NVARCHAR(80)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Address": {
+            "type": "NVARCHAR(70)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "City": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "State": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Country": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "type": "NVARCHAR(10)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Phone": {
+            "type": "NVARCHAR(24)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Fax": {
+            "type": "NVARCHAR(24)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Email": {
+            "type": "NVARCHAR(60)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "SupportRepId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Employee.EmployeeId"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Customer",
+            "source_col": "SupportRepId",
+            "target_table": "Employee",
+            "target_col": "EmployeeId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Employee": {
+      "observed": {
+        "row_count": 8,
+        "columns": {
+          "EmployeeId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "LastName": {
+            "type": "NVARCHAR(20)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "FirstName": {
+            "type": "NVARCHAR(20)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Title": {
+            "type": "NVARCHAR(30)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ReportsTo": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Employee.EmployeeId"
+          },
+          "BirthDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "HireDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Address": {
+            "type": "NVARCHAR(70)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "City": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "State": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Country": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "type": "NVARCHAR(10)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Phone": {
+            "type": "NVARCHAR(24)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Fax": {
+            "type": "NVARCHAR(24)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Email": {
+            "type": "NVARCHAR(60)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Employee",
+            "source_col": "ReportsTo",
+            "target_table": "Employee",
+            "target_col": "EmployeeId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Genre": {
+      "observed": {
+        "row_count": 25,
+        "columns": {
+          "GenreId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Name": {
+            "type": "NVARCHAR(120)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Invoice": {
+      "observed": {
+        "row_count": 412,
+        "columns": {
+          "InvoiceId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CustomerId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Customer.CustomerId"
+          },
+          "InvoiceDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BillingAddress": {
+            "type": "NVARCHAR(70)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BillingCity": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BillingState": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BillingCountry": {
+            "type": "NVARCHAR(40)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BillingPostalCode": {
+            "type": "NVARCHAR(10)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Total": {
+            "type": "NUMERIC(10,2)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Invoice",
+            "source_col": "CustomerId",
+            "target_table": "Customer",
+            "target_col": "CustomerId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "InvoiceLine": {
+      "observed": {
+        "row_count": 2240,
+        "columns": {
+          "InvoiceLineId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "InvoiceId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Invoice.InvoiceId"
+          },
+          "TrackId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Track.TrackId"
+          },
+          "UnitPrice": {
+            "type": "NUMERIC(10,2)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Quantity": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "InvoiceLine",
+            "source_col": "TrackId",
+            "target_table": "Track",
+            "target_col": "TrackId",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "InvoiceLine",
+            "source_col": "InvoiceId",
+            "target_table": "Invoice",
+            "target_col": "InvoiceId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "MediaType": {
+      "observed": {
+        "row_count": 5,
+        "columns": {
+          "MediaTypeId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Name": {
+            "type": "NVARCHAR(120)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Playlist": {
+      "observed": {
+        "row_count": 18,
+        "columns": {
+          "PlaylistId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Name": {
+            "type": "NVARCHAR(120)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "PlaylistTrack": {
+      "observed": {
+        "row_count": 8715,
+        "columns": {
+          "PlaylistId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Playlist.PlaylistId"
+          },
+          "TrackId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Track.TrackId"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "PlaylistTrack",
+            "source_col": "TrackId",
+            "target_table": "Track",
+            "target_col": "TrackId",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "PlaylistTrack",
+            "source_col": "PlaylistId",
+            "target_table": "Playlist",
+            "target_col": "PlaylistId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Track": {
+      "observed": {
+        "row_count": 3503,
+        "columns": {
+          "TrackId": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Name": {
+            "type": "NVARCHAR(200)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "AlbumId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Album.AlbumId"
+          },
+          "MediaTypeId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "MediaType.MediaTypeId"
+          },
+          "GenreId": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Genre.GenreId"
+          },
+          "Composer": {
+            "type": "NVARCHAR(220)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Milliseconds": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Bytes": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "UnitPrice": {
+            "type": "NUMERIC(10,2)",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Track",
+            "source_col": "MediaTypeId",
+            "target_table": "MediaType",
+            "target_col": "MediaTypeId",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Track",
+            "source_col": "GenreId",
+            "target_table": "Genre",
+            "target_col": "GenreId",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Track",
+            "source_col": "AlbumId",
+            "target_table": "Album",
+            "target_col": "AlbumId",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-07T14:27:49.770388+00:00",
+  "generator": "structural_retrieval.py",
+  "model": "structural_only",
+  "database_file": "northwind.sqlite",
+  "database_fingerprint": {
+    "mtime": 1796652451.7675107,
+    "size_bytes": 602112,
+    "table_count": 13,
+    "tables": [
+      "Categories",
+      "CustomerCustomerDemo",
+      "CustomerDemographics",
+      "Customers",
+      "EmployeeTerritories",
+      "Employees",
+      "Order Details",
+      "Orders",
+      "Products",
+      "Regions",
+      "Shippers",
+      "Suppliers",
+      "Territories"
+    ]
+  },
+  "table_count": 13,
+  "tables": {
+    "Categories": {
+      "observed": {
+        "row_count": 8,
+        "columns": {
+          "CategoryID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CategoryName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Description": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Picture": {
+            "type": "BLOB",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "CustomerCustomerDemo": {
+      "observed": {
+        "row_count": 0,
+        "columns": {
+          "CustomerID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Customers.CustomerID"
+          },
+          "CustomerTypeID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "CustomerDemographics.CustomerTypeID"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "CustomerCustomerDemo",
+            "source_col": "CustomerTypeID",
+            "target_table": "CustomerDemographics",
+            "target_col": "CustomerTypeID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "CustomerCustomerDemo",
+            "source_col": "CustomerID",
+            "target_table": "Customers",
+            "target_col": "CustomerID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "CustomerDemographics": {
+      "observed": {
+        "row_count": 0,
+        "columns": {
+          "CustomerTypeID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CustomerDesc": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Customers": {
+      "observed": {
+        "row_count": 93,
+        "columns": {
+          "CustomerID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ContactName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ContactTitle": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Address": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "City": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Region": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Country": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Phone": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Fax": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "EmployeeTerritories": {
+      "observed": {
+        "row_count": 49,
+        "columns": {
+          "EmployeeID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "TerritoryID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Territories.TerritoryID"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "EmployeeTerritories",
+            "source_col": "TerritoryID",
+            "target_table": "Territories",
+            "target_col": "TerritoryID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "EmployeeTerritories",
+            "source_col": "EmployeeID",
+            "target_table": "Employees",
+            "target_col": "EmployeeID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Employees": {
+      "observed": {
+        "row_count": 9,
+        "columns": {
+          "EmployeeID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "LastName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "FirstName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Title": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "TitleOfCourtesy": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "BirthDate": {
+            "type": "DATE",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "HireDate": {
+            "type": "DATE",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Address": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "City": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Region": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Country": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "HomePhone": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Extension": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Photo": {
+            "type": "BLOB",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Notes": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ReportsTo": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "PhotoPath": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Employees",
+            "source_col": "ReportsTo",
+            "target_table": "Employees",
+            "target_col": "EmployeeID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Order Details": {
+      "observed": {
+        "row_count": 2155,
+        "columns": {
+          "OrderID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Orders.OrderID"
+          },
+          "ProductID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": true,
+            "fk_reference": "Products.ProductID"
+          },
+          "UnitPrice": {
+            "type": "NUMERIC",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Quantity": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Discount": {
+            "type": "REAL",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Order Details",
+            "source_col": "ProductID",
+            "target_table": "Products",
+            "target_col": "ProductID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Order Details",
+            "source_col": "OrderID",
+            "target_table": "Orders",
+            "target_col": "OrderID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Orders": {
+      "observed": {
+        "row_count": 830,
+        "columns": {
+          "OrderID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CustomerID": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Customers.CustomerID"
+          },
+          "EmployeeID": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Employees.EmployeeID"
+          },
+          "OrderDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "RequiredDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShippedDate": {
+            "type": "DATETIME",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipVia": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Shippers.ShipperID"
+          },
+          "Freight": {
+            "type": "NUMERIC",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipAddress": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipCity": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipRegion": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipPostalCode": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ShipCountry": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Orders",
+            "source_col": "ShipVia",
+            "target_table": "Shippers",
+            "target_col": "ShipperID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Orders",
+            "source_col": "CustomerID",
+            "target_table": "Customers",
+            "target_col": "CustomerID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Orders",
+            "source_col": "EmployeeID",
+            "target_table": "Employees",
+            "target_col": "EmployeeID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Products": {
+      "observed": {
+        "row_count": 77,
+        "columns": {
+          "ProductID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ProductName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "SupplierID": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Suppliers.SupplierID"
+          },
+          "CategoryID": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Categories.CategoryID"
+          },
+          "QuantityPerUnit": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "UnitPrice": {
+            "type": "NUMERIC",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "UnitsInStock": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "UnitsOnOrder": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ReorderLevel": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Discontinued": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Products",
+            "source_col": "SupplierID",
+            "target_table": "Suppliers",
+            "target_col": "SupplierID",
+            "type": "foreign_key"
+          },
+          {
+            "source_table": "Products",
+            "source_col": "CategoryID",
+            "target_table": "Categories",
+            "target_col": "CategoryID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Regions": {
+      "observed": {
+        "row_count": 4,
+        "columns": {
+          "RegionID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "RegionDescription": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Shippers": {
+      "observed": {
+        "row_count": 3,
+        "columns": {
+          "ShipperID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Phone": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Suppliers": {
+      "observed": {
+        "row_count": 29,
+        "columns": {
+          "SupplierID": {
+            "type": "INTEGER",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "CompanyName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ContactName": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "ContactTitle": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Address": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "City": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Region": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "PostalCode": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Country": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Phone": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "Fax": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "HomePage": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          }
+        },
+        "relationships": []
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    },
+    "Territories": {
+      "observed": {
+        "row_count": 53,
+        "columns": {
+          "TerritoryID": {
+            "type": "TEXT",
+            "is_pk": true,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "TerritoryDescription": {
+            "type": "TEXT",
+            "is_pk": false,
+            "is_fk": false,
+            "fk_reference": null
+          },
+          "RegionID": {
+            "type": "INTEGER",
+            "is_pk": false,
+            "is_fk": true,
+            "fk_reference": "Regions.RegionID"
+          }
+        },
+        "relationships": [
+          {
+            "source_table": "Territories",
+            "source_col": "RegionID",
+            "target_table": "Regions",
+            "target_col": "RegionID",
+            "type": "foreign_key"
+          }
+        ]
+      },
+      "generated": {
+        "table_description": "",
+        "business_domain": "",
+        "semantic_aliases": [],
+        "columns": {}
+      }
+    }
+  }
+}

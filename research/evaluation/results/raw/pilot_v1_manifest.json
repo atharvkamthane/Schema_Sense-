@@ -1,0 +1,125 @@
+{
+  "run_id": "pilot_v1",
+  "timestamp_utc": "2026-12-07T14:43:02.373647+00:00",
+  "pilot_mode": true,
+  "disable_correction": false,
+  "approved_only": false,
+  "git_commit_hash": "77ce105e3c0f433dda165194ea0a1d1255f905ce",
+  "git_branch": "research/nl2sql-evaluation",
+  "datasets": [
+    "northwind",
+    "chinook"
+  ],
+  "configurations": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "source_database_hashes_before": {
+    "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+  },
+  "source_database_hashes_after": {
+    "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20"
+  },
+  "source_hashes_unchanged": true,
+  "working_database_hashes": {
+    "northwind": "279b34136771aee75d802094b3329515a2b01da65d2a20a4a9e3b58c29b4fd20",
+    "chinook": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15"
+  },
+  "question_set_hashes": {
+    "northwind": "6081e9e9a27033b1f54eb1163cf10fc28c4c63cc0f9de38e9c542c67472c4db8",
+    "chinook": "474571e584d5d7b14ab75980f30fce87990ae44c692161c805e60d95be60c4d9"
+  },
+  "model_name": "qwen3.5:4b",
+  "ollama_version": "ollama version is 0.24.0",
+  "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "faiss_index_type": "IndexFlatIP",
+  "top_k": 8,
+  "sqlglot_version": "30.17.0",
+  "max_retries": 2,
+  "generation_temperature": 0.0,
+  "numeric_tolerance": 0.0001,
+  "evaluation_script_version": "1.0.0",
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.10.0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "ram_total_gb": 15.7
+  },
+  "preparation_summaries": {
+    "northwind_A": {
+      "config_id": "A",
+      "metadata_generation_time_ms": 3.367,
+      "index_build_time_ms": 0.0,
+      "metadata_file_path": null,
+      "metadata_file_hash": null,
+      "cached": false
+    },
+    "northwind_B": {
+      "config_id": "B",
+      "metadata_generation_time_ms": 1.14,
+      "index_build_time_ms": 49.682,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configB_structural.json",
+      "metadata_file_hash": "b739dd959255cf611e77356163eb2affe3feb30b0b3bf9626275a10a73751cb0",
+      "cached": true
+    },
+    "northwind_C": {
+      "config_id": "C",
+      "metadata_generation_time_ms": 264.332,
+      "index_build_time_ms": 2367.046,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configC_deterministic.json",
+      "metadata_file_hash": "b970b349ca16b5d7fe7a0453dcaa502821bf02f5c426bfb4fca237ee78dab786",
+      "cached": false
+    },
+    "northwind_D": {
+      "config_id": "D",
+      "metadata_generation_time_ms": 274238.111,
+      "index_build_time_ms": 2481.148,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\northwind_configD_semantic.json",
+      "metadata_file_hash": "531cb304bab89e9c5f6bc44ac0fe83585445b8b936b8154e50be39b5269431c8",
+      "cached": false
+    },
+    "chinook_A": {
+      "config_id": "A",
+      "metadata_generation_time_ms": 1.256,
+      "index_build_time_ms": 0.0,
+      "metadata_file_path": null,
+      "metadata_file_hash": null,
+      "cached": false
+    },
+    "chinook_B": {
+      "config_id": "B",
+      "metadata_generation_time_ms": 3.404,
+      "index_build_time_ms": 1285.623,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configB_structural.json",
+      "metadata_file_hash": "ccac3c5c4cc5f39e30067a747f4b6135f40184c8d1f29484ed1bf93a791b0e35",
+      "cached": false
+    },
+    "chinook_C": {
+      "config_id": "C",
+      "metadata_generation_time_ms": 297.056,
+      "index_build_time_ms": 1901.509,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configC_deterministic.json",
+      "metadata_file_hash": "c4dc054b2e7583307d26851273eeec619587c3350d5f074e44ce4ea0464d73fa",
+      "cached": false
+    },
+    "chinook_D": {
+      "config_id": "D",
+      "metadata_generation_time_ms": 223556.593,
+      "index_build_time_ms": 1913.088,
+      "metadata_file_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\metadata\\chinook_configD_semantic.json",
+      "metadata_file_hash": "e44bc0be6fc2a018d145abaa5d5f632739ffea0c1f216490abf3f7f14e09d76d",
+      "cached": false
+    }
+  },
+  "run_status": "completed",
+  "completed_questions": 40,
+  "failed_questions": 0,
+  "raw_results_path": "D:\\SchemaSense\\Schema_Sense-\\research\\evaluation\\results\\raw\\pilot_v1.jsonl"
+}

@@ -575,8 +575,8 @@ def generate_all_metadata(
         raise ValueError(f"No tables found in database '{db_path}'.")
 
     # Extract global schema & relationships once
-    schema_data = schema.extract_schema()
-    rel_data = schema.extract_relationships()
+    schema_data = schema.extract_schema(db_path=db_path)
+    rel_data = schema.extract_relationships(db_path=db_path)
 
     tables_metadata: Dict[str, Dict[str, Any]] = {}
     generation_errors: Dict[str, str] = {}

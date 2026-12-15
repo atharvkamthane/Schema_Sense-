@@ -2,7 +2,7 @@ import sqlite3
 import json
 import os
 import datetime
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 import pandas as pd
 from intelligent_schema import generate_intelligent_schema
 
@@ -70,10 +70,11 @@ def _build_fast_summaries(table_name: str, row_count: int, columns: List[Dict[st
     )
     return business_summary, developer_summary
 
-def connect_db():
-    if not os.path.exists(DB_PATH):
-        raise FileNotFoundError(f"Database file {DB_PATH} not found. Ensure ingestion is run first.")
-    return sqlite3.connect(DB_PATH)
+def connect_db(db_path: Optional[str] = None):
+    target = db_path or DB_PATH
+    if not os.path.exists(target):
+        raise FileNotFoundError(f"Database file {target} not found. Ensure ingestion is run first.")
+    return sqlite3.connect(target)
 
 
 def _get_tables(cursor: sqlite3.Cursor) -> List[str]:
@@ -169,9 +170,10 @@ def _merge_intelligent_columns(
 
     return merged
 
-def extract_schema():
+def extract_schema(db_path: Optional[str] = None):
     """Extract schema with intelligent column stats, PK/FK inference, and links."""
-    conn = connect_db()
+    target_db = db_path or DB_PATH
+    conn = connect_db(target_db)
     cursor = conn.cursor()
     
     schema = {"tables": [], "links": []}
@@ -180,7 +182,7 @@ def extract_schema():
     
     all_columns = {}  # {table_name: [{col_name, type, is_pk}]}
     table_frames = _load_table_frames(conn, tables)
-    intelligent_schema = generate_intelligent_schema(table_frames, DB_PATH)
+    intelligent_schema = generate_intelligent_schema(table_frames, target_db)
     intelligent_by_table = {item["table_name"]: item for item in intelligent_schema}
     
     for table in tables:
@@ -420,13 +422,14 @@ def detect_inferred_relationships(all_columns: Dict[str, List[Dict[str, Any]]]) 
     return links
 
 
-def extract_relationships() -> Dict[str, Any]:
-    conn = connect_db()
+def extract_relationships(db_path: Optional[str] = None) -> Dict[str, Any]:
+    target_db = db_path or DB_PATH
+    conn = connect_db(target_db)
     cursor = conn.cursor()
 
     tables = _get_tables(cursor)
     table_frames = _load_table_frames(conn, tables)
-    intelligent_schema = generate_intelligent_schema(table_frames, DB_PATH)
+    intelligent_schema = generate_intelligent_schema(table_frames, target_db)
     intelligent_by_table = {item["table_name"]: item for item in intelligent_schema}
 
     all_columns: Dict[str, List[Dict[str, Any]]] = {}
